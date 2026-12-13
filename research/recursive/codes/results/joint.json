@@ -1,0 +1,96 @@
+[
+  {
+    "width": 1,
+    "all": 0,
+    "all_triples": 0,
+    "essential": 0
+  },
+  {
+    "width": 2,
+    "all": 1,
+    "all_triples": 0,
+    "essential": 0
+  },
+  {
+    "width": 3,
+    "all": 2,
+    "all_triples": 0,
+    "essential": 0
+  },
+  {
+    "width": 4,
+    "all": 3,
+    "all_triples": 0,
+    "essential": 0
+  },
+  {
+    "width": 5,
+    "all": 5,
+    "all_triples": 0,
+    "essential": 0,
+    "masks": {
+      "0x88888888": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "0xc0c0c0c0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "0xd0c0c0c0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "0xf000f000": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "0xff000000": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "width": 6,
+    "all": 21,
+    "all_triples": 3,
+    "essential": 3,
+    "witnesses": [
+      "0x888888888888c888",
+      "0xd2c0c0c0d0c0c0c0",
+      "0xd3c0c0c0d0c0c0c0"
+    ]
+  },
+  {
+    "width": 7,
+    "all": 743,
+    "all_triples": 245,
+    "essential": 239
+  }
+]
