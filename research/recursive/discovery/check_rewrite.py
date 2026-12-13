@@ -47,7 +47,7 @@ def train(run,seed):
 
 def check(run,record,count):
     require(run['i']==record['i'],'run mismatch')
-    teachers={a:run['hist'][a][-1]['bank'][0] for a in ARMS}
+    teachers={a:run['hist'][a][-1]['bank'][0] for a in sorted(run['hist'])}
     teachers['initial']=run['initial']
     for i in range(G-1):
         teachers[f'g{i+1}']=run['hist']['recursive'][i]['bank'][0]
