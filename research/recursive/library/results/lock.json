@@ -1,0 +1,23 @@
+{
+  "../codes/results/fit.json.gz": "e2b08d052287e9822c5b2444ee3c1829af6e09c92a5987291b0c670c6b6df946",
+  "../codes/scan.c": "325c66b752186b757d4fc6350d3b716e365501b5fe2cf300a5998d4579bddf64",
+  "../codes/truth.py": "dfdd86df0d0eec92d65259e17286d57cbfe0409c6f6eafe1f4d233e9c48cd1ec",
+  "../discovery/independent.py": "95b6c9fa3e1cb1c3c0eb28c6f664990756f7105713d071d70a414ad3fe51a34b",
+  "../discovery/machine.cpp": "101a80e1208b8dfc40d4e60d76617eb1d552513b6fb3af4d04f971b81e6c621a",
+  "../scaling/bank.json": "dd917226973f1e90dc49b7c7fa5979162f2dbe02861c5a0aa769f2eba04847a6",
+  "../scaling/bank.py": "85d899f0c1a61b9ba3371ea65c6e85d258fa9d9d76265a8573b46ba1b11e821b",
+  "../scaling/native.py": "a816a77e392a843fda65eeda64d40dc1f5d0a599627221310ec6ca2c7274ba8b",
+  "../scaling/policy.py": "362d15c246e34ca37e7401e5f35a8fe9864407b276af675176b30f06c8d40c03",
+  "../scaling/wide.cpp": "29b33bf10eb09d140dfdedb4c965bc4b6b89903dcd8657ecd8c2247e6d8e0bbd",
+  "PROTOCOL.md": "635f56b84afb0f8f355a42857367b8f134dcd2d72c48d9d656f4efe9dd9c3d00",
+  "__init__.py": "2da63c29937e3d0e1e6a61ff4b5272a170d4799db63fa69c73942d17c6092f94",
+  "assisted.cpp": "d180423837e6528004f93fe73bc8724f7d209b0d5c6e48e1102f67a3b7a3c711",
+  "discovery.py": "3e83801557c18b2279b2443a16fc2a05a545ff82b46a172f583880a984aabaa8",
+  "experiment.py": "91d12ba417aeef4ccbf056f8864a76401b4db48786640d8305a82ee6bc8b4069",
+  "late.json": "4269d82ab9e8cfb71e3e3a521e54091a75820e0a972ebd03cbcb031518c150a4",
+  "native.py": "894a5e2b4e491b9e63a852fa084565f09857861cf13776d1a7c06eb24291f3ac",
+  "pilot.json": "2c17dfc18e1c58a4a4b0449cbf0c0d5ec0d640fb88850d39405d134aa38ccef0",
+  "pilot.py": "6fbfbd95afcab4552be79d7c1d93a594a728e5dcb7352f75f1e208905113c3bc",
+  "run.py": "a1eaec4e35521ef869f899759a2df82f672c16a6bfaeee01d90c832f7bc245f8",
+  "tools.py": "94be339a24a7f0d6f696fc13eebc5a3427bd793add575e51c0315d663b6f143a"
+}

@@ -1,0 +1,197 @@
+{
+  "advance": false,
+  "comparisons": {
+    "blocked": {
+      "effect": -0.025390625,
+      "interval": [
+        -0.0478515625,
+        -0.0029296875
+      ],
+      "losses": 53,
+      "pass_test": false,
+      "wins": 27
+    },
+    "composition": {
+      "effect": 0.1904296875,
+      "interval": [
+        0.1455078125,
+        0.2353515625
+      ],
+      "losses": 80,
+      "pass_test": true,
+      "wins": 275
+    },
+    "frozen": {
+      "effect": 0.0234375,
+      "interval": [
+        -0.0205078125,
+        0.068359375
+      ],
+      "losses": 146,
+      "pass_test": false,
+      "wins": 170
+    },
+    "memory": {
+      "effect": -0.025390625,
+      "interval": [
+        -0.0654296875,
+        0.0146484375
+      ],
+      "losses": 144,
+      "pass_test": false,
+      "wins": 118
+    },
+    "random": {
+      "effect": 0.033203125,
+      "interval": [
+        -0.0107421875,
+        0.0791015625
+      ],
+      "losses": 142,
+      "pass_test": false,
+      "wins": 176
+    }
+  },
+  "main": {
+    "blocked": {
+      "accepted": 620,
+      "from_blocked": 0,
+      "gain": 4577,
+      "generated": 1010,
+      "harm": 107,
+      "new": 842,
+      "raw": 52026,
+      "recursive": 300,
+      "useful": 376
+    },
+    "composition": {
+      "accepted": 248,
+      "from_blocked": 0,
+      "gain": 1926,
+      "generated": 640,
+      "harm": 48,
+      "new": 0,
+      "raw": 46659,
+      "recursive": 0,
+      "useful": 155
+    },
+    "expert": 44766,
+    "frozen": {
+      "accepted": 573,
+      "from_blocked": 0,
+      "gain": 4038,
+      "generated": 935,
+      "harm": 136,
+      "new": 0,
+      "raw": 51525,
+      "recursive": 0,
+      "useful": 326
+    },
+    "growing": {
+      "accepted": 603,
+      "from_blocked": 203,
+      "gain": 4214,
+      "generated": 1010,
+      "harm": 108,
+      "new": 876,
+      "raw": 51726,
+      "recursive": 298,
+      "useful": 350
+    },
+    "memory": {
+      "accepted": 639,
+      "from_blocked": 0,
+      "gain": 4424,
+      "generated": 1024,
+      "harm": 117,
+      "new": 0,
+      "raw": 52186,
+      "recursive": 0,
+      "useful": 376
+    },
+    "random": {
+      "accepted": 582,
+      "from_blocked": 42,
+      "gain": 3710,
+      "generated": 934,
+      "harm": 134,
+      "new": 784,
+      "raw": 51127,
+      "recursive": 220,
+      "useful": 316
+    },
+    "trials": 196608
+  },
+  "n": 1024,
+  "primary_pass": false,
+  "transfer": {
+    "blocked": {
+      "accepted": 620,
+      "from_blocked": 0,
+      "gain": -362,
+      "generated": 1010,
+      "harm": 271,
+      "new": 842,
+      "raw": 9076,
+      "recursive": 0,
+      "useful": 0
+    },
+    "composition": {
+      "accepted": 248,
+      "from_blocked": 0,
+      "gain": -150,
+      "generated": 640,
+      "harm": 113,
+      "new": 0,
+      "raw": 9076,
+      "recursive": 0,
+      "useful": 0
+    },
+    "expert": 9692,
+    "frozen": {
+      "accepted": 573,
+      "from_blocked": 0,
+      "gain": -337,
+      "generated": 935,
+      "harm": 251,
+      "new": 0,
+      "raw": 9076,
+      "recursive": 0,
+      "useful": 0
+    },
+    "growing": {
+      "accepted": 603,
+      "from_blocked": 203,
+      "gain": -356,
+      "generated": 1010,
+      "harm": 266,
+      "new": 876,
+      "raw": 9076,
+      "recursive": 0,
+      "useful": 0
+    },
+    "memory": {
+      "accepted": 639,
+      "from_blocked": 0,
+      "gain": -381,
+      "generated": 1024,
+      "harm": 280,
+      "new": 0,
+      "raw": 9076,
+      "recursive": 0,
+      "useful": 0
+    },
+    "random": {
+      "accepted": 582,
+      "from_blocked": 42,
+      "gain": -358,
+      "generated": 934,
+      "harm": 267,
+      "new": 784,
+      "raw": 9076,
+      "recursive": 0,
+      "useful": 0
+    },
+    "trials": 114688
+  }
+}

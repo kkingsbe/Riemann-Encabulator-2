@@ -1,0 +1,206 @@
+{
+  "advance": false,
+  "comparisons": {
+    "blocked": {
+      "effect": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "losses": 0,
+      "pass_test": false,
+      "wins": 0
+    },
+    "composition": {
+      "effect": 0.03125,
+      "interval": [
+        -0.09375,
+        0.1875
+      ],
+      "losses": 1,
+      "pass_test": false,
+      "wins": 2
+    },
+    "frozen": {
+      "effect": 0.03125,
+      "interval": [
+        -0.15625,
+        0.21875
+      ],
+      "losses": 2,
+      "pass_test": false,
+      "wins": 3
+    },
+    "memory": {
+      "effect": 0.0625,
+      "interval": [
+        0.0,
+        0.1875
+      ],
+      "losses": 0,
+      "pass_test": false,
+      "wins": 2
+    },
+    "random": {
+      "effect": -0.03125,
+      "interval": [
+        -0.21875,
+        0.15625
+      ],
+      "losses": 3,
+      "pass_test": false,
+      "wins": 2
+    }
+  },
+  "main": {
+    "blocked": {
+      "accepted": 14,
+      "from_blocked": 0,
+      "gain": -93,
+      "generated": 32,
+      "harm": 9,
+      "new": 27,
+      "raw": 1373,
+      "recursive": 3,
+      "useful": 4
+    },
+    "composition": {
+      "accepted": 13,
+      "from_blocked": 0,
+      "gain": -55,
+      "generated": 28,
+      "harm": 8,
+      "new": 0,
+      "raw": 1339,
+      "recursive": 0,
+      "useful": 3
+    },
+    "expert": 1523,
+    "frozen": {
+      "accepted": 10,
+      "from_blocked": 0,
+      "gain": -81,
+      "generated": 30,
+      "harm": 6,
+      "new": 0,
+      "raw": 1400,
+      "recursive": 0,
+      "useful": 3
+    },
+    "growing": {
+      "accepted": 16,
+      "from_blocked": 4,
+      "gain": -148,
+      "generated": 32,
+      "harm": 10,
+      "new": 27,
+      "raw": 1393,
+      "recursive": 3,
+      "useful": 4
+    },
+    "memory": {
+      "accepted": 15,
+      "from_blocked": 0,
+      "gain": -120,
+      "generated": 32,
+      "harm": 12,
+      "new": 0,
+      "raw": 1396,
+      "recursive": 0,
+      "useful": 2
+    },
+    "random": {
+      "accepted": 14,
+      "from_blocked": 1,
+      "gain": 9,
+      "generated": 31,
+      "harm": 6,
+      "new": 27,
+      "raw": 1483,
+      "recursive": 5,
+      "useful": 5
+    },
+    "trials": 6144
+  },
+  "min_A": 20,
+  "min_slate": 8,
+  "n": 32,
+  "paired_sd": {
+    "blocked": 0.0,
+    "composition": 0.30946102990886926,
+    "frozen": 0.4003526671130294,
+    "memory": 0.24593468841898236,
+    "random": 0.4003526671130294
+  },
+  "primary_pass": false,
+  "transfer": {
+    "blocked": {
+      "accepted": 14,
+      "from_blocked": 0,
+      "gain": -24,
+      "generated": 32,
+      "harm": 9,
+      "new": 27,
+      "raw": 208,
+      "recursive": 3,
+      "useful": 4
+    },
+    "composition": {
+      "accepted": 13,
+      "from_blocked": 0,
+      "gain": -32,
+      "generated": 28,
+      "harm": 8,
+      "new": 0,
+      "raw": 208,
+      "recursive": 0,
+      "useful": 1
+    },
+    "expert": 312,
+    "frozen": {
+      "accepted": 10,
+      "from_blocked": 0,
+      "gain": -1,
+      "generated": 30,
+      "harm": 5,
+      "new": 0,
+      "raw": 276,
+      "recursive": 0,
+      "useful": 5
+    },
+    "growing": {
+      "accepted": 16,
+      "from_blocked": 4,
+      "gain": -58,
+      "generated": 32,
+      "harm": 13,
+      "new": 27,
+      "raw": 219,
+      "recursive": 2,
+      "useful": 3
+    },
+    "memory": {
+      "accepted": 15,
+      "from_blocked": 0,
+      "gain": -90,
+      "generated": 32,
+      "harm": 13,
+      "new": 0,
+      "raw": 153,
+      "recursive": 0,
+      "useful": 2
+    },
+    "random": {
+      "accepted": 14,
+      "from_blocked": 1,
+      "gain": -38,
+      "generated": 31,
+      "harm": 9,
+      "new": 27,
+      "raw": 257,
+      "recursive": 3,
+      "useful": 4
+    },
+    "trials": 3584
+  }
+}

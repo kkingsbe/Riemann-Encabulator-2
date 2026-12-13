@@ -1,8 +1,10 @@
 # Can a mathematical search program improve its own editor?
 
-**Research fork · 13 December 2026 · seven completed studies with separate follow-ups**
+**Research fork · 13 December 2026 · eight completed studies with separate follow-ups**
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
+
+**[Study 8 · Mathematical tools](library/README.md)** built a verified library and replayed 1,024 runs with a selected tool removed and restored. Growth added 4,214 solves on the main bank. The blocked branch produced more useful runs, and growth added no solutions on the separate transfer panel. [An exhaustive check](library/reachability.py) explains the transfer limit. [A proof from the first run](library/THEOREM.md) classifies a family of encodings for all widths from five onward. Study 9 remains on hold.
 
 **[Study 7 · Search difficulty](scaling/README.md)** crossed three problem widths and three search budgets in 1,024 new paired runs. The updated editor beat diversity sampling by 0.273 percentage points at six bits and 512 attempts. No budget passed both scaling checks. At that longest budget, editing improved random starters and hurt hand-tuned starters relative to leaving them alone. [Protocol](scaling/PROTOCOL.md) and [results](scaling/results/summary.json).
 

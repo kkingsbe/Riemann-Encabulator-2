@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, working draft based on fork revision `2198ced`
+13 December 2026, updated after Study 8
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -12,7 +12,13 @@ Start with a mathematical result A that the system discovers. Show that using A 
 
 A proof establishes that a result is correct. A controlled comparison establishes whether it helped the next discovery. We need both at each step. Two successive improvements would demonstrate bounded recursion in the tested domain. Sustained improvement, acceleration and transfer to other fields each need further evidence.
 
-## The next three studies
+## Current decision
+
+[Study 7](scaling/README.md) established the benchmark without meeting its scaling criterion. [Study 8](library/README.md) completed the library and intervention. Growth helped the original bank, but removing the selected tool improved the useful-run rate. Two gate substitutions could reach none of the 28 transfer pairs even after relaxing intermediate verification. The [general proof from run 0](library/THEOREM.md) is a separate mathematical result.
+
+**Hold Study 9.** Repeat the second milestone with a broader set of constructions. Give the system access to both composition and gate substitution, check their reach before selecting a new test population and measure whether the system learns when to use each. Keep the same removal and restoration test, an unchanged expert and the direct memory control. The original plans and decision criteria follow.
+
+## Studies 7–9
 
 | Study | Question | What we will deliver |
 | --- | --- | --- |

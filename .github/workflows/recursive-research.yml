@@ -43,3 +43,9 @@ jobs:
         run: |
           python -m unittest -v research.recursive.scaling.test_scaling
           python -m research.recursive.scaling.audit research/recursive/scaling/results --jobs 2
+      - name: Study 8 library, archive and mathematical checks
+        run: |
+          python -m unittest -v research.recursive.library.test_library
+          python -m research.recursive.library.audit research/recursive/library/results --jobs 2
+          python -m research.recursive.library.reachability
+          python -m research.recursive.library.run replay research/recursive/library/results --jobs 2
