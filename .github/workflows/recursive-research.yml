@@ -57,3 +57,13 @@ jobs:
           python -m research.recursive.routing.cover
           python -m research.recursive.routing.audit research/recursive/routing/results --jobs 2
           python -m research.recursive.routing.run replay research/recursive/routing/results --jobs 2
+      - name: Study 8C ranking, feedback and exact three-attempt bounds
+        run: |
+          python -m unittest -v research.recursive.ranking.test_ranking
+          python -m research.recursive.ranking.preflight
+          python -m research.recursive.ranking.audit research/recursive/ranking/results --jobs 2
+          python -m research.recursive.ranking.run replay research/recursive/ranking/results --jobs 2
+          python -m research.recursive.ranking.benchmark research/recursive/ranking/results
+          python -m research.recursive.ranking.bound
+          python -m research.recursive.ranking.permutation
+          python -m research.recursive.ranking.example

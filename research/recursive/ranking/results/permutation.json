@@ -1,0 +1,15 @@
+{
+  "aligned": {
+    "any_winner": 240427,
+    "as_run": 175436,
+    "n": 272376,
+    "random_numerator": 7951482190747608
+  },
+  "denominator": 53542288800,
+  "original": {
+    "any_winner": 219334,
+    "as_run": 136016,
+    "n": 272376,
+    "random_numerator": 7355136547279880
+  }
+}

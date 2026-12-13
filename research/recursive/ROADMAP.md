@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8B
+13 December 2026, updated after Study 8C
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -18,7 +18,9 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8B](routing/README.md) added composition and tested whether the system learned when to use it. The learned choice helped relative to removing it, but a hand-written choice did better. At 25 slots, trying matching compositions first and filling with gates solved 92.21% of six-bit episodes and 81.34% of seven-bit episodes. The [allocation check](routing/ceiling.json) showed that conditional allocation had no opportunity to beat this fixed rule at the default training order.
 
-**Hold Study 9.** The proposed Study 8C should ask whether verified failures help the system choose the next individual proposal under a tight budget. Keep the fixed combined rule as the benchmark. Before locking the new test, verify on development problems that different choices win in different families and that a perfect choice could outperform fixed ordering. Compare learned ranking with the best fixed order, memory, random selection and an unchanged expert. Remove the learned ranking before constructing the downstream tool, refill its opportunities and replay both ways. Require a gain on held families and a separate transfer test. The original milestone plans follow.
+[Study 8C](ranking/README.md) limited the solver to three tool proposals. Feedback beat every matched control on the six-bit bank. It lost to the combined order on the original seven-bit transfer test. A separate [finite calculation](ranking/BOUND.md) found that a policy fitted on the full seven-bit bank could solve 167 of 224 pairs, against 140 for the best fixed triple. The remaining challenge is to transfer that capability without fitting on the test problems.
+
+**Hold Study 9.** For Study 8D, make the learned choice depend on mathematical properties of each recipe and the failed check. Compare that rule with the Study 8C position-based tree and the fixed combined order at the same three-call budget. Permute the exact same recipes to test dependence on list positions, then evaluate on a separately constructed transfer population. Keep the failure masking, removal and restoration experiments. Require an advantage on both held families and transfer before advancing. The original milestone plans follow.
 
 ## Studies 7–9
 

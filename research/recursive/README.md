@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Study 8C · Learning from failed checks](ranking/README.md)** limited each solver to three tool proposals. In 1,024 paired runs, feedback raised six-bit solve rates from 69.72% for the best fixed triple to 72.93%. At seven bits it solved 49.94%, behind the original combined order at 55.27%. An [exact finite bound](ranking/BOUND.md) shows that three feedback-guided choices could outperform every fixed triple at both widths.
+
 **[Study 8B · Choosing between constructions](routing/README.md)** tested composition and gate substitution across 1,024 paired runs. Removing the learned choice reduced six-bit solves from 80.46% to 73.00%. A fixed rule that tried matching compositions first and used spare slots for gates solved 92.21% at six bits and 81.34% at seven. A [minimum cover](routing/COVER.md) uses 22 fixed composites to cover the 28 pairs outside Study 8's gate construction.
 
 **[Study 8 · Mathematical tools](library/README.md)** built a verified library and replayed 1,024 runs with a selected tool removed and restored. Growth added 4,214 solves on the main bank. The blocked branch produced more useful runs, and growth added no solutions on the separate transfer panel. [An exhaustive check](library/reachability.py) explains the transfer limit. [A proof from the first run](library/THEOREM.md) classifies a family of encodings for all widths from five onward. Study 9 remains on hold.
