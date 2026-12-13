@@ -1,6 +1,8 @@
 # Can a mathematical search program improve its own editor?
 
-**Research fork · 13 December 2026 · five completed studies with separate follow-ups**
+**Research fork · 13 December 2026 · six completed studies with separate follow-ups**
+
+**[Study 6 · Learning which edits to try](memory/README.md)** adds persistent memory to the solver editor. In 1,024 randomized replications, updating its training shortlist improved the final solve rate by 0.147 percentage points over freezing the shortlist scores. Six of seven checks passed. A simpler strategy kept an edge at width four. [Generate the offline viewer](memory/explorer.py).
 
 **[Study 5 · Rewriting executable search programs](discovery/README.md)** tests whether a search algorithm can improve its own code or teach a fresh solver. The solver improved against its starting point. An equally trained control with a fixed editor matched it. Follow-ups isolated the effect of supplying fresh instructions. [Run the offline example](discovery/demo.py).
 
