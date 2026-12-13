@@ -2,6 +2,13 @@
 * text=auto
 *.rs text eol=lf
 *.py text eol=lf
+research/recursive/**/*.cpp text eol=lf
+research/recursive/**/*.c text eol=lf
+research/recursive/**/*.html text eol=lf
+research/recursive/**/*.in text eol=lf
+research/recursive/**/seed text eol=lf
+research/recursive/**/*.seed text eol=lf
+research/recursive/scaling/baseline.sha256 text eol=lf
 *.json text eol=lf
 *.tsv text eol=lf
 *.md text eol=lf

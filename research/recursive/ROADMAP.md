@@ -1,0 +1,104 @@
+# Recursive mathematical self-improvement
+
+**Riemann Encabulator 2 research roadmap**
+
+13 December 2026, working draft based on fork revision `2198ced`
+
+Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
+
+## What would count as success?
+
+Start with a mathematical result A that the system discovers. Show that using A helps it discover a reusable method B. Then show that using B helps it discover a further method C. Give C to a fresh solver and measure its advantage on unseen problems. Save enough evidence to replay the chain with either A or B removed.
+
+A proof establishes that a result is correct. A controlled comparison establishes whether it helped the next discovery. We need both at each step. Two successive improvements would demonstrate bounded recursion in the tested domain. Sustained improvement, acceleration and transfer to other fields each need further evidence.
+
+## The next three studies
+
+| Study | Question | What we will deliver |
+| --- | --- | --- |
+| 7. Search difficulty | When does memory help the editor choose better experiments? | A benchmark that separates problem width, search budget and starting solver quality. |
+| 8. Mathematical tools | Can a verified discovery change which tools the system can build next? | An executable library with derivations and a test that removes and restores a learned tool. |
+| 9. Recursive improvement | Can the system improve the way it discovers its next method? | A replayable chain of successive improvements, or evidence identifying where the chain breaks. |
+
+## What the fork has established
+
+[Studies 1–3](README.md) found no clear recursive advantage. [Study 4](codes/README.md) found that learned operators raised expected coverage by 0.708 percentage points over frozen editors. Direct self-application remained uncertain. In [Study 5](discovery/README.md), an equally trained fixed editor matched the self-editing solver.
+
+In [Study 6C](memory/README.md), updating the training shortlist raised the solve rate from 21.038% to 21.185% versus freezing its scores over 1,024 runs. The editor missed one of seven required comparisons. The [eight-ring certificate](THEOREM.md) and [shared recoding theorem](codes/THEOREM.md) stand on their own. We have yet to demonstrate the full cycle.
+
+## Study 7. When does adaptive search help?
+
+**First milestone.** Build a small, reproducible test that varies problem width and search budget independently. A solver searches for a Boolean encoding that makes two cellular automata agree after each update. The editor chooses which changes to that solver are worth testing.
+
+### Why start here?
+
+Study 6C gave four-bit problems 96 attempts and five-bit problems 256. The two sets also contained different rule pairs. An exploratory rerun kept the [archived solver selections](memory/replication/holdout.json.gz) fixed and tested the 89 rule pairs shared by both sets. Each run used only eligible held-out families, with four fresh random seeds per pair shared across conditions.
+
+| Encoding width | 96 attempts | 256 attempts |
+| --- | ---: | ---: |
+| Four bits | +0.061 | −0.053 |
+| Five bits | +0.077 | +0.281 |
+
+*Values are solve-rate differences in percentage points for the updated shortlist versus selection for diversity across the full training history. Both four-bit intervals included zero. This exploratory comparison reused the 1,024 runs and used unadjusted 95% paired intervals.*
+
+### Build and test
+
+1. **Reproduce the baseline.** Pin the Linux environment. Run the fork tests and the 6C archive audit in continuous integration against the original revision. Keep the hashed sources intact. Use explicit package imports in the new study.
+2. **Extend the evaluator.** Add six-bit support to the [native solver](discovery/machine.cpp). It must handle 63 free bits and 256 local inputs. Compare its scores with the [independent interpreter](discovery/independent.py) and check every winning encoding with the [scalar verifier](codes/truth.py).
+3. **Separate the variables.** Cross widths four, five and six with both budgets. Use shared rule pairs where available and report unmatched families separately. Compare random starting programs with strong, hand-tuned starting programs. Keep training, calibration and final test families disjoint.
+4. **Run a fresh test.** Compare updated, frozen-score, diversity-only and random collection with the same training allowance. Keep the hand-written whole solver as a separate reference. Reserve an independently generated problem set for transfer.
+
+### Decision
+
+At each budget, compare the editor’s advantage over diversity at six bits with its advantage at four. Require adjusted intervals above zero for both the six-bit advantage and the increase from four bits. Report five bits as an intermediate check. If six-bit pilots rarely succeed, add a longer budget at every width before locking the test. A null result still gives Study 8 a usable benchmark.
+
+## Study 8. Turn discoveries into mathematical tools
+
+**Second milestone.** Give the editor a library it can extend. A useful entry must describe a mathematical operation, when it applies, how to execute it and how to check its output. The system must be able to use that entry to construct another tool.
+
+### A concrete first case
+
+Suppose one discovered encoding maps rule R to rule S and another maps S to T. Applying the two encodings in sequence gives a candidate map from R to T. The intermediate rule tells the search which pieces fit together. The checker must still verify the composite, including its endpoint dependence and coverage of all eight output neighborhoods.
+
+Start with this hand-written composition rule as a control. Let the system propose its own reusable constructions from verified examples, such as a restriction on admissible prefixes that generates fewer invalid candidates. Record who supplied each rule. Only machine-derived additions count toward the recursive result.
+
+### What the library must retain
+
+| Record | Purpose |
+| --- | --- |
+| Statement and conditions | Specify the transformation, allowed inputs and exact claim. A claim outside its checked scope stays provisional. |
+| Construction and proof | Store executable steps, parent identifiers, a witness or proof, and the independent checker version. |
+| Cost and later use | Log construction cost, failed proposals and which later discoveries used the entry. Retire unhelpful entries from search while preserving their history. |
+
+### Test whether reuse matters
+
+Compare a growing library with a frozen starting library, a size-matched library of random valid tools and search with memory alone. Give each the same evaluation budget. Count the primitive operations inside stored routines and charge the cost of constructing the library.
+
+Choose the tool to investigate using development data. Replay from the checkpoint before its first use, block that tool, refill its search opportunities and rerun downstream discovery. Restore it and replay again. Score fresh problems with saved answers cleared.
+
+### Decision
+
+Score the fraction of runs that discover a verified new tool which improves a fresh solver by the agreed minimum on unseen tasks. Advance to Study 9 if the growing library beats the controls on this measure and removing the selected tool reduces it. If only the original tasks improve, retain the tool as a solver optimization and investigate why it failed to transfer.
+
+## Study 9. Improve the discovery process itself
+
+**Third milestone.** Let the system use a verified mathematical result to change how it chooses the next experiment. For example, a discovered constraint on valid encodings could guide which conjectures to test. The revised procedure must then help the system discover a further improvement to that procedure.
+
+### The decisive experiment
+
+1. **Start three branches from one checkpoint.** All can propose and score the same kinds of revisions at equal cost. The first uses its best revision to search for the next one. The second keeps searching with the original procedure while retaining its results. The third uses a conventional optimizer.
+2. **Require a second improvement.** Give each branch a fresh development set. Let its current procedure search for a better successor. Repeat on another disjoint set. Transfer only the learned methods and their verified dependencies. Record every human intervention.
+3. **Measure each link.** At each round, compare the fraction of runs that discover a useful successor, using Study 8’s fresh-solver test. Repeat with each inherited improvement removed in turn. Rebuild descendants after each removal.
+4. **Replicate independently.** Freeze the resulting methods, draw a new evaluation seed and test on a separately constructed family. Have a second implementation check the witnesses and a separate runner reproduce the result.
+
+### How we will judge the result
+
+Claim bounded recursive mathematical self-improvement only if two successive machine-generated changes each improve the next discovery step over the matched controls, the resulting method helps fresh solvers, and the removal tests support both links. If a link fails, report the strongest supported result and the first failed comparison.
+
+### Rules for every study
+
+**Before evaluation**, use pilots to set a minimum useful effect, sample size and compute budget. Publish the primary comparisons, treatment of multiple tests and stopping rule in the study protocol. Freeze training before drawing test seeds. These design choices remain open until each protocol is locked.
+
+**During evaluation**, keep the verifier, scoring rule, budget enforcement and hidden tests outside the editable system. Resample whole paired runs. Report exact successes, elapsed time, CPU cost and failed comparisons. Preserve seeds, source hashes, checkpoints and witnesses in a replayable archive.
+
+**Beyond Study 9**, test longer chains and a second mathematical domain, such as polynomial first integrals. Measure whether each additional cycle produces more verified capability per unit of compute. Reserve claims of acceleration for a replicated increase in that rate.

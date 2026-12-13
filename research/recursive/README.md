@@ -1,6 +1,10 @@
 # Can a mathematical search program improve its own editor?
 
-**Research fork · 13 December 2026 · six completed studies with separate follow-ups**
+**Research fork · 13 December 2026 · seven completed studies with separate follow-ups**
+
+**[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
+
+**[Study 7 · Search difficulty](scaling/README.md)** crossed three problem widths and three search budgets in 1,024 new paired runs. The updated editor beat diversity sampling by 0.273 percentage points at six bits and 512 attempts. No budget passed both scaling checks. At that longest budget, editing improved random starters and hurt hand-tuned starters relative to leaving them alone. [Protocol](scaling/PROTOCOL.md) and [results](scaling/results/summary.json).
 
 **[Study 6 · Learning which edits to try](memory/README.md)** adds persistent memory to the solver editor. In 1,024 randomized replications, updating its training shortlist improved the final solve rate by 0.147 percentage points over freezing the shortlist scores. Six of seven checks passed. A simpler strategy kept an edge at width four. [Generate the offline viewer](memory/explorer.py).
 
@@ -67,6 +71,6 @@ Each experiment was committed before fitting. Each archive was committed before 
 
 [Upstream accumulation study](../accumulation/README.md) · [Parent theorem registry](../../THEOREMS.md) · [Exact checker and search tests](test_research.py) · [Independent regeneration](replay.py)
 
-The matched-editor design follows the editor versus target distinction in [Waiting for Gödel](https://arxiv.org/abs/2612.06167). The original code is preserved at [f8169b1](https://github.com/HMarcusWH/Riemann-Encabulator-2/tree/f8169b150b069919f16097961994059162c61d1e). All changes in this study are under this directory plus a pointer in the root README. The upstream package, verification scripts and historical evidence are unchanged.
+The matched-editor design follows the editor versus target distinction in [Waiting for Gödel](https://arxiv.org/abs/2612.06167). The original code is preserved at [f8169b1](https://github.com/HMarcusWH/Riemann-Encabulator-2/tree/f8169b150b069919f16097961994059162c61d1e). Study 7 also adds a [research workflow](../../.github/workflows/recursive-research.yml) and line-ending rules for reproducible checks. The upstream package, verification scripts and historical evidence are unchanged.
 
 Study 4 subsequently tested representation learning on elementary automata. Testing on externally supplied families remains open. The highest priority is to distinguish useful composition from equally budgeted random search. In the third trial, random proposals with retention remained competitive.
