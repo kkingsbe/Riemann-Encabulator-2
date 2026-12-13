@@ -1,14 +1,13 @@
 """Reconstruct the stored choices and scores, including every mathematical witness."""
 from collections import Counter
 from random import Random
-import json
-import numpy as np
-import experiment as X
+import argparse
+import experiment
+import information
 from editor import (HERE, RUNS, GROUPS, TEST_GROUPS, GENERATIONS, POLICIES, key, canonical,
                     digest, load, require, partition, episodes, verify, graph_suite, fresh)
 from independent import solve
 
-ROOT = HERE/'results'
 
 
 def draws(parent, seed):
@@ -50,7 +49,10 @@ def inspect(log, seed, training):
                 log['selected']['cross']==int.from_bytes(bytes([11,0,64]+[224]*5),'little'),'reference')
 
 
-def audit():
+def audit(followup=False):
+    ROOT = HERE/('info_run' if followup else 'results')
+    X = information if followup else experiment
+    policies = information.ARMS if followup else POLICIES
     fit = load(ROOT/'fit.json.gz')
     test = load(ROOT/'holdout.json.gz')
     require(fit['files']==X.files() and fit['seed']!=test['seed'] and
@@ -60,7 +62,7 @@ def audit():
     total = 0
     for i,(r,t) in enumerate(zip(fit['runs'],test['runs'],strict=True)):
         require(i==r['i']==t['i'],'index')
-        k = key('study-six',fit['seed'],i)
+        k = key('information' if followup else 'study-six',fit['seed'],i)
         split = partition(k)
         require(r['split']==split and not set(split['train']+split['adapt']).intersection(
             split['held']+split['held5']),'split')
@@ -68,7 +70,7 @@ def audit():
         for g,h in enumerate(r['history']):
             require(len(h['logs'])==GROUPS,'training groups')
             for q,b in enumerate(h['logs']):
-                require(set(b['picks'])==set(POLICIES),'training arms')
+                require(set(b['picks'])==set(policies),'training arms')
                 inspect(b,key(k,'practice',g,q),True)
         k = key('examination',test['seed'],i)
         require(len(t['classrooms'])==TEST_GROUPS,'test groups')
@@ -109,4 +111,6 @@ def audit():
 
 
 if __name__=='__main__':
-    audit()
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--information',action='store_true')
+    audit(p.parse_args().information)
