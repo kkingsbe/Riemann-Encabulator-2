@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8
+13 December 2026, updated after Study 8B
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -16,7 +16,9 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 7](scaling/README.md) established the benchmark without meeting its scaling criterion. [Study 8](library/README.md) completed the library and intervention. Growth helped the original bank, but removing the selected tool improved the useful-run rate. Two gate substitutions could reach none of the 28 transfer pairs even after relaxing intermediate verification. The [general proof from run 0](library/THEOREM.md) is a separate mathematical result.
 
-**Hold Study 9.** Repeat the second milestone with a broader set of constructions. Give the system access to both composition and gate substitution, check their reach before selecting a new test population and measure whether the system learns when to use each. Keep the same removal and restoration test, an unchanged expert and the direct memory control. The original plans and decision criteria follow.
+[Study 8B](routing/README.md) added composition and tested whether the system learned when to use it. The learned choice helped relative to removing it, but a hand-written choice did better. At 25 slots, trying matching compositions first and filling with gates solved 92.21% of six-bit episodes and 81.34% of seven-bit episodes. The [allocation check](routing/ceiling.json) showed that conditional allocation had no opportunity to beat this fixed rule at the default training order.
+
+**Hold Study 9.** The proposed Study 8C should ask whether verified failures help the system choose the next individual proposal under a tight budget. Keep the fixed combined rule as the benchmark. Before locking the new test, verify on development problems that different choices win in different families and that a perfect choice could outperform fixed ordering. Compare learned ranking with the best fixed order, memory, random selection and an unchanged expert. Remove the learned ranking before constructing the downstream tool, refill its opportunities and replay both ways. Require a gain on held families and a separate transfer test. The original milestone plans follow.
 
 ## Studies 7–9
 

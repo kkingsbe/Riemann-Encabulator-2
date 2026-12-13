@@ -49,3 +49,11 @@ jobs:
           python -m research.recursive.library.audit research/recursive/library/results --jobs 2
           python -m research.recursive.library.reachability
           python -m research.recursive.library.run replay research/recursive/library/results --jobs 2
+      - name: Study 8B construction choices and transfer
+        run: |
+          python -m unittest -v research.recursive.routing.test_routing
+          python -m research.recursive.routing.reach
+          python -m research.recursive.routing.ceiling
+          python -m research.recursive.routing.cover
+          python -m research.recursive.routing.audit research/recursive/routing/results --jobs 2
+          python -m research.recursive.routing.run replay research/recursive/routing/results --jobs 2
