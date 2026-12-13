@@ -1,0 +1,10 @@
+{
+  "development_seed":"panel-library-v2",
+  "generations":6, "lineages":24, "trials":8,
+  "fit_per_domain":6, "test_per_domain":32,
+  "train_domains":["ca","graph"], "transfer":"ode",
+  "change":"Retain complementary rewrite templates. Choose the lowest cost certified panel per instance from the target and its eight edits. Compare equal solver calls. This changes the endpoint from a transferable single patch in v1.",
+  "primary":"Mean paired percent reduction of the final library relative to its initial library on unseen tasks. Block resampling by lineage, equal domain weights. Also compare recursive donors to a learned library whose donor stays fixed.",
+  "success":"Both lower 95% paired limits above zero, positive means on all three domains for both comparisons, three consecutive mean improvements, and a positive overall mean against the static sweep. These are lab criteria, not an external certification of RSI.",
+  "scope":"G0 and fixed use identical initial programs. All three arms retain prior patches and have equal proposal counts. Single representation. No independent blind judge."
+}
