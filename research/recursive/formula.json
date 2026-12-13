@@ -1,0 +1,9 @@
+{
+  "development_seed":"panel-algebra-v3",
+  "generations":6, "lineages":24, "trials":8,
+  "fit_per_domain":10, "test_per_domain":32,
+  "train_domains":["ca","graph"], "transfer":"ode",
+  "change":"Multiplicative edits of ranking functions. A patch adds its exponents to the target exponents. The same operation composes patches. No direct replacement. Parents are retained for selection in every arm.",
+  "primary":"V2 per-instance endpoint, independent holdout. The fixed arm uses G0 for proposing edits of its developing library. A restart arm proposes fresh exponents uniformly from -3 to 3. A static sweep and a stronger nonrecursive fixed-direction search also compete.",
+  "success":"Both final vs initial and final vs fixed lower paired 95% intervals above zero, means positive on every domain for both, three consecutive positive transitions and lower mean cost than both static controls. All comparisons are by solver calls. No model training or unbounded self-programming."
+}
