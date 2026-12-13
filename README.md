@@ -1,5 +1,7 @@
 # Riemann Encabulator 2.0
 
+> **Research fork** · Results, source and the eight-ring theorem are in `research/recursive/README.md` in the Git checkout.
+
 **Extract mathematics. Discover structure. Construct proofs. Accumulate knowledge.**
 
 Riemann Encabulator is a **research-derived mathematical reasoning and discovery engine**. It transforms spectral, algebraic and analytical mathematics into executable proof-producing machinery, with mechanisms for accumulating and reusing verified mathematical knowledge.

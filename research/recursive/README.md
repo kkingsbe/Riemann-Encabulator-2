@@ -1,0 +1,64 @@
+# Can a mathematical search program improve its own editor?
+
+**Research fork · 13 December 2026 · three completed experiments**
+
+Across 24 independent lineages per study, the best design learned to select cheaper test sets. Its sixth generation reduced cost by 0.898% against the starting editor. Its advantage against a library trained just as long with the original editing mechanism was 0.023%, with a paired 95% interval from −0.095% to +0.133%. None of the three designs met the prespecified criteria for recursive improvement.
+
+An independent search produced a [minimum set of eight 16-bit rings](THEOREM.md) that tests conservation of every real four-bit observable for all 256 binary elementary rules. That note also gives a written proof for general width. The finite result comes from the dedicated search and exact check, separately from the editor experiments.
+
+## Quick start
+
+From the root of this fork, with Python 3.12 and NumPy installed, run the following. The stored results used Python 3.12.16 and NumPy 2.3.5. The computations run locally with no credentials, network or model endpoint.
+
+```sh
+cd research/recursive
+python3 -B panel.py
+python3 -B -m unittest -v test_research
+python3 -B replay.py --jobs 6
+```
+
+Replay builds every generation from scratch in temporary directories. It requires identical development histories, decompressed test records and summaries. For the slower heuristic search that found the rings, use `OPENBLAS_NUM_THREADS=1 python3 -B discover.py`. Numerical tie breaking can vary. The saved [witness](panel.json) uses exact arithmetic for acceptance.
+
+To run the formula study again on a fresh local test sample, choose a new destination and draw the test seed after fitting.
+
+```sh
+out=$(mktemp -d)
+python3 -B formula.py fit "$out"
+python3 -B formula.py test "$out" --seed "$(python3 -c 'import secrets; print(secrets.token_hex(16))')"
+```
+
+## How the experiment works
+
+Each instance supplies several constraint matrices with common test indices. Select a cheap subset of rows retaining the rank of every matrix. Exact integer elimination checks the selected rows. Test charges are lengths for cellular rings, 1 + |x| + |y| for polynomial probes, and edge weights for graph tests. A smaller cost means fewer or cheaper tests in the resulting certificate. We charge the same number of solver calls in competing searches. The cost score does not measure total computing time, model tokens or speed.
+
+- **Cellular automata.** Critical rings must span the full change space for eight rules. Rule families remain disjoint across development and evaluation under reflection and symbol exchange. [Upstream ranks](../accumulation/ca/classes.json) are checked by [a separate graph calculation](panel.py).
+- **Differential equations.** Select points that characterize all polynomial first integrals of degree at most two for eight planar polynomial fields. Lie derivatives have degree at most three. Evaluation on a four-by-four reference grid suffices by univariate interpolation twice.
+- **Graph connectivity.** Find edges to purchase once that preserve connectivity in eight edge failure scenarios. Incidence rank equals vertex count minus one for a connected graph.
+
+All three use the same rank-cover problem. Testing in a new mathematical setting measures limited transfer within this representation. The generators are visible. These are locally frozen, synthetic trials without third-party blinding. The developer supplied the interpreter, generators, verifier and success criteria. Only the bounded programs and their libraries evolve. No LLM weights were trained, no unrestricted code was executed by a candidate, and no Lean proof is claimed.
+
+### Matched comparisons
+
+| Study | Paired episodes | Final vs initial | Final vs fixed | Final vs sweep |
+|---|---:|---:|---:|---:|
+| [Edit schedules](run/report.json) | 864 | −0.103% | −0.071% | −0.884% |
+| [Reusable templates](reuse/report.json) | 2,304 | +0.226% | −0.175% | −0.832% |
+| [Formula composition](algebra/report.json) | 2,304 | +0.898% | +0.023% | +0.374% |
+
+Positive means lower test cost for the final recursive editor. The fixed control still learns its own library. Its outer source of editing instructions remains at generation zero. The sweep evaluates eight hand-specified solver tactics. A restart control trains from fresh random proposals. Read the full JSON reports for all baselines and paired intervals.
+
+1. [Schedules](experiment.py) use an eight-instruction program to mutate another program. The same procedure edits the evolving editor. Each attempt uses four feedback problems. A single selected patch then transfers to four new problems. Development uses cellular automata. [Frozen criteria](protocol.json).
+2. [Templates](portfolio.py) preserve eight complementary patches selected by marginal savings. Every test compares the best certified panel from the baseline plus eight edits on that instance. This changes the endpoint, so comparisons should be made within a study. Development now uses automata and graphs. [Frozen criteria](portfolio.json).
+3. [Formulas](formula.py) rank a test by multiplying powers of rank gain, price, scarcity and outstanding rank. Exponent addition rewrites the target formula and composes edits of the editor itself. The method can produce priorities outside the original list. Exact integer cross multiplication orders scores. The formula study also compares a larger fixed step in each exponent direction. [Frozen criteria](formula.json).
+
+For each run and domain the statistic is 100 times one minus the ratio of aggregate test costs. We average the three domains and then the 24 runs. Intervals use 10,000 paired bootstrap resamples of entire runs. The individual tasks within one run are correlated. These intervals describe variability under the local generator, without correction for exploring several designs. The third study improved against the initial editor on automata and graphs but regressed by 0.230% on the held-out differential equations. Against the trained fixed control its 13 wins in 24 runs leave the recursive effect unresolved.
+
+Each experiment was committed before fitting. Each archive was committed before sampling its evaluation seed. Each results directory contains the seed, source hashes, all generation snapshots, paired outputs with selected test indices and summary statistics. The original commit series is local provenance, not an external time stamp.
+
+## Reading the evidence
+
+[Upstream accumulation study](../accumulation/README.md) · [Parent theorem registry](../../THEOREMS.md) · [Exact checker and search tests](test_research.py) · [Independent regeneration](replay.py)
+
+The matched-editor design follows the editor versus target distinction in [Waiting for Gödel](https://arxiv.org/abs/2612.06167). The original code is preserved at [f8169b1](https://github.com/HMarcusWH/Riemann-Encabulator-2/tree/f8169b150b069919f16097961994059162c61d1e). All changes in this study are under this directory plus a pointer in the root README. The upstream package, verification scripts and historical evidence are unchanged.
+
+A stronger follow-up would let the system invent new mathematical representations and test on externally supplied families. The highest priority is to distinguish useful composition from equally budgeted random search. In the third trial, random proposals with retention remained competitive.
