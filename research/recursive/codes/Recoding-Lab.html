@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encabulator 04 · When discoveries become tools</title>
+<style>
+:root{--navy:#14293e;--gray:#465f73;--teal:#006f67;--wash:#e5f4ef;--line:#ccdcd9;--rust:#a74021}
+*{box-sizing:border-box}body{margin:0;background:#e6eeef;color:var(--navy);font:16px/1.48 Arial, sans-serif}main{width:min(860px,100%);margin:auto}
+article{background:white;border-top:6px solid var(--teal);padding:4% 6%;margin:24px 0;box-shadow:0 8px 18px #002c3510}
+header,footer,.label,.stat,button,select,.tag{font:600 12px/1.35 ui-monospace,'DejaVu Sans Mono',monospace}
+header,footer{display:flex;justify-content:space-between;gap:14px;letter-spacing:.04em;color:var(--gray);padding-bottom:14px;border-bottom:1px solid var(--line)}
+footer{margin-top:22px;border-bottom:none;border-top:1px solid var(--line);padding:13px 0 0}
+header b,.label,.tag{color:var(--teal)}h1,h2,h3,p{margin:0 0 12px}h1,h2{letter-spacing:-.045em;line-height:1.08;font-size:clamp(29px,5vw,43px);margin-top:23px}h3{margin:22px 0 6px;font-size:19px;letter-spacing:-.015em}
+.lead{font-size:18px;line-height:1.45}small,.sm{display:block;font-size:14px;color:var(--gray)}.note{border-left:4px solid var(--teal);padding:14px 17px;background:var(--wash);margin:18px 0 8px}.note p:last-child{margin-bottom:0}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;margin:12px 0}
+td,th{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{background:var(--navy);color:white;font-weight:500}tr.focus{background:var(--wash);font-weight:bold;color:var(--teal)}
+.figure{overflow-x:auto;margin:8px 0 2px}svg{width:100%;min-width:475px;display:block}svg text{font-family:Arial,sans-serif;font-size:13px;fill:#465f73}svg .value{fill:var(--teal);font-weight:bold}
+button,select{border:1px solid #91adb0;padding:9px;background:#fff;border-radius:5px;color:var(--navy);cursor:pointer}label{display:grid;gap:4px}button:hover{border-color:var(--teal);background:var(--wash)}
+.chooser{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:18px 0 10px}
+.board{background:#102c39;color:white;padding:18px;border-radius:6px;margin:12px 0}.board .label{color:#8fe3d0}.bits{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;margin:6px 0 12px}.bits span,.bits button{display:grid;place-items:center;color:#aec3c9;border:0;border-radius:2px;background:#284859;font:600 12px/1 monospace;padding:0;aspect-ratio:1}
+.bits .on{background:#8fe3d0;color:#143943}.bits button:hover,.bits button:focus{outline:2px solid white}.board #status{color:#8fe3d0;font-weight:bold;font-size:14px}.board #status.warn{color:#ffd598}
+.tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:9px}.tag{padding:3px 7px;background:var(--wash)}.miss{color:var(--rust);background:#faece5}details{padding:10px 0}summary{cursor:pointer;font-weight:bold}.printed{display:none}
+@media(max-width:560px){body{font-size:15px}article{padding:18px 14px;margin:0 0 13px}.lead{font-size:16px}td,th{font-size:12px;padding:7px 3px}header,footer{font-size:10px}.board{padding:12px}.bits{gap:2px}.bits span,.bits button{font-size:10px;min-height:19px}.bits button{min-height:34px}.tag{font-size:11px;padding:4px}.chooser label{flex-grow:1}}
+@page{size:letter;margin:0}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{background:white;font-size:14px;line-height:1.4}main{width:auto}article{padding:35px 50px 28px;height:1054px;break-after:page;margin:0;box-shadow:none;display:flex;flex-direction:column}article:last-child{break-after:auto}article>*{flex-shrink:0}footer{margin-top:auto}header,footer{font-size:11px}h1,h2{font-size:36px;margin-top:22px}.lead{font-size:16px}h3{margin-top:14px;font-size:17px}.sm,small{font-size:13px}.note{margin-top:12px}td,th{padding:7px 6px;font-size:13px}.figure{margin:0;overflow:visible}.figure svg{height:200px}.screen,.chooser,details{display:none}.printed{display:block}.board{margin:10px 0;padding:16px}.bits{margin-bottom:9px}}
+</style></head>
+<body><main><noscript>For live controls, open this report in a browser with JavaScript enabled. The example below is shown at its starting values.</noscript>
+<article><header><b>ENCABULATOR &nbsp; / &nbsp; STUDY 04</b><span>13 DEC 2026 &nbsp; · &nbsp; 01 / 02</span></header>
+<h1>When discoveries become tools</h1>
+<p class="lead">A search program learned new ways to encode cellular automata. In 256 fresh runs, letting those encodings edit other encodings raised expected coverage by <b>0.71 percentage points</b> over a trained control with fixed editors.</p>
+<h3>How often did a new encoding prove a relationship?</h3>
+<p class="sm">Expected share of held-out source families solved, averaged across six- and seven-bit windows. Each method gets 512 attempts per width.</p>
+<div class="figure"><svg viewBox="0 0 690 210" role="img" aria-label="Coverage grew from 9.48 to 13.85 percent in six generations. The trained control finished at 13.14 percent." id="chart"><path stroke="#d6e1e1" d="M43 168H680"/><text x="36" text-anchor="end" y="172">9%</text><path stroke="#d6e1e1" d="M43 142H680"/><text x="36" text-anchor="end" y="146">10%</text><path stroke="#d6e1e1" d="M43 116H680"/><text x="36" text-anchor="end" y="120">11%</text><path stroke="#d6e1e1" d="M43 90H680"/><text x="36" text-anchor="end" y="94">12%</text><path stroke="#d6e1e1" d="M43 64H680"/><text x="36" text-anchor="end" y="68">13%</text><path stroke="#d6e1e1" d="M43 38H680"/><text x="36" text-anchor="end" y="42">14%</text><path stroke="#ad542f" stroke-dasharray="5 4" stroke-width="1.6" d="M43 60.249086599999984H675"/><text x="677" y="77.256" text-anchor="end" style="fill:#a74021">Frozen · final</text><polyline fill="none" stroke="#006f67" stroke-width="3.5" points="56,155.57409326 139,110.20932627999997 222,84.13695658 305,65.92488426 388,51.66395940000001 471,45.755896199999995 554,41.8377287"/><circle r="5" fill="#006f67" stroke="white" cx="56" cy="155.57409326"/><text class="value" text-anchor="middle" x="56" y="142.57409326">9.48%</text><text text-anchor="middle" x="56" y="192">G0</text><circle r="5" fill="#006f67" stroke="white" cx="139" cy="110.20932627999997"/><text class="value" text-anchor="middle" x="139" y="97.20932627999997">11.22%</text><text text-anchor="middle" x="139" y="192">G1</text><circle r="5" fill="#006f67" stroke="white" cx="222" cy="84.13695658"/><text class="value" text-anchor="middle" x="222" y="71.13695658">12.23%</text><text text-anchor="middle" x="222" y="192">G2</text><circle r="5" fill="#006f67" stroke="white" cx="305" cy="65.92488426"/><text class="value" text-anchor="middle" x="305" y="52.92488426">12.93%</text><text text-anchor="middle" x="305" y="192">G3</text><circle r="5" fill="#006f67" stroke="white" cx="388" cy="51.66395940000001"/><text class="value" text-anchor="middle" x="388" y="38.66395940000001">13.47%</text><text text-anchor="middle" x="388" y="192">G4</text><circle r="5" fill="#006f67" stroke="white" cx="471" cy="45.755896199999995"/><text class="value" text-anchor="middle" x="471" y="32.755896199999995">13.70%</text><text text-anchor="middle" x="471" y="192">G5</text><circle r="5" fill="#006f67" stroke="white" cx="554" cy="41.8377287"/><text class="value" text-anchor="middle" x="554" y="28.8377287">13.85%</text><text text-anchor="middle" x="554" y="192">G6</text></svg></div>
+<p class="sm screen" style="display:none" id="fallback">Coverage at generations 0 through 6 was 9.48%, 11.22%, 12.23%, 12.93%, 13.47%, 13.70% and 13.85%.</p>
+<h3>Two different tests of recursion</h3>
+<table><thead><tr><th>Search after six generations</th><th>Coverage</th><th>Full search advantage</th><th>97.5% interval</th></tr></thead>
+<tbody><tr><td>Frozen editing tools</td><td>13.14%</td><td>+0.708 pp</td><td>+0.459 to +0.955</td></tr>
+<tr><td>Direct self-use blocked</td><td>13.76%</td><td>+0.091 pp</td><td>−0.008 to +0.209</td></tr>
+<tr class="focus"><td>Full recursive search</td><td>13.85%</td><td>—</td><td>—</td></tr></tbody></table>
+<p class="sm">Intervals resample paired runs. Each run trains on 42 families and tests on 41. The same finite family pool appears across splits. “pp” means percentage points.</p>
+<div class="note"><p><b>Reusing learned editors helped.</b> The full search beat the frozen control in 175 runs, tied in 10 and lost in 71. Evidence for an extra benefit from applying a learned encoding directly to itself was inconclusive.</p></div>
+<h3>How this changes the first result</h3>
+<p>The initial 48 runs solved 544 of 3,936 cases versus 537 for the trained control. The 95% interval crossed zero. A reference using exhaustive four-bit enumeration solved 596. That first experiment missed its stated goal.</p>
+<p>The follow-up fixed two comparisons before drawing 256 fresh splits. It averaged over all possible test draws from the same grammar. Gains slowed across generations. The evidence concerns a bounded Boolean search with a fixed verifier and fixed learning algorithm.</p>
+<footer><span>RESEARCH / RECURSIVE / CODES</span><span>48 INITIAL RUNS &nbsp; + &nbsp; 256 NEW SPLITS</span></footer></article>
+<article><header><b>ENCABULATOR &nbsp; / &nbsp; THE WITNESS</b><span>13 DEC 2026 &nbsp; · &nbsp; 02 / 02</span></header>
+<h2>One code, three pairs of rules</h2>
+<p class="lead">A learned seven-bit code makes two routes agree on every binary ring. Update the ring and encode it, or encode it first and update it with a different rule.</p>
+<div class="chooser"><label class="label">Rule pair<select id="pair"><option>42 → 34</option><option>76 → 4</option><option selected>247 → 209</option></select></label>
+<label class="label">Encoding<select id="width"><option value="7">Learned · 7 bits</option><option value="6">Minimum · 6 bits</option><option value="2">Adjacent AND · 2 bits</option></select></label><button id="random">New ring</button><button id="reset">Reset</button></div>
+<small class="screen">Flip input bits to change the ring. The last bit wraps around to the first.</small>
+<div class="board"><div class="label">INPUT RING</div><div id="ring" class="bits"><button aria-pressed="true" aria-label="Bit 1" class="on" onclick="toggle(0)">1</button><button aria-pressed="false" aria-label="Bit 2" class="" onclick="toggle(1)">0</button><button aria-pressed="false" aria-label="Bit 3" class="" onclick="toggle(2)">0</button><button aria-pressed="true" aria-label="Bit 4" class="on" onclick="toggle(3)">1</button><button aria-pressed="true" aria-label="Bit 5" class="on" onclick="toggle(4)">1</button><button aria-pressed="true" aria-label="Bit 6" class="on" onclick="toggle(5)">1</button><button aria-pressed="false" aria-label="Bit 7" class="" onclick="toggle(6)">0</button><button aria-pressed="true" aria-label="Bit 8" class="on" onclick="toggle(7)">1</button><button aria-pressed="true" aria-label="Bit 9" class="on" onclick="toggle(8)">1</button><button aria-pressed="false" aria-label="Bit 10" class="" onclick="toggle(9)">0</button><button aria-pressed="false" aria-label="Bit 11" class="" onclick="toggle(10)">0</button><button aria-pressed="true" aria-label="Bit 12" class="on" onclick="toggle(11)">1</button><button aria-pressed="true" aria-label="Bit 13" class="on" onclick="toggle(12)">1</button><button aria-pressed="true" aria-label="Bit 14" class="on" onclick="toggle(13)">1</button><button aria-pressed="false" aria-label="Bit 15" class="" onclick="toggle(14)">0</button><button aria-pressed="false" aria-label="Bit 16" class="" onclick="toggle(15)">0</button><button aria-pressed="false" aria-label="Bit 17" class="" onclick="toggle(16)">0</button><button aria-pressed="false" aria-label="Bit 18" class="" onclick="toggle(17)">0</button><button aria-pressed="true" aria-label="Bit 19" class="on" onclick="toggle(18)">1</button><button aria-pressed="true" aria-label="Bit 20" class="on" onclick="toggle(19)">1</button></div>
+<div class="label" id="top">RULE 247 THEN ENCODE</div><div id="route1" class="bits"><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span></div>
+<div class="label" id="bottom">ENCODE THEN RULE 209</div><div id="route2" class="bits"><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span><span class="on">1</span><span class="on">1</span><span class="">0</span><span class="">0</span><span class="on">1</span></div>
+<div id="status" aria-live="polite">Routes agree   ·   512 / 512 local cases   ·   8 / 8 triples</div></div>
+<div id="contexts" class="tags"><span class="tag ">000</span><span class="tag ">001</span><span class="tag ">010</span><span class="tag ">011</span><span class="tag ">100</span><span class="tag ">101</span><span class="tag ">110</span><span class="tag ">111</span></div>
+<p class="sm" id="detail">All eight target neighborhoods occur for this 7-bit encoding.</p>
+<p class="sm">The colored triples above come from the exhaustive check, independent of the example ring. Every local input can occur on some ring. Checking each possible local input proves agreement for all lengths.</p>
+<h3>The discovery that produced this code</h3>
+<p>In run 3, generation five found an operator that translated rule 127 to 55. Generation six fed its own output into its second input. The result translated rule 72 to 4. Applied to a fresh target, that operator produced a seven-bit code proving all three pairs below.</p>
+<table><tr><th>Source rule</th><th>Encoded rule</th><th>Local inputs checked</th><th>Triples reached</th></tr>
+<tr><td>42</td><td>34</td><td>512 / 512</td><td>8 / 8</td></tr><tr><td>76</td><td>4</td><td>512 / 512</td><td>8 / 8</td></tr><tr><td>247</td><td>209</td><td>512 / 512</td><td>8 / 8</td></tr></table>
+<p>Blocking just that self-application and refilling its attempt dropped the selected run from 17 to 13 solved cases. Restoring it recovered all four. This example was chosen after seeing the results.</p>
+<div class="note"><p><b>Why six bits is the minimum.</b> Adjacent AND already makes the three equations true, but its outputs lack 101. All five solutions at width five omit that triple too. Exactly three six-bit tables satisfy the equations and reach all eight triples.</p></div>
+<details><summary>Inspect the seven-bit formula</summary><p>For consecutive bits a through g, the code returns one if f and g are both one, or if d, e and f are one, c is zero, and at least one of a and b is zero. The six-bit code returns one if the last two bits are one or if the full input is 001110.</p></details>
+<p class="sm">The general family argument and finite search are in THEOREM.md and joint.py. The family has not been externally reviewed or checked for historical priority.</p>
+<footer><span>LOCAL IDENTITIES &nbsp; / &nbsp; EXACT VERIFICATION</span><span>RESEARCH BRANCH &nbsp; · &nbsp; STUDY 04</span></footer></article>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const values=[9.47791949,11.22271822,12.22550167,12.92596599,13.47446310,13.70169630,13.85239505];
+const X=i=>56+i*83,Y=n=>168-(n-9)*26;
+let svg='';
+for (let n=9;n<=14;n++)svg+='<path stroke="#d6e1e1" d="M43 '+Y(n)+'H680"/><text x="36" text-anchor="end" y="'+(Y(n)+4)+'">'+n+'%</text>';
+svg+='<path stroke="#ad542f" stroke-dasharray="5 4" stroke-width="1.6" d="M43 '+Y(13.1442659)+'H675"/><text x="677" y="'+(Y(13.144)+17)+'" text-anchor="end" style="fill:#a74021">Frozen · final</text>';
+svg+='<polyline fill="none" stroke="#006f67" stroke-width="3.5" points="'+values.map((n,i)=>X(i)+','+Y(n)).join(' ')+'"/>';
+values.forEach((n,i)=>svg+='<circle r="5" fill="#006f67" stroke="white" cx="'+X(i)+'" cy="'+Y(n)+'"/><text class="value" text-anchor="middle" x="'+X(i)+'" y="'+(Y(n)-13)+'">'+n.toFixed(2)+'%</text><text text-anchor="middle" x="'+X(i)+'" y="192">G'+i+'</text>');
+$('chart').innerHTML=svg;
+const seed='10011101100111000011';let x=Array.from(seed,Number);
+const pairs=[[42,34],[76,4],[247,209]];
+const masks={7:0x888888888888c8888888c8888888c888n,6:0x888888888888c888n,2:8n};
+function bit(t,args){return Number((BigInt(t)>>BigInt(args.reduce((v,q)=>2*v+q,0)))&1n)}
+function code(v,k){return bit(masks[k],v)}
+function ringMap(a,n,start,fun){return a.map((_,i)=>fun(Array.from({length:n},(_,j)=>a[(i+j+start+a.length)%a.length])))}
+function show(id,v){$(id).innerHTML=v.map((n,i)=>id==='ring'?'<button aria-pressed="'+!!n+'" aria-label="Bit '+(i+1)+'" class="'+(n?'on':'')+'" onclick="toggle('+i+')">'+n+'</button>':'<span class="'+(n?'on':'')+'">'+n+'</span>').join('')}
+function toggle(i){x[i]^=1;draw();$('ring').children[i].focus({preventScroll:true})}
+function draw(){
+ const k=+$('width').value,[r,s]=pairs[$('pair').selectedIndex];
+ const h=v=>ringMap(v,k,0,w=>code(w,k)), step=(v,t)=>ringMap(v,3,-1,w=>bit(t,w));
+ const a=h(step(x,r)),b=step(h(x),s);show('ring',x);show('route1',a);show('route2',b);
+ $('top').textContent='RULE '+r+' THEN ENCODE';$('bottom').textContent='ENCODE THEN RULE '+s;
+ let seen=new Set(),checked=0,n=2**(k+2);
+ for(let j=0;j<n;j++){
+   const w=Array.from(j.toString(2).padStart(k+2,'0'),Number);
+   const y=[0,1,2].map(i=>code(w.slice(i,i+k),k));
+   const v=Array.from({length:k},(_,i)=>bit(r,w.slice(i,i+3)));
+   seen.add(y.join(''));checked+=Number(code(v,k)===bit(s,y))
+ }
+ $('contexts').innerHTML=Array.from({length:8},(_,j)=>j.toString(2).padStart(3,'0')).map(t=>'<span class="tag '+(seen.has(t)?'':'miss')+'">'+t+'</span>').join('');
+ const ok=a.join('')===b.join('')&&checked===n;
+ $('status').textContent=(ok?'Routes agree':'Mismatch')+'   ·   '+checked+' / '+n+' local cases   ·   '+seen.size+' / 8 triples';
+ $('status').className=ok&&seen.size===8?'':'warn';
+ $('detail').textContent=seen.size===8?'All eight target neighborhoods occur for this '+k+'-bit encoding.':'The equations still hold. The target rule’s response to 101 is never tested.';
+}
+$('width').onchange=$('pair').onchange=draw;
+$('random').onclick=()=>{x=x.map(()=>Number(Math.random()<.5));draw()};
+$('reset').onclick=()=>{x=Array.from(seed,Number);$('width').value='7';$('pair').selectedIndex=2;draw()};
+draw();
+</script></body></html>

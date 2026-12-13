@@ -1,6 +1,10 @@
 # Can a mathematical search program improve its own editor?
 
-**Research fork · 13 December 2026 · three completed experiments**
+**Research fork · 13 December 2026 · four completed experiments and a follow-up replication**
+
+**[Study 4 · Learning new representations](codes/README.md)** tests whether a discovered Boolean coordinate can become a productive operator. The first comparison was inconclusive. In 256 new random splits of the same finite task, the learned editors improved expected coverage by 0.708 percentage points over frozen editors. A [shared recoding of three different rules](codes/THEOREM.md) has a six-bit minimum under the stated coverage requirement. The commands below cover the first three experiments. The fourth has its own replay instructions.
+
+## Earlier studies
 
 Across 24 independent lineages per study, the best design learned to select cheaper test sets. Its sixth generation reduced cost by 0.898% against the starting editor. Its advantage against a library trained just as long with the original editing mechanism was 0.023%, with a paired 95% interval from −0.095% to +0.133%. None of the three designs met the prespecified criteria for recursive improvement.
 
@@ -61,4 +65,4 @@ Each experiment was committed before fitting. Each archive was committed before 
 
 The matched-editor design follows the editor versus target distinction in [Waiting for Gödel](https://arxiv.org/abs/2612.06167). The original code is preserved at [f8169b1](https://github.com/HMarcusWH/Riemann-Encabulator-2/tree/f8169b150b069919f16097961994059162c61d1e). All changes in this study are under this directory plus a pointer in the root README. The upstream package, verification scripts and historical evidence are unchanged.
 
-A stronger follow-up would let the system invent new mathematical representations and test on externally supplied families. The highest priority is to distinguish useful composition from equally budgeted random search. In the third trial, random proposals with retention remained competitive.
+Study 4 subsequently tested representation learning on elementary automata. Testing on externally supplied families remains open. The highest priority is to distinguish useful composition from equally budgeted random search. In the third trial, random proposals with retention remained competitive.
