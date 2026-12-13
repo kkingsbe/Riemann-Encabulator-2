@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the editor · Encabulator 06A</title>
+<style>
+:root{color-scheme:dark;--ink:#eff5fb;--muted:#a4b7cc;--line:#2c4052;--bg:#09131d;--p:#101f2c;--act:#5cdec1;--pass:#f7b474}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:32px 28px}header,.bar,.points,.legend,.controls,.stepper{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,.tag,.mono{font:12px/1.5 ui-monospace,monospace;letter-spacing:.06em;color:var(--muted)}
+header{border-bottom:1px solid var(--line);padding-bottom:15px}header b,.active{color:var(--act)}.passive{color:var(--pass)}
+h1{font-size:clamp(31px,5vw,49px);letter-spacing:-.04em;line-height:1.11;margin:28px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0}p{margin:8px 0;color:var(--muted);max-width:78ch}
+section{border:1px solid var(--line);padding:23px;background:var(--p);border-radius:18px;margin-top:22px}
+.legend{justify-content:flex-start;font-size:13px;gap:24px;margin-top:12px}
+.legend span:before{display:inline-block;content:"";width:10px;height:10px;background:currentColor;margin-right:7px;border-radius:100%}
+.legend .passive:before{border-radius:1px}
+.points{align-items:flex-start;gap:12px;margin:16px 0} .num{display:block;letter-spacing:-.04em;font-size:32px;line-height:1.2;font-weight:600}
+small{color:var(--muted);font-size:13px}.points>div{min-width:22%} .tag{font-size:11px}
+#chart{width:100%;height:233px;display:block;overflow:visible;touch-action:pan-y}
+input,button,select{font:inherit;color:var(--ink);background:#0a1723;accent-color:var(--act);border:1px solid #456077;border-radius:8px;padding:5px 9px}
+input[type=range]{width:100%;padding:0;height:24px;cursor:pointer;margin:0;display:block}
+input[type=number]{width:76px}button{cursor:pointer}button:hover,button:focus{border-color:var(--act)}button:disabled{opacity:.42}
+.stepper{margin-top:14px}.stepper div{flex:1}.stepper b{min-width:44px;text-align:center;color:var(--act)}
+.controls{justify-content:flex-start;margin:18px 0}label{color:var(--muted);font-size:14px}input,button,select{font-size:16px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+td:nth-child(n+2),th:nth-child(n+2){text-align:right}th{font-weight:500;font-size:12px;color:var(--muted)}
+.prog{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:16px 0}
+.prog>div{background:#0b1824;border-radius:10px;padding:16px}
+.prog strong{font-size:13px}.instr{display:block;padding:5px 2px;font:12px/1.5 ui-monospace,monospace;color:var(--muted)}
+.instr b{color:var(--ink)}.instr.chg{background:#123935;color:var(--act)}.instr.alt{background:#392e24;color:var(--pass)}.foot{font-size:13px}
+@media(max-width:620px){main{padding:18px 12px}header{font-size:10px}section{padding:16px 13px}.num{font-size:23px}.tag{font-size:10px}.prog{grid-template-columns:1fr}th,td{padding:8px 4px;font-size:12px}.points{gap:6px}.points>div{min-width:26%}small{font-size:12px}#chart{height:198px}.legend{gap:14px}}
+</style></head><body><main>
+<header><b>ENCABULATOR / 06A</b><span>13 DEC 2026 · OFFLINE</span></header>
+<h1>What did the editor learn?</h1>
+<p>Follow two editors as they learn to change one instruction in an unfamiliar solver. Both keep a history. One chooses most of its training edits using past results. The other trains on random edits.</p>
+<section>
+<div class="bar"><h2>Exact solve rate</h2><span class="tag">192 RUNS · 2,304 SOLVERS</span></div>
+<div class="legend"><span class="active">Self-directed</span><span class="passive">Random training</span></div>
+<div class="points"><div><small>Self-directed</small><b id="mv" class="num active"></b></div><div><small>Random training</small><b id="pv" class="num passive"></b></div><div><small>Difference</small><b class="num" id="diff"></b></div></div>
+<svg id="chart" role="img" aria-label="Both editors improve from 20.51 percent to around 21.5 percent across eight generations"></svg>
+<div class="stepper"><button id="prev" aria-label="Previous generation">−</button><div><input id="gen" type="range" min="0" max="8" value="8" aria-label="Training generation"></div><button id="next" aria-label="Next generation">+</button><b id="out">G8</b></div>
+<p id="explain" class="foot"></p>
+</section>
+<section><div class="bar"><h2>Inspect a solver</h2><span class="tag" id="label"></span></div>
+<p class="foot">Each editor gets the same 64 possible changes. It tests eight on calibration problems and keeps the winner, including the unchanged program if it ties. The table counts exact solutions on separate test problems.</p>
+<div class="controls"><label>Run <input type="number" id="run" value="1" min="1" max="192"></label><label>Solver <input type="number" id="group" value="1" min="1" max="12"></label><button id="advance">Next solver →</button></div>
+<table><thead><tr><th>Program</th><th>4-bit</th><th>5-bit</th><th>Mean</th></tr></thead><tbody id="tbody"></tbody></table>
+<div class="prog" id="prog"></div>
+<p class="foot">Highlighted lines show the replacement instruction. The previous operation appears beneath it. If an edit only changes unused bits, the words can look identical. A single solver can behave very differently from the average.</p>
+</section>
+<p class="foot" style="margin-top:18px">Both widths count equally. At G8 the paired difference was −0.063 percentage points, with a 99.29% interval from −0.272 to +0.151. See the report for the follow-up on informative training edits and the larger replication.</p>
+</main>
+<script>
+const D=__DATA__;
+const el=id=>document.getElementById(id), pct=v=>v.toFixed(2)+'%', delta=v=>(v<0?'−':v>0?'+':'')+Math.abs(v).toFixed(3);
+function chart(g){
+ const svg=el('chart'),w=svg.clientWidth,h=svg.clientHeight,x=i=>46+i*(w-62)/8,y=v=>12+(21.6-v)*(h-42)/1.2;
+ let s='';
+ for(let i=0;i<5;i++){
+   let v=20.4+.3*i;
+   s+='<line x1="42" x2="'+(w-6)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#314454"/><text fill="#a4b7cc" font-size="11" x="35" y="'+(y(v)+4)+'" text-anchor="end">'+v.toFixed(1)+'%</text>';
+ }
+ s+='<line x1="'+x(g)+'" x2="'+x(g)+'" y1="4" y2="'+(h-21)+'" stroke="#849bad" stroke-dasharray="3 3"/>';
+ for(let i=0;i<=8;i++) s+='<text fill="'+(i===g?'#fff':'#95a8bb')+'" font-size="11" x="'+x(i)+'" y="'+(h-4)+'" text-anchor="middle">G'+i+'</text>';
+ for(const k of [1,0]){
+  let c=k?'#f7b474':'#5cdec1';
+  let pts=Array.from({length:9},(_,i)=>[x(i),y(D.mean[i?1+i+8*k:1])]);
+  s+='<polyline fill="none" stroke="'+c+'" stroke-width="2.4" points="'+pts.map(p=>p.join(',')).join(' ')+'" '+(k?'stroke-dasharray="5 3"':'')+'/>';
+  pts.forEach(([u,v],i)=>{let r=i===g?5.5:3.2;s+=k?'<rect x="'+(u-r)+'" y="'+(v-r)+'" width="'+2*r+'" height="'+2*r+'" fill="'+c+'"/>':'<circle cx="'+u+'" cy="'+v+'" r="'+r+'" stroke="#101f2c" fill="'+c+'"/>'});
+ }
+ svg.innerHTML=s;
+}
+const guard=['always','½ chance','¼ chance','⅛ chance','stalled','recent gain','late','off'],op=['flip one bit','flip a mask','copy','cross','intersect','union','xor','splice'],src=['best','other','elite','random'];
+function describe(b){return b>=224?'off':guard[b>>5]+' · '+op[b%8]+(b%8>1?' '+src[b>>3&3]:'')}
+function show(){
+ const g=+el('gen').value,a=1+g,b=g?9+g:1;
+ el('prev').disabled=!g;el('next').disabled=g===8;
+ el('out').textContent='G'+g;el('label').textContent='GENERATION '+g;
+ el('mv').textContent=pct(D.mean[a]);el('pv').textContent=pct(D.mean[b]);el('diff').textContent=delta(D.mean[a]-D.mean[b])+' pp';
+ el('explain').textContent=g===0?'With no history, both editors test the first eight changes in a random deck.':g===1?'Both editors learned from the same first 96 changes. They diverge in generation two.':('Each editor has seen '+(96*g)+' training edits per run. The self-directed editor now scores '+delta(D.mean[a]-D.mean[1])+' percentage points above G0.');
+ chart(g);
+ const handle=(id,limit)=>Math.max(1,Math.min(limit,Math.floor(+el(id).value||1)))-1;
+ const [n,groups]=D.cases[handle('run',192)], [parent,rows]=groups[handle('group',12)];
+ let table='', cards='';
+ for(const [title,j,cls] of [['Original',0,''],['Self-directed',a,'active'],['Random training',b,'passive']]){
+  const [patch,u,v]=rows[j],pos=patch>>8;
+  table+='<tr><td class="'+cls+'">'+title+'</td><td>'+u+'/'+n[0]+'</td><td>'+v+'/'+n[1]+'</td><td>'+pct(50*(u/n[0]+v/n[1]))+'</td></tr>';
+  if(!j) continue;
+  cards+='<div><strong class="'+cls+'">'+title+'</strong>';
+  parent.forEach((z,i)=>{let changed=i===pos,byte=changed?(patch&255):z;
+   cards+='<span class="instr '+(changed?(j===a&&cls==='active'?'chg':'alt'):'')+'">'+(1+i)+' <b>'+byte.toString(16).padStart(2,'0')+'</b> '+describe(byte)+'</span>';
+  });
+  cards+='<small>'+(patch<0?'Original retained':'Slot '+(pos+1)+' previously ran '+describe(parent[pos])+' (0x'+parent[pos].toString(16).padStart(2,'0')+')')+'</small></div>';
+ }
+ el('tbody').innerHTML=table;el('prog').innerHTML=cards;
+}
+el('next').onclick=()=>{el('gen').stepUp();show()};el('prev').onclick=()=>{el('gen').stepDown();show()};
+el('gen').oninput=show;
+for(const id of ['run','group'])el(id).onchange=()=>{const n=el(id);n.value=Math.max(1,Math.min(+n.max,Math.floor(+n.value||1)));show()};
+el('advance').onclick=()=>{if(+el('group').value<12)el('group').stepUp();else{el('group').value=1;el('run').value=(+el('run').value%192)+1}show()};
+window.addEventListener('resize',show);show();
+</script></body></html>
