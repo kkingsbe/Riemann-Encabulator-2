@@ -67,3 +67,11 @@ jobs:
           python -m research.recursive.ranking.bound
           python -m research.recursive.ranking.permutation
           python -m research.recursive.ranking.example
+      - name: Study 8D structural ranking, transfer and forbidden words
+        run: |
+          python -m unittest -v research.recursive.structural.test_structural
+          python -m research.recursive.structural.build
+          python -m research.recursive.structural.audit research/recursive/structural/results --jobs 2
+          python -m research.recursive.structural.run replay research/recursive/structural/results --jobs 2
+          python -m research.recursive.structural.diagnose
+          python -m research.recursive.structural.obstruction

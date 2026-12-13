@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Study 8D · Ranking by mathematical properties](structural/README.md)** solved 83.75% at six bits and 61.38% on the original seven-bit test. Reordering the same proposals preserved all 162,696 decision traces. Feedback hurt on a separate two-gate test, and the combined order won on new rule pairs. A [forbidden-word proof](structural/OBSTRUCTION.md) explains a recurring failure on four pairs and suggests a test for Study 8E.
+
 **[Study 8C · Learning from failed checks](ranking/README.md)** limited each solver to three tool proposals. In 1,024 paired runs, feedback raised six-bit solve rates from 69.72% for the best fixed triple to 72.93%. At seven bits it solved 49.94%, behind the original combined order at 55.27%. An [exact finite bound](ranking/BOUND.md) shows that three feedback-guided choices could outperform every fixed triple at both widths.
 
 **[Study 8B · Choosing between constructions](routing/README.md)** tested composition and gate substitution across 1,024 paired runs. Removing the learned choice reduced six-bit solves from 80.46% to 73.00%. A fixed rule that tried matching compositions first and used spare slots for gates solved 92.21% at six bits and 81.34% at seven. A [minimum cover](routing/COVER.md) uses 22 fixed composites to cover the 28 pairs outside Study 8's gate construction.

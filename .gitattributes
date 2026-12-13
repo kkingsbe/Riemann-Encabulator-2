@@ -10,6 +10,8 @@ research/recursive/**/seed text eol=lf
 research/recursive/**/*.seed text eol=lf
 research/recursive/scaling/baseline.sha256 text eol=lf
 *.json text eol=lf
+# The 8D source lock includes the pilot's original Windows line endings.
+research/recursive/structural/pilot.json -text whitespace=cr-at-eol
 *.tsv text eol=lf
 *.md text eol=lf
 *.toml text eol=lf

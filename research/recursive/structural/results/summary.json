@@ -1,0 +1,770 @@
+{
+  "advance": false,
+  "alpha": 0.00078125,
+  "double": {
+    "combined": {
+      "accepted": 1024,
+      "first": 464,
+      "gain": 8889,
+      "harm": 20,
+      "permuted": 13177,
+      "proved": 2268,
+      "raw": 10410,
+      "same": 3,
+      "sixty": 0,
+      "two": 620,
+      "useful": 0
+    },
+    "expert": 1521,
+    "fixed": {
+      "accepted": 1024,
+      "first": 470,
+      "gain": 10389,
+      "harm": 11,
+      "proved": 2651,
+      "raw": 11910,
+      "sixty": 0,
+      "two": 752,
+      "useful": 0
+    },
+    "masked": {
+      "accepted": 1024,
+      "first": 4683,
+      "gain": 35399,
+      "harm": 1,
+      "proved": 8960,
+      "raw": 36920,
+      "sixty": 0,
+      "two": 1022,
+      "useful": 2
+    },
+    "memory": {
+      "accepted": 1024,
+      "first": 758,
+      "gain": 11873,
+      "harm": 4,
+      "proved": 3018,
+      "raw": 13394,
+      "sixty": 0,
+      "two": 887,
+      "useful": 0
+    },
+    "n": 173216,
+    "positional": {
+      "accepted": 1024,
+      "first": 396,
+      "gain": 8828,
+      "harm": 12,
+      "permuted": 13772,
+      "proved": 2252,
+      "raw": 10349,
+      "same": 2,
+      "sixty": 0,
+      "two": 725,
+      "useful": 0
+    },
+    "random": {
+      "accepted": 1024,
+      "first": 1112,
+      "gain": 12405,
+      "harm": 4,
+      "proved": 3148,
+      "raw": 13926,
+      "sixty": 0,
+      "two": 871,
+      "useful": 0
+    },
+    "severity": {
+      "accepted": 1024,
+      "first": 4625,
+      "gain": 33769,
+      "harm": 1,
+      "proved": 8549,
+      "raw": 35290,
+      "sixty": 0,
+      "two": 1022,
+      "useful": 2
+    },
+    "static": {
+      "accepted": 1024,
+      "first": 4637,
+      "gain": 35010,
+      "harm": 1,
+      "proved": 8862,
+      "raw": 36531,
+      "sixty": 0,
+      "two": 1021,
+      "useful": 2
+    },
+    "structural": {
+      "accepted": 1024,
+      "first": 4683,
+      "gain": 33847,
+      "harm": 1,
+      "permuted": 33847,
+      "proved": 8572,
+      "raw": 35368,
+      "same": 43304,
+      "sixty": 0,
+      "two": 1021,
+      "useful": 2
+    }
+  },
+  "double_mean": {
+    "combined": {
+      "effect": 0.14518131132910156,
+      "interval": [
+        0.13547284186200637,
+        0.15451461201980368
+      ],
+      "losses": 43,
+      "passed": true,
+      "wins": 956
+    },
+    "fixed": {
+      "effect": 0.13555243444433593,
+      "interval": [
+        0.1265793382897194,
+        0.144371512632306
+      ],
+      "losses": 47,
+      "passed": true,
+      "wins": 943
+    },
+    "masked": {
+      "effect": -0.009187801094726562,
+      "interval": [
+        -0.011908142083451843,
+        -0.006612655258216855
+      ],
+      "losses": 358,
+      "passed": false,
+      "wins": 140
+    },
+    "memory": {
+      "effect": 0.12762996739648438,
+      "interval": [
+        0.11885615983449326,
+        0.13676043868820345
+      ],
+      "losses": 50,
+      "passed": true,
+      "wins": 943
+    },
+    "positional": {
+      "effect": 0.14623303137890625,
+      "interval": [
+        0.13695848631093063,
+        0.15531567385569306
+      ],
+      "losses": 50,
+      "passed": true,
+      "wins": 948
+    },
+    "random": {
+      "effect": 0.12594863879003906,
+      "interval": [
+        0.11673071188906249,
+        0.13499224107850036
+      ],
+      "losses": 62,
+      "passed": true,
+      "wins": 938
+    },
+    "severity": {
+      "effect": 0.0008642154150390625,
+      "interval": [
+        -0.002976552039955902,
+        0.0048017889207428
+      ],
+      "losses": 184,
+      "passed": false,
+      "wins": 164
+    },
+    "static": {
+      "effect": -0.006375134072265625,
+      "interval": [
+        -0.011268983645962525,
+        -0.001320331643408159
+      ],
+      "losses": 375,
+      "passed": false,
+      "wins": 191
+    }
+  },
+  "main": {
+    "combined": {
+      "accepted": 1024,
+      "first": 16723,
+      "gain": 80512,
+      "harm": 0,
+      "permuted": 54616,
+      "proved": 24176,
+      "raw": 118498,
+      "same": 3,
+      "sixty": 0,
+      "two": 1024,
+      "useful": 66
+    },
+    "expert": 37986,
+    "fixed": {
+      "accepted": 1024,
+      "first": 15372,
+      "gain": 105192,
+      "harm": 0,
+      "proved": 33096,
+      "raw": 143178,
+      "sixty": 209,
+      "two": 1024,
+      "useful": 557
+    },
+    "masked": {
+      "accepted": 1024,
+      "first": 29484,
+      "gain": 132825,
+      "harm": 0,
+      "proved": 40900,
+      "raw": 170811,
+      "sixty": 702,
+      "two": 1024,
+      "useful": 972
+    },
+    "memory": {
+      "accepted": 1024,
+      "first": 17744,
+      "gain": 77656,
+      "harm": 0,
+      "proved": 24999,
+      "raw": 115642,
+      "sixty": 9,
+      "two": 1024,
+      "useful": 79
+    },
+    "n": 205804,
+    "positional": {
+      "accepted": 1024,
+      "first": 15589,
+      "gain": 112485,
+      "harm": 0,
+      "permuted": 59285,
+      "proved": 35391,
+      "raw": 150471,
+      "same": 4,
+      "sixty": 290,
+      "two": 1024,
+      "useful": 744
+    },
+    "random": {
+      "accepted": 1024,
+      "first": 8115,
+      "gain": 56385,
+      "harm": 0,
+      "proved": 18078,
+      "raw": 94371,
+      "sixty": 0,
+      "two": 1024,
+      "useful": 1
+    },
+    "severity": {
+      "accepted": 1024,
+      "first": 29474,
+      "gain": 133958,
+      "harm": 0,
+      "proved": 41257,
+      "raw": 171944,
+      "sixty": 724,
+      "two": 1024,
+      "useful": 981
+    },
+    "static": {
+      "accepted": 1024,
+      "first": 29472,
+      "gain": 132460,
+      "harm": 0,
+      "proved": 40822,
+      "raw": 170446,
+      "sixty": 689,
+      "two": 1024,
+      "useful": 968
+    },
+    "structural": {
+      "accepted": 1024,
+      "first": 29484,
+      "gain": 134370,
+      "harm": 0,
+      "permuted": 134370,
+      "proved": 41396,
+      "raw": 172356,
+      "same": 51451,
+      "sixty": 734,
+      "two": 1024,
+      "useful": 990
+    }
+  },
+  "main_mean": {
+    "combined": {
+      "effect": 0.25993927118066407,
+      "interval": [
+        0.25243533548160174,
+        0.2677619936493928
+      ],
+      "losses": 0,
+      "passed": true,
+      "wins": 1023
+    },
+    "fixed": {
+      "effect": 0.13941620096289062,
+      "interval": [
+        0.13056015635838852,
+        0.14799472368280717
+      ],
+      "losses": 45,
+      "passed": true,
+      "wins": 968
+    },
+    "masked": {
+      "effect": 0.007684510924804687,
+      "interval": [
+        0.005907599120526123,
+        0.009507464123247534
+      ],
+      "losses": 147,
+      "passed": true,
+      "wins": 426
+    },
+    "memory": {
+      "effect": 0.2729220482216797,
+      "interval": [
+        0.26362045259132155,
+        0.2822590494933365
+      ],
+      "losses": 0,
+      "passed": true,
+      "wins": 1024
+    },
+    "positional": {
+      "effect": 0.10368495230371094,
+      "interval": [
+        0.09701973481658249,
+        0.1104686253848862
+      ],
+      "losses": 53,
+      "passed": true,
+      "wins": 962
+    },
+    "random": {
+      "effect": 0.3783711019863281,
+      "interval": [
+        0.3699008616474525,
+        0.38695152892369844
+      ],
+      "losses": 0,
+      "passed": true,
+      "wins": 1024
+    },
+    "severity": {
+      "effect": 0.00202373238671875,
+      "interval": [
+        -0.00017544216171340942,
+        0.004343644884629073
+      ],
+      "losses": 207,
+      "passed": false,
+      "wins": 263
+    },
+    "static": {
+      "effect": 0.009467558953125,
+      "interval": [
+        0.006704500120181274,
+        0.012422526047079496
+      ],
+      "losses": 178,
+      "passed": true,
+      "wins": 448
+    }
+  },
+  "new": {
+    "combined": {
+      "accepted": 1024,
+      "first": 6709,
+      "gain": 42092,
+      "harm": 0,
+      "permuted": 19298,
+      "proved": 10588,
+      "raw": 42455,
+      "same": 0,
+      "sixty": 628,
+      "two": 1024,
+      "useful": 890
+    },
+    "expert": 363,
+    "fixed": {
+      "accepted": 1024,
+      "first": 4838,
+      "gain": 36158,
+      "harm": 0,
+      "proved": 9099,
+      "raw": 36521,
+      "sixty": 400,
+      "two": 1024,
+      "useful": 685
+    },
+    "masked": {
+      "accepted": 1024,
+      "first": 6888,
+      "gain": 34759,
+      "harm": 0,
+      "proved": 8754,
+      "raw": 35122,
+      "sixty": 282,
+      "two": 1024,
+      "useful": 534
+    },
+    "memory": {
+      "accepted": 1024,
+      "first": 4170,
+      "gain": 22092,
+      "harm": 0,
+      "proved": 5559,
+      "raw": 22455,
+      "sixty": 31,
+      "two": 1017,
+      "useful": 132
+    },
+    "n": 67700,
+    "positional": {
+      "accepted": 1024,
+      "first": 5111,
+      "gain": 36697,
+      "harm": 0,
+      "permuted": 19117,
+      "proved": 9235,
+      "raw": 37060,
+      "same": 0,
+      "sixty": 318,
+      "two": 1024,
+      "useful": 712
+    },
+    "random": {
+      "accepted": 1024,
+      "first": 2179,
+      "gain": 18948,
+      "harm": 0,
+      "proved": 4764,
+      "raw": 19311,
+      "sixty": 4,
+      "two": 1024,
+      "useful": 17
+    },
+    "severity": {
+      "accepted": 1024,
+      "first": 6888,
+      "gain": 35431,
+      "harm": 0,
+      "proved": 8922,
+      "raw": 35794,
+      "sixty": 296,
+      "two": 1024,
+      "useful": 563
+    },
+    "static": {
+      "accepted": 1024,
+      "first": 6878,
+      "gain": 34806,
+      "harm": 0,
+      "proved": 8767,
+      "raw": 35169,
+      "sixty": 288,
+      "two": 1024,
+      "useful": 533
+    },
+    "structural": {
+      "accepted": 1024,
+      "first": 6888,
+      "gain": 35096,
+      "harm": 0,
+      "permuted": 35096,
+      "proved": 8838,
+      "raw": 35459,
+      "same": 16925,
+      "sixty": 294,
+      "two": 1024,
+      "useful": 538
+    }
+  },
+  "runs": 1024,
+  "threshold": 50,
+  "useful": {
+    "combined": {
+      "effect": 0.90234375,
+      "interval": [
+        0.8717033386230468,
+        0.9306640625
+      ],
+      "losses": 0,
+      "passed": true,
+      "wins": 924
+    },
+    "fixed": {
+      "effect": 0.4228515625,
+      "interval": [
+        0.373046875,
+        0.470703125
+      ],
+      "losses": 1,
+      "passed": true,
+      "wins": 434
+    },
+    "masked": {
+      "effect": 0.017578125,
+      "interval": [
+        0.0029296875,
+        0.0341796875
+      ],
+      "losses": 4,
+      "passed": true,
+      "wins": 22
+    },
+    "memory": {
+      "effect": 0.8896484375,
+      "interval": [
+        0.8580314636230468,
+        0.919921875
+      ],
+      "losses": 0,
+      "passed": true,
+      "wins": 911
+    },
+    "positional": {
+      "effect": 0.240234375,
+      "interval": [
+        0.1962890625,
+        0.28357009887695384
+      ],
+      "losses": 3,
+      "passed": true,
+      "wins": 249
+    },
+    "random": {
+      "effect": 0.9658203125,
+      "interval": [
+        0.947265625,
+        0.9814453125
+      ],
+      "losses": 0,
+      "passed": true,
+      "wins": 989
+    },
+    "severity": {
+      "effect": 0.0087890625,
+      "interval": [
+        -0.00390625,
+        0.0224609375
+      ],
+      "losses": 5,
+      "passed": false,
+      "wins": 14
+    },
+    "static": {
+      "effect": 0.021484375,
+      "interval": [
+        0.0048828125,
+        0.0400390625
+      ],
+      "losses": 5,
+      "passed": true,
+      "wins": 27
+    }
+  },
+  "wide": {
+    "combined": {
+      "accepted": 1024,
+      "first": 24167,
+      "gain": 149762,
+      "harm": 0,
+      "permuted": 93114,
+      "proved": 37681,
+      "raw": 151927,
+      "same": 2,
+      "sixty": 295,
+      "two": 1024,
+      "useful": 769
+    },
+    "expert": 2165,
+    "fixed": {
+      "accepted": 1024,
+      "first": 17458,
+      "gain": 133047,
+      "harm": 0,
+      "proved": 33462,
+      "raw": 135212,
+      "sixty": 104,
+      "two": 1024,
+      "useful": 518
+    },
+    "masked": {
+      "accepted": 1024,
+      "first": 28142,
+      "gain": 163653,
+      "harm": 0,
+      "proved": 41235,
+      "raw": 165818,
+      "sixty": 545,
+      "two": 1024,
+      "useful": 905
+    },
+    "memory": {
+      "accepted": 1024,
+      "first": 17630,
+      "gain": 105463,
+      "harm": 0,
+      "proved": 26539,
+      "raw": 107628,
+      "sixty": 1,
+      "two": 1024,
+      "useful": 84
+    },
+    "n": 271764,
+    "positional": {
+      "accepted": 1024,
+      "first": 17451,
+      "gain": 134968,
+      "harm": 0,
+      "permuted": 99908,
+      "proved": 33947,
+      "raw": 137133,
+      "same": 4,
+      "sixty": 90,
+      "two": 1024,
+      "useful": 498
+    },
+    "random": {
+      "accepted": 1024,
+      "first": 12091,
+      "gain": 97716,
+      "harm": 0,
+      "proved": 24603,
+      "raw": 99881,
+      "sixty": 2,
+      "two": 1024,
+      "useful": 52
+    },
+    "severity": {
+      "accepted": 1024,
+      "first": 28163,
+      "gain": 165012,
+      "harm": 0,
+      "proved": 41579,
+      "raw": 167177,
+      "sixty": 582,
+      "two": 1024,
+      "useful": 913
+    },
+    "static": {
+      "accepted": 1024,
+      "first": 28223,
+      "gain": 163907,
+      "harm": 0,
+      "proved": 41299,
+      "raw": 166072,
+      "sixty": 543,
+      "two": 1024,
+      "useful": 909
+    },
+    "structural": {
+      "accepted": 1024,
+      "first": 28142,
+      "gain": 164645,
+      "harm": 0,
+      "permuted": 164645,
+      "proved": 41489,
+      "raw": 166810,
+      "same": 67941,
+      "sixty": 562,
+      "two": 1024,
+      "useful": 918
+    }
+  },
+  "wide_mean": {
+    "combined": {
+      "effect": 0.05655501862988281,
+      "interval": [
+        0.048658408805944825,
+        0.06443465814533313
+      ],
+      "losses": 231,
+      "passed": true,
+      "wins": 747
+    },
+    "fixed": {
+      "effect": 0.11820818602929688,
+      "interval": [
+        0.10720396192563934,
+        0.1294266087239319
+      ],
+      "losses": 120,
+      "passed": true,
+      "wins": 878
+    },
+    "masked": {
+      "effect": 0.003612019708984375,
+      "interval": [
+        0.0010932065543045042,
+        0.006132884994599922
+      ],
+      "losses": 321,
+      "passed": true,
+      "wins": 391
+    },
+    "memory": {
+      "effect": 0.22148207347753907,
+      "interval": [
+        0.21198025569031373,
+        0.2309159760213258
+      ],
+      "losses": 11,
+      "passed": true,
+      "wins": 1011
+    },
+    "positional": {
+      "effect": 0.11018054595214843,
+      "interval": [
+        0.10119129763209228,
+        0.1190914956276207
+      ],
+      "losses": 98,
+      "passed": true,
+      "wins": 907
+    },
+    "random": {
+      "effect": 0.24815508705175782,
+      "interval": [
+        0.23910838651350325,
+        0.25670925061442795
+      ],
+      "losses": 3,
+      "passed": true,
+      "wins": 1021
+    },
+    "severity": {
+      "effect": -0.0012740262509765626,
+      "interval": [
+        -0.004184249164148712,
+        0.001720604308624275
+      ],
+      "losses": 338,
+      "passed": false,
+      "wins": 256
+    },
+    "static": {
+      "effect": 0.00279415687109375,
+      "interval": [
+        -0.0018026197695899964,
+        0.007060963135843685
+      ],
+      "losses": 340,
+      "passed": false,
+      "wins": 414
+    }
+  }
+}

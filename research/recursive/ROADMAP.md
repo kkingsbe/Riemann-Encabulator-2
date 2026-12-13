@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8C
+13 December 2026, updated after Study 8D
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -20,7 +20,11 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8C](ranking/README.md) limited the solver to three tool proposals. Feedback beat every matched control on the six-bit bank. It lost to the combined order on the original seven-bit transfer test. A separate [finite calculation](ranking/BOUND.md) found that a policy fitted on the full seven-bit bank could solve 167 of 224 pairs, against 140 for the best fixed triple. The remaining challenge is to transfer that capability without fitting on the test problems.
 
-**Hold Study 9.** For Study 8D, make the learned choice depend on mathematical properties of each recipe and the failed check. Compare that rule with the Study 8C position-based tree and the fixed combined order at the same three-call budget. Permute the exact same recipes to test dependence on list positions, then evaluate on a separately constructed transfer population. Keep the failure masking, removal and restoration experiments. Require an advantage on both held families and transfer before advancing. The original milestone plans follow.
+[Study 8D](structural/README.md) ranked each proposal by its mathematical properties and used feedback from failed checks. Across 1,024 paired runs, this beat the older positional tree and combined order on the three full panels. All 162,696 reordered lists produced the same decisions. But masking feedback improved two-gate solves from 20.42% to 21.31%. On the 34 pairs absent at six bits the combined order won 62.71% to 52.38%. The learned method cleared 25 of 32 required comparisons.
+
+**Hold Study 9.** In Study 8E, test whether the system can discover a reusable restriction on compositions from shorter proofs and development failures. A [post-run proof](structural/OBSTRUCTION.md) found that a missing intermediate word explains 18 invalid joins on four troublesome pairs. Use the researcher-supplied rule as a control. Give the learner a general search over intermediate word constraints without specifying the winning word. Compare against the static ranking, combined order and an equal-cost search without the learned restriction. Charge the cost of discovering, storing and applying the rule. Remove it before building descendants, retune, restore and replay. Keep the original benchmarks as diagnostics and reserve a separately constructed set of unseen pairs for the decision. Require a useful advantage on held families and transfer before advancing.
+
+The original milestone plans follow.
 
 ## Studies 7–9
 

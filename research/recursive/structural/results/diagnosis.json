@@ -1,0 +1,766 @@
+{
+  "new_pairs": [
+    [
+      10,
+      174,
+      {
+        "ceiling": 1408,
+        "combined": 764,
+        "composition_missed": 217,
+        "episodes": 1408,
+        "gained_on_prefix": 444,
+        "lost_to_prefix": 108,
+        "prefix_hit": 51,
+        "reachable": 352,
+        "reachable_missed": 217,
+        "same_menu_prefix": 204,
+        "solved": 540,
+        "tasks": 352,
+        "tool_hit": 135,
+        "with_composition": 352
+      }
+    ],
+    [
+      12,
+      200,
+      {
+        "ceiling": 864,
+        "combined": 351,
+        "composition_missed": 203,
+        "episodes": 864,
+        "gained_on_prefix": 50,
+        "lost_to_prefix": 36,
+        "prefix_hit": 9,
+        "reachable": 216,
+        "reachable_missed": 203,
+        "same_menu_prefix": 59,
+        "solved": 73,
+        "tasks": 216,
+        "tool_hit": 13,
+        "with_composition": 216
+      }
+    ],
+    [
+      24,
+      16,
+      {
+        "ceiling": 1332,
+        "combined": 1332,
+        "composition_missed": 1,
+        "episodes": 1332,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 4,
+        "prefix_hit": 333,
+        "reachable": 333,
+        "reachable_missed": 1,
+        "same_menu_prefix": 1332,
+        "solved": 1328,
+        "tasks": 333,
+        "tool_hit": 332,
+        "with_composition": 333
+      }
+    ],
+    [
+      29,
+      4,
+      {
+        "ceiling": 4096,
+        "combined": 4096,
+        "composition_missed": 82,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 328,
+        "prefix_hit": 1024,
+        "reachable": 1024,
+        "reachable_missed": 82,
+        "same_menu_prefix": 4096,
+        "solved": 3768,
+        "tasks": 1024,
+        "tool_hit": 942,
+        "with_composition": 1024
+      }
+    ],
+    [
+      33,
+      160,
+      {
+        "ceiling": 14,
+        "combined": 14,
+        "composition_missed": 0,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 0,
+        "reachable": 0,
+        "reachable_missed": 0,
+        "same_menu_prefix": 14,
+        "solved": 14,
+        "tasks": 1024,
+        "tool_hit": 0,
+        "with_composition": 0
+      }
+    ],
+    [
+      36,
+      72,
+      {
+        "ceiling": 0,
+        "combined": 0,
+        "composition_missed": 0,
+        "episodes": 988,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 0,
+        "reachable": 0,
+        "reachable_missed": 0,
+        "same_menu_prefix": 0,
+        "solved": 0,
+        "tasks": 247,
+        "tool_hit": 0,
+        "with_composition": 0
+      }
+    ],
+    [
+      42,
+      46,
+      {
+        "ceiling": 1364,
+        "combined": 1364,
+        "composition_missed": 102,
+        "episodes": 1364,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 408,
+        "prefix_hit": 341,
+        "reachable": 341,
+        "reachable_missed": 102,
+        "same_menu_prefix": 1364,
+        "solved": 956,
+        "tasks": 341,
+        "tool_hit": 239,
+        "with_composition": 341
+      }
+    ],
+    [
+      46,
+      42,
+      {
+        "ceiling": 1300,
+        "combined": 128,
+        "composition_missed": 325,
+        "episodes": 1300,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 88,
+        "prefix_hit": 22,
+        "reachable": 325,
+        "reachable_missed": 325,
+        "same_menu_prefix": 88,
+        "solved": 0,
+        "tasks": 325,
+        "tool_hit": 0,
+        "with_composition": 325
+      }
+    ],
+    [
+      50,
+      250,
+      {
+        "ceiling": 4096,
+        "combined": 4096,
+        "composition_missed": 1,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 4,
+        "prefix_hit": 1024,
+        "reachable": 1024,
+        "reachable_missed": 1,
+        "same_menu_prefix": 4096,
+        "solved": 4092,
+        "tasks": 1024,
+        "tool_hit": 1023,
+        "with_composition": 1024
+      }
+    ],
+    [
+      50,
+      254,
+      {
+        "ceiling": 4096,
+        "combined": 4096,
+        "composition_missed": 0,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 1024,
+        "reachable": 1024,
+        "reachable_missed": 0,
+        "same_menu_prefix": 4096,
+        "solved": 4096,
+        "tasks": 1024,
+        "tool_hit": 1024,
+        "with_composition": 1024
+      }
+    ],
+    [
+      66,
+      2,
+      {
+        "ceiling": 1332,
+        "combined": 1332,
+        "composition_missed": 0,
+        "episodes": 1332,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 333,
+        "reachable": 333,
+        "reachable_missed": 0,
+        "same_menu_prefix": 1332,
+        "solved": 1332,
+        "tasks": 333,
+        "tool_hit": 333,
+        "with_composition": 333
+      }
+    ],
+    [
+      68,
+      200,
+      {
+        "ceiling": 860,
+        "combined": 361,
+        "composition_missed": 198,
+        "episodes": 864,
+        "gained_on_prefix": 46,
+        "lost_to_prefix": 74,
+        "prefix_hit": 24,
+        "reachable": 215,
+        "reachable_missed": 198,
+        "same_menu_prefix": 122,
+        "solved": 94,
+        "tasks": 216,
+        "tool_hit": 17,
+        "with_composition": 215
+      }
+    ],
+    [
+      71,
+      4,
+      {
+        "ceiling": 4096,
+        "combined": 4096,
+        "composition_missed": 82,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 328,
+        "prefix_hit": 1024,
+        "reachable": 1024,
+        "reachable_missed": 82,
+        "same_menu_prefix": 4096,
+        "solved": 3768,
+        "tasks": 1024,
+        "tool_hit": 942,
+        "with_composition": 1024
+      }
+    ],
+    [
+      80,
+      244,
+      {
+        "ceiling": 1408,
+        "combined": 1068,
+        "composition_missed": 238,
+        "episodes": 1408,
+        "gained_on_prefix": 252,
+        "lost_to_prefix": 468,
+        "prefix_hit": 168,
+        "reachable": 352,
+        "reachable_missed": 238,
+        "same_menu_prefix": 672,
+        "solved": 456,
+        "tasks": 352,
+        "tool_hit": 114,
+        "with_composition": 352
+      }
+    ],
+    [
+      112,
+      116,
+      {
+        "ceiling": 1364,
+        "combined": 932,
+        "composition_missed": 32,
+        "episodes": 1364,
+        "gained_on_prefix": 176,
+        "lost_to_prefix": 120,
+        "prefix_hit": 295,
+        "reachable": 341,
+        "reachable_missed": 32,
+        "same_menu_prefix": 1180,
+        "solved": 1236,
+        "tasks": 341,
+        "tool_hit": 309,
+        "with_composition": 341
+      }
+    ],
+    [
+      116,
+      112,
+      {
+        "ceiling": 1300,
+        "combined": 868,
+        "composition_missed": 325,
+        "episodes": 1300,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 1272,
+        "prefix_hit": 318,
+        "reachable": 325,
+        "reachable_missed": 325,
+        "same_menu_prefix": 1272,
+        "solved": 0,
+        "tasks": 325,
+        "tool_hit": 0,
+        "with_composition": 325
+      }
+    ],
+    [
+      138,
+      42,
+      {
+        "ceiling": 1412,
+        "combined": 620,
+        "composition_missed": 352,
+        "episodes": 1412,
+        "gained_on_prefix": 4,
+        "lost_to_prefix": 316,
+        "prefix_hit": 79,
+        "reachable": 353,
+        "reachable_missed": 352,
+        "same_menu_prefix": 316,
+        "solved": 4,
+        "tasks": 353,
+        "tool_hit": 1,
+        "with_composition": 353
+      }
+    ],
+    [
+      139,
+      42,
+      {
+        "ceiling": 1300,
+        "combined": 620,
+        "composition_missed": 325,
+        "episodes": 1300,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 252,
+        "prefix_hit": 63,
+        "reachable": 325,
+        "reachable_missed": 325,
+        "same_menu_prefix": 252,
+        "solved": 0,
+        "tasks": 325,
+        "tool_hit": 0,
+        "with_composition": 325
+      }
+    ],
+    [
+      146,
+      128,
+      {
+        "ceiling": 0,
+        "combined": 0,
+        "composition_missed": 0,
+        "episodes": 928,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 0,
+        "reachable": 0,
+        "reachable_missed": 0,
+        "same_menu_prefix": 0,
+        "solved": 0,
+        "tasks": 232,
+        "tool_hit": 0,
+        "with_composition": 0
+      }
+    ],
+    [
+      155,
+      46,
+      {
+        "ceiling": 0,
+        "combined": 0,
+        "composition_missed": 0,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 0,
+        "reachable": 0,
+        "reachable_missed": 0,
+        "same_menu_prefix": 0,
+        "solved": 0,
+        "tasks": 1024,
+        "tool_hit": 0,
+        "with_composition": 0
+      }
+    ],
+    [
+      174,
+      42,
+      {
+        "ceiling": 1412,
+        "combined": 120,
+        "composition_missed": 353,
+        "episodes": 1412,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 148,
+        "prefix_hit": 37,
+        "reachable": 353,
+        "reachable_missed": 353,
+        "same_menu_prefix": 148,
+        "solved": 0,
+        "tasks": 353,
+        "tool_hit": 0,
+        "with_composition": 353
+      }
+    ],
+    [
+      175,
+      174,
+      {
+        "ceiling": 1408,
+        "combined": 1168,
+        "composition_missed": 78,
+        "episodes": 1408,
+        "gained_on_prefix": 872,
+        "lost_to_prefix": 48,
+        "prefix_hit": 68,
+        "reachable": 352,
+        "reachable_missed": 78,
+        "same_menu_prefix": 272,
+        "solved": 1096,
+        "tasks": 352,
+        "tool_hit": 274,
+        "with_composition": 352
+      }
+    ],
+    [
+      179,
+      250,
+      {
+        "ceiling": 4096,
+        "combined": 4096,
+        "composition_missed": 0,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 1024,
+        "reachable": 1024,
+        "reachable_missed": 0,
+        "same_menu_prefix": 4096,
+        "solved": 4096,
+        "tasks": 1024,
+        "tool_hit": 1024,
+        "with_composition": 1024
+      }
+    ],
+    [
+      179,
+      254,
+      {
+        "ceiling": 4096,
+        "combined": 4096,
+        "composition_missed": 0,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 1024,
+        "reachable": 1024,
+        "reachable_missed": 0,
+        "same_menu_prefix": 4096,
+        "solved": 4096,
+        "tasks": 1024,
+        "tool_hit": 1024,
+        "with_composition": 1024
+      }
+    ],
+    [
+      182,
+      254,
+      {
+        "ceiling": 2,
+        "combined": 2,
+        "composition_missed": 0,
+        "episodes": 928,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 0,
+        "reachable": 0,
+        "reachable_missed": 0,
+        "same_menu_prefix": 2,
+        "solved": 2,
+        "tasks": 232,
+        "tool_hit": 0,
+        "with_composition": 0
+      }
+    ],
+    [
+      189,
+      2,
+      {
+        "ceiling": 1332,
+        "combined": 1332,
+        "composition_missed": 0,
+        "episodes": 1332,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 333,
+        "reachable": 333,
+        "reachable_missed": 0,
+        "same_menu_prefix": 1332,
+        "solved": 1332,
+        "tasks": 333,
+        "tool_hit": 333,
+        "with_composition": 333
+      }
+    ],
+    [
+      207,
+      200,
+      {
+        "ceiling": 864,
+        "combined": 108,
+        "composition_missed": 141,
+        "episodes": 864,
+        "gained_on_prefix": 294,
+        "lost_to_prefix": 4,
+        "prefix_hit": 1,
+        "reachable": 216,
+        "reachable_missed": 141,
+        "same_menu_prefix": 30,
+        "solved": 320,
+        "tasks": 216,
+        "tool_hit": 75,
+        "with_composition": 216
+      }
+    ],
+    [
+      208,
+      112,
+      {
+        "ceiling": 1412,
+        "combined": 849,
+        "composition_missed": 353,
+        "episodes": 1412,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 1363,
+        "prefix_hit": 341,
+        "reachable": 353,
+        "reachable_missed": 353,
+        "same_menu_prefix": 1364,
+        "solved": 1,
+        "tasks": 353,
+        "tool_hit": 0,
+        "with_composition": 353
+      }
+    ],
+    [
+      209,
+      112,
+      {
+        "ceiling": 1300,
+        "combined": 868,
+        "composition_missed": 325,
+        "episodes": 1300,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 1272,
+        "prefix_hit": 318,
+        "reachable": 325,
+        "reachable_missed": 325,
+        "same_menu_prefix": 1272,
+        "solved": 0,
+        "tasks": 325,
+        "tool_hit": 0,
+        "with_composition": 325
+      }
+    ],
+    [
+      211,
+      116,
+      {
+        "ceiling": 0,
+        "combined": 0,
+        "composition_missed": 0,
+        "episodes": 4096,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 0,
+        "reachable": 0,
+        "reachable_missed": 0,
+        "same_menu_prefix": 0,
+        "solved": 0,
+        "tasks": 1024,
+        "tool_hit": 0,
+        "with_composition": 0
+      }
+    ],
+    [
+      221,
+      200,
+      {
+        "ceiling": 864,
+        "combined": 162,
+        "composition_missed": 142,
+        "episodes": 864,
+        "gained_on_prefix": 292,
+        "lost_to_prefix": 67,
+        "prefix_hit": 18,
+        "reachable": 216,
+        "reachable_missed": 142,
+        "same_menu_prefix": 94,
+        "solved": 319,
+        "tasks": 216,
+        "tool_hit": 74,
+        "with_composition": 216
+      }
+    ],
+    [
+      231,
+      16,
+      {
+        "ceiling": 1332,
+        "combined": 1332,
+        "composition_missed": 0,
+        "episodes": 1332,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 0,
+        "prefix_hit": 333,
+        "reachable": 333,
+        "reachable_missed": 0,
+        "same_menu_prefix": 1332,
+        "solved": 1332,
+        "tasks": 333,
+        "tool_hit": 333,
+        "with_composition": 333
+      }
+    ],
+    [
+      244,
+      112,
+      {
+        "ceiling": 1412,
+        "combined": 848,
+        "composition_missed": 353,
+        "episodes": 1412,
+        "gained_on_prefix": 0,
+        "lost_to_prefix": 1364,
+        "prefix_hit": 341,
+        "reachable": 353,
+        "reachable_missed": 353,
+        "same_menu_prefix": 1364,
+        "solved": 0,
+        "tasks": 353,
+        "tool_hit": 0,
+        "with_composition": 353
+      }
+    ],
+    [
+      245,
+      244,
+      {
+        "ceiling": 1408,
+        "combined": 1336,
+        "composition_missed": 75,
+        "episodes": 1408,
+        "gained_on_prefix": 16,
+        "lost_to_prefix": 300,
+        "prefix_hit": 348,
+        "reachable": 352,
+        "reachable_missed": 75,
+        "same_menu_prefix": 1392,
+        "solved": 1108,
+        "tasks": 352,
+        "tool_hit": 277,
+        "with_composition": 352
+      }
+    ]
+  ],
+  "panels": {
+    "double": {
+      "ceiling": 78751,
+      "combined": 10410,
+      "composition_missed": 0,
+      "episodes": 173216,
+      "gained_on_prefix": 28747,
+      "lost_to_prefix": 10785,
+      "prefix_hit": 4017,
+      "reachable": 19500,
+      "reachable_missed": 10928,
+      "same_menu_prefix": 17406,
+      "solved": 35368,
+      "tasks": 43304,
+      "tool_hit": 8572,
+      "with_composition": 0
+    },
+    "main": {
+      "ceiling": 189583,
+      "combined": 118498,
+      "composition_missed": 2208,
+      "episodes": 205804,
+      "gained_on_prefix": 56661,
+      "lost_to_prefix": 4624,
+      "prefix_hit": 24326,
+      "reachable": 46789,
+      "reachable_missed": 5393,
+      "same_menu_prefix": 120319,
+      "solved": 172356,
+      "tasks": 51451,
+      "tool_hit": 41396,
+      "with_composition": 18468
+    },
+    "new": {
+      "ceiling": 52580,
+      "combined": 42455,
+      "composition_missed": 4303,
+      "episodes": 67700,
+      "gained_on_prefix": 2446,
+      "lost_to_prefix": 8372,
+      "prefix_hit": 10318,
+      "reachable": 13141,
+      "reachable_missed": 4303,
+      "same_menu_prefix": 41385,
+      "solved": 35459,
+      "tasks": 16925,
+      "tool_hit": 8838,
+      "with_composition": 13141
+    },
+    "shared": {
+      "ceiling": 168932,
+      "combined": 109472,
+      "composition_missed": 4445,
+      "episodes": 204064,
+      "gained_on_prefix": 26761,
+      "lost_to_prefix": 16935,
+      "prefix_hit": 30154,
+      "reachable": 42110,
+      "reachable_missed": 9459,
+      "same_menu_prefix": 121525,
+      "solved": 131351,
+      "tasks": 51016,
+      "tool_hit": 32651,
+      "with_composition": 26908
+    },
+    "wide": {
+      "ceiling": 221512,
+      "combined": 151927,
+      "composition_missed": 8748,
+      "episodes": 271764,
+      "gained_on_prefix": 29207,
+      "lost_to_prefix": 25307,
+      "prefix_hit": 40472,
+      "reachable": 55251,
+      "reachable_missed": 13762,
+      "same_menu_prefix": 162910,
+      "solved": 166810,
+      "tasks": 67941,
+      "tool_hit": 41489,
+      "with_composition": 40049
+    }
+  }
+}
