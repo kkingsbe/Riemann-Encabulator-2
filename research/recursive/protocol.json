@@ -1,0 +1,14 @@
+{
+  "development_seed":"encabulator-math-edit-v1",
+  "lineages":24,
+  "generations":6,
+  "trials":8,
+  "tasks_per_split":4,
+  "batches":3,
+  "primary":"Final recursive editor vs original editor, percent reduction in total test cost per lineage, equally averaged across three domains and 24 lineages.",
+  "causal_control":"Final recursive vs final fixed editor trained with the initial outer mutation schedule. Restart uses random whole-program outer mutations.",
+  "success":"Require both primary and causal control lower 95% paired bootstrap limits above zero, positive mean advantage in every domain for both comparisons, and three consecutive positive mean generation transitions. All snapshots reported. No stopping on a peak.",
+  "bootstrap_draws":10000,
+  "cost":"Ring length, 1+|x|+|y|, or purchased edge cost. Lower is better. Resource matching is by calls, not CPU time.",
+  "scope":"One common rank-cover formulation. Training only on cellular automata. Other domains held out from meta-training. Task generators and test code visible. No hostile isolation, no external timestamp."
+}
