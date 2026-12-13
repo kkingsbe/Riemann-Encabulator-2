@@ -1,0 +1,12 @@
+# Study 6C · Fixed-size replication of the focused policy
+
+The 192-run information experiment favored focused selection over passive and greedy acquisition. Its estimates against the two diversity rules were less precise. Run 1,024 fresh randomized trials, fixed in advance. At the earlier estimated variance, multiplying the trial count by 5.33 should more than halve the interval widths. There is no optional extension, pooling or adjustment to the learner. This is an internal replication after looking at the prior results. The benchmark, code and investigators are shared.
+
+Use the exact [6A task and solver protocol](protocol.md) and all five [6B training policies](INFORMATION.md). All arms get the same offers, calibration sets, training and transfer budgets. Generation one always takes eight random edits. For each later training group use the same two random anchors and six further edits. The focused editor shortlists the highest-scoring 31 of the 62 remaining edits and chooses six of these for incremental information gain. Only the choice of training data changes. All editors learn from their own entire training histories when deployed.
+
+Two new controls isolate the role of updating the shortlist.
+
+* Frozen uses its generation-one weights for all subsequent training shortlists. It continues to update both feature coverage and the final deployed predictor. Only the shortlist scores stay fixed.
+* Blind uses the first 31 after the anchors, a uniformly random shortlist of identical size, with full updates of coverage and the deployed predictor.
+
+Commit all trained snapshots before drawing the separate evaluation seed. Record SHA-256 digests for each generation's scores, selections and weight vectors, and each calibration group's choices. Retain deployment weights, final programs, every successful witness and trial hashes. The deterministic replay must reproduce them. Compare the eight-generation focused editor against passive, exploit, static, coverage, frozen, blind and the mean of its first two generations. All seven contrasts must pass to attribute useful progressive improvement to the updated collection strategy in this experiment. Require positive point differences at both widths and a positive lower endpoint of a two-sided 99.2857% paired interval (20,000 whole-run resamples, 5% divided by seven). Report the early checkpoints, fixed heuristic, hand-coded solver and graph test descriptively. No inference of accelerated learning or a self-modifying update rule.
