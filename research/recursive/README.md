@@ -1,6 +1,8 @@
 # Can a mathematical search program improve its own editor?
 
-**Research fork · 13 December 2026 · four completed experiments and a follow-up replication**
+**Research fork · 13 December 2026 · five completed studies with separate follow-ups**
+
+**[Study 5 · Rewriting executable search programs](discovery/README.md)** tests whether a search algorithm can improve its own code or teach a fresh solver. The solver improved against its starting point. An equally trained control with a fixed editor matched it. Follow-ups isolated the effect of supplying fresh instructions. [Run the offline example](discovery/demo.py).
 
 **[Study 4 · Learning new representations](codes/README.md)** tests whether a discovered Boolean coordinate can become a productive operator. The first comparison was inconclusive. In 256 new random splits of the same finite task, the learned editors improved expected coverage by 0.708 percentage points over frozen editors. A [shared recoding of three different rules](codes/THEOREM.md) has a six-bit minimum under the stated coverage requirement. The commands below cover the first three experiments. The fourth has its own replay instructions.
 
