@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8D
+13 December 2026, updated after Study 8E
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -22,7 +22,9 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8D](structural/README.md) ranked each proposal by its mathematical properties and used feedback from failed checks. Across 1,024 paired runs, this beat the older positional tree and combined order on the three full panels. All 162,696 reordered lists produced the same decisions. But masking feedback improved two-gate solves from 20.42% to 21.31%. On the 34 pairs absent at six bits the combined order won 62.71% to 52.38%. The learned method cleared 25 of 32 required comparisons.
 
-**Hold Study 9.** In Study 8E, test whether the system can discover a reusable restriction on compositions from shorter proofs and development failures. A [post-run proof](structural/OBSTRUCTION.md) found that a missing intermediate word explains 18 invalid joins on four troublesome pairs. Use the researcher-supplied rule as a control. Give the learner a general search over intermediate word constraints without specifying the winning word. Compare against the static ranking, combined order and an equal-cost search without the learned restriction. Charge the cost of discovering, storing and applying the rule. Remove it before building descendants, retune, restore and replay. Keep the original benchmarks as diagnostics and reserve a separately constructed set of unseen pairs for the decision. Require a useful advantage on held families and transfer before advancing.
+[Study 8E](constraints/README.md) learned which two tests to combine from 32 supplied mathematical checks. On the 12 reserved eight-bit pairs the learned tool solved 95.09% of attempts, versus 53.08% after removal. It cleared 22 of 28 comparisons. Every learned program, the [8D rule](structural/OBSTRUCTION.md) and the complete set of checks rejected the same 76 transfer compositions. A [separate calculation](constraints/THEOREM.md) found a unique three-test minimum for matching the full set on the entire eight-bit catalogue. The measured benefit established the value of screening compositions. The extra benefit of learning which checks to retain remains unresolved.
+
+**Hold Study 9.** In Study 8F, test whether the system can derive a cheaper sufficient test from a general description of two linked maps. Let it propose the intermediate information to retain and prove a rejection with an independent verifier. Compare against the 8D rule, the 8E compact and full checks, the new finite bound and direct verification. Count the actual cost of constructing and applying only the tests each method uses. Measure verified solves per fixed compute budget as well as equal-call coverage. On development data first confirm that the candidate methods can disagree and that exhaustive checking costs enough for selection to matter. Freeze an independent transfer generator before evaluation and report all generated cases. Repeat the removal and restoration experiment. Advance only with a useful held-family and transfer advantage over the best cost-matched control.
 
 The original milestone plans follow.
 

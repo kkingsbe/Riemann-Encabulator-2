@@ -1,0 +1,215 @@
+{
+  "compilation": {
+    "intersections_per_join": 160,
+    "literals": 32,
+    "maps": 863,
+    "packed_bytes": 2364868,
+    "programs": 529,
+    "projected_words": 21803804,
+    "table_reads": 3727524
+  },
+  "counts": {
+    "attempts": 6085848,
+    "certificates": 131,
+    "certified": 299420,
+    "changed_variant": 162,
+    "checks_per_arm": 34379340,
+    "combined_fallback": 0,
+    "double_rescues": 0,
+    "double_tasks": 54858,
+    "extra_checks": 253577,
+    "extra_hits": 74861,
+    "failed": 309410,
+    "fit_checks": 32899638,
+    "fixed_fallback": 0,
+    "guard_checks": 79995,
+    "hand_fallback": 29,
+    "held_rescues": 5196,
+    "held_tasks": 20348,
+    "hits": 2356969,
+    "induction_checks": 709838,
+    "learned_fallback": 19,
+    "main_rescues": 2755,
+    "main_tasks": 76541,
+    "predicate_intersection_cap_per_arm": 7236878080,
+    "random_rule_fallback": 5,
+    "runs": 1024,
+    "static_fallback": 0,
+    "transfer_rescues": 5155,
+    "transfer_tasks": 12288,
+    "tune_checks": 638976,
+    "union_fallback": 20,
+    "wide_rescues": 9258,
+    "wide_tasks": 89542
+  },
+  "pairs": [
+    [
+      2,
+      174,
+      {
+        "combined": 107,
+        "fixed": 192,
+        "hand": 782,
+        "learned": 792,
+        "masked": 98,
+        "random_rule": 183,
+        "static": 97,
+        "union": 792
+      }
+    ],
+    [
+      10,
+      162,
+      {
+        "combined": 1024,
+        "fixed": 997,
+        "hand": 1023,
+        "learned": 1023,
+        "masked": 1023,
+        "random_rule": 1023,
+        "static": 1023,
+        "union": 1023
+      }
+    ],
+    [
+      16,
+      244,
+      {
+        "combined": 90,
+        "fixed": 258,
+        "hand": 807,
+        "learned": 816,
+        "masked": 140,
+        "random_rule": 217,
+        "static": 135,
+        "union": 817
+      }
+    ],
+    [
+      24,
+      112,
+      {
+        "combined": 815,
+        "fixed": 478,
+        "hand": 1003,
+        "learned": 1008,
+        "masked": 446,
+        "random_rule": 542,
+        "static": 446,
+        "union": 1007
+      }
+    ],
+    [
+      66,
+      42,
+      {
+        "combined": 148,
+        "fixed": 355,
+        "hand": 1008,
+        "learned": 1011,
+        "masked": 521,
+        "random_rule": 600,
+        "static": 521,
+        "union": 1010
+      }
+    ],
+    [
+      80,
+      176,
+      {
+        "combined": 1024,
+        "fixed": 990,
+        "hand": 1020,
+        "learned": 1020,
+        "masked": 1020,
+        "random_rule": 1020,
+        "static": 1020,
+        "union": 1020
+      }
+    ],
+    [
+      175,
+      162,
+      {
+        "combined": 1024,
+        "fixed": 987,
+        "hand": 1019,
+        "learned": 1019,
+        "masked": 1019,
+        "random_rule": 1019,
+        "static": 1019,
+        "union": 1020
+      }
+    ],
+    [
+      189,
+      42,
+      {
+        "combined": 152,
+        "fixed": 344,
+        "hand": 993,
+        "learned": 1003,
+        "masked": 4,
+        "random_rule": 122,
+        "static": 4,
+        "union": 1002
+      }
+    ],
+    [
+      191,
+      174,
+      {
+        "combined": 161,
+        "fixed": 349,
+        "hand": 985,
+        "learned": 991,
+        "masked": 645,
+        "random_rule": 687,
+        "static": 645,
+        "union": 992
+      }
+    ],
+    [
+      231,
+      112,
+      {
+        "combined": 825,
+        "fixed": 483,
+        "hand": 991,
+        "learned": 1001,
+        "masked": 5,
+        "random_rule": 124,
+        "static": 5,
+        "union": 1001
+      }
+    ],
+    [
+      245,
+      176,
+      {
+        "combined": 1024,
+        "fixed": 1002,
+        "hand": 1011,
+        "learned": 1012,
+        "masked": 1012,
+        "random_rule": 1013,
+        "static": 1011,
+        "union": 1013
+      }
+    ],
+    [
+      247,
+      244,
+      {
+        "combined": 858,
+        "fixed": 234,
+        "hand": 981,
+        "learned": 989,
+        "masked": 597,
+        "random_rule": 643,
+        "static": 597,
+        "union": 990
+      }
+    ]
+  ]
+}

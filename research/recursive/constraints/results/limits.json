@@ -1,0 +1,102 @@
+{
+  "differences": [
+    {
+      "program": [
+        7,
+        19
+      ],
+      "vs_hand": 0,
+      "vs_union": 0
+    },
+    {
+      "program": [
+        7,
+        23
+      ],
+      "vs_hand": 0,
+      "vs_union": 0
+    },
+    {
+      "program": [
+        15,
+        19
+      ],
+      "vs_hand": 0,
+      "vs_union": 0
+    },
+    {
+      "program": [
+        15,
+        23
+      ],
+      "vs_hand": 0,
+      "vs_union": 0
+    }
+  ],
+  "different": 0,
+  "fallback_net": 61,
+  "fresh_joins": 104,
+  "fresh_rejections": 76,
+  "losses": 31,
+  "matched": 11448,
+  "minimal": [
+    [
+      15,
+      23,
+      31
+    ]
+  ],
+  "remaining": [
+    {
+      "join": [
+        449,
+        920
+      ],
+      "missing": 32,
+      "pair": [
+        10,
+        34
+      ],
+      "span": 6
+    },
+    {
+      "join": [
+        271,
+        820
+      ],
+      "missing": 32,
+      "pair": [
+        80,
+        48
+      ],
+      "span": 6
+    },
+    {
+      "join": [
+        375,
+        1060
+      ],
+      "missing": 4,
+      "pair": [
+        175,
+        187
+      ],
+      "span": 6
+    },
+    {
+      "join": [
+        250,
+        1049
+      ],
+      "missing": 4,
+      "pair": [
+        245,
+        243
+      ],
+      "span": 6
+    }
+  ],
+  "same_menu_fallback_net": -3,
+  "union": 2700,
+  "wins": 93
+}

@@ -1,0 +1,608 @@
+{
+  "advance": false,
+  "alpha": 0.0008928571428571429,
+  "compact": false,
+  "double": {
+    "combined": {
+      "harm": 914,
+      "hits": 5780,
+      "mean": 0.10631889099425734,
+      "useful": 28
+    },
+    "extra": {
+      "harm": 0,
+      "hits": 14363,
+      "mean": 0.26281575167771637,
+      "useful": 327
+    },
+    "fixed": {
+      "harm": 914,
+      "hits": 4656,
+      "mean": 0.08575909801614678,
+      "useful": 50
+    },
+    "hand": {
+      "harm": 30,
+      "hits": 12373,
+      "mean": 0.22640907583563183,
+      "useful": 41
+    },
+    "learned": {
+      "harm": 48,
+      "hits": 12322,
+      "mean": 0.2255351258733432,
+      "useful": 49
+    },
+    "masked": {
+      "harm": 48,
+      "hits": 12322,
+      "mean": 0.2255351258733432,
+      "useful": 49
+    },
+    "n": 54858,
+    "random_rule": {
+      "harm": 12,
+      "hits": 12256,
+      "mean": 0.22420713202062076,
+      "useful": 13
+    },
+    "static": {
+      "harm": 0,
+      "hits": 12228,
+      "mean": 0.22372995531893178,
+      "useful": 0
+    },
+    "union": {
+      "harm": 54,
+      "hits": 12296,
+      "mean": 0.22508361522950726,
+      "useful": 52
+    }
+  },
+  "held": {
+    "combined": {
+      "harm": 478,
+      "hits": 14591,
+      "mean": 0.7129571928521814,
+      "useful": 364
+    },
+    "extra": {
+      "harm": 0,
+      "hits": 15728,
+      "mean": 0.7800788772632665,
+      "useful": 371
+    },
+    "fixed": {
+      "harm": 448,
+      "hits": 14766,
+      "mean": 0.7304462249139827,
+      "useful": 413
+    },
+    "hand": {
+      "harm": 5,
+      "hits": 18437,
+      "mean": 0.9115695239202276,
+      "useful": 838
+    },
+    "learned": {
+      "harm": 1,
+      "hits": 20060,
+      "mean": 0.9870516055179901,
+      "useful": 930
+    },
+    "masked": {
+      "harm": 32,
+      "hits": 14864,
+      "mean": 0.7410067307290598,
+      "useful": 31
+    },
+    "n": 20348,
+    "random_rule": {
+      "harm": 1,
+      "hits": 16614,
+      "mean": 0.821331263030969,
+      "useful": 441
+    },
+    "static": {
+      "harm": 0,
+      "hits": 14856,
+      "mean": 0.7401562799876406,
+      "useful": 0
+    },
+    "union": {
+      "harm": 1,
+      "hits": 20159,
+      "mean": 0.9920239013990003,
+      "useful": 932
+    }
+  },
+  "held_mean": {
+    "combined": {
+      "effect": 0.27409441267089846,
+      "interval": [
+        0.2616985950346863,
+        0.286136318941687
+      ],
+      "losses": 9,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 1008
+    },
+    "fixed": {
+      "effect": 0.25660538061523436,
+      "interval": [
+        0.24368905538737184,
+        0.2697972455815062
+      ],
+      "losses": 13,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 976
+    },
+    "hand": {
+      "effect": 0.07548208158398438,
+      "interval": [
+        0.06731738530843505,
+        0.08380522567418823
+      ],
+      "losses": 5,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 652
+    },
+    "masked": {
+      "effect": 0.24604487479003906,
+      "interval": [
+        0.23253099681036987,
+        0.25987173623811033
+      ],
+      "losses": 0,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 934
+    },
+    "random_rule": {
+      "effect": 0.16572034247363282,
+      "interval": [
+        0.15219998805930787,
+        0.1788099058835388
+      ],
+      "losses": 14,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 826
+    },
+    "static": {
+      "effect": 0.24689532553027344,
+      "interval": [
+        0.23338402752247317,
+        0.26054413033212886
+      ],
+      "losses": 1,
+      "margin": 0.05,
+      "passed": true,
+      "wins": 932
+    },
+    "union": {
+      "effect": -0.004972295879882812,
+      "interval": [
+        -0.008003464439532471,
+        -0.001813108332971206
+      ],
+      "losses": 95,
+      "margin": 0.0,
+      "passed": false,
+      "wins": 4
+    }
+  },
+  "held_useful": {
+    "combined": {
+      "effect": 0.552734375,
+      "interval": [
+        0.502789306640625,
+        0.6015625
+      ],
+      "losses": 8,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 574
+    },
+    "fixed": {
+      "effect": 0.5048828125,
+      "interval": [
+        0.451171875,
+        0.5546875
+      ],
+      "losses": 10,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 527
+    },
+    "hand": {
+      "effect": 0.08984375,
+      "interval": [
+        0.0615234375,
+        0.1201171875
+      ],
+      "losses": 3,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 95
+    },
+    "masked": {
+      "effect": 0.8779296875,
+      "interval": [
+        0.845703125,
+        0.9091796875
+      ],
+      "losses": 0,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 899
+    },
+    "random_rule": {
+      "effect": 0.4775390625,
+      "interval": [
+        0.425640869140625,
+        0.5274841308593743
+      ],
+      "losses": 9,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 498
+    },
+    "static": {
+      "effect": 0.908203125,
+      "interval": [
+        0.87890625,
+        0.935546875
+      ],
+      "losses": 0,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 930
+    },
+    "union": {
+      "effect": -0.001953125,
+      "interval": [
+        -0.01171875,
+        0.0078125
+      ],
+      "losses": 6,
+      "margin": 0.0,
+      "passed": false,
+      "wins": 4
+    }
+  },
+  "main": {
+    "combined": {
+      "harm": 1024,
+      "hits": 38991,
+      "mean": 0.5107387914562374,
+      "useful": 0
+    },
+    "extra": {
+      "harm": 0,
+      "hits": 66222,
+      "mean": 0.8660810929159155,
+      "useful": 346
+    },
+    "fixed": {
+      "harm": 1015,
+      "hits": 46219,
+      "mean": 0.6069255635477786,
+      "useful": 3
+    },
+    "hand": {
+      "harm": 11,
+      "hits": 65730,
+      "mean": 0.8597337133156376,
+      "useful": 231
+    },
+    "learned": {
+      "harm": 17,
+      "hits": 66195,
+      "mean": 0.8660009438504402,
+      "useful": 319
+    },
+    "masked": {
+      "harm": 35,
+      "hits": 63440,
+      "mean": 0.8295707455235904,
+      "useful": 63
+    },
+    "n": 76541,
+    "random_rule": {
+      "harm": 4,
+      "hits": 63767,
+      "mean": 0.8337774337283645,
+      "useful": 76
+    },
+    "static": {
+      "harm": 0,
+      "hits": 62971,
+      "mean": 0.8234984557904904,
+      "useful": 0
+    },
+    "union": {
+      "harm": 12,
+      "hits": 67362,
+      "mean": 0.8816643056638808,
+      "useful": 542
+    }
+  },
+  "runs": 1024,
+  "threshold": 5,
+  "transfer": {
+    "combined": {
+      "harm": 240,
+      "hits": 7252,
+      "mean": 0.5901692708333334,
+      "useful": 638
+    },
+    "extra": {
+      "harm": 0,
+      "hits": 7310,
+      "mean": 0.5948893229166666,
+      "useful": 449
+    },
+    "fixed": {
+      "harm": 397,
+      "hits": 6669,
+      "mean": 0.542724609375,
+      "useful": 398
+    },
+    "hand": {
+      "harm": 0,
+      "hits": 11623,
+      "mean": 0.9458821614583334,
+      "useful": 994
+    },
+    "learned": {
+      "harm": 0,
+      "hits": 11685,
+      "mean": 0.950927734375,
+      "useful": 1004
+    },
+    "masked": {
+      "harm": 2,
+      "hits": 6530,
+      "mean": 0.5314127604166667,
+      "useful": 8
+    },
+    "n": 12288,
+    "random_rule": {
+      "harm": 0,
+      "hits": 7193,
+      "mean": 0.5853678385416666,
+      "useful": 158
+    },
+    "static": {
+      "harm": 0,
+      "hits": 6523,
+      "mean": 0.5308430989583334,
+      "useful": 0
+    },
+    "union": {
+      "harm": 0,
+      "hits": 11687,
+      "mean": 0.9510904947916666,
+      "useful": 1003
+    }
+  },
+  "transfer_mean": {
+    "combined": {
+      "effect": 0.3607584637041016,
+      "interval": [
+        0.34879557307630615,
+        0.37191925065475456
+      ],
+      "losses": 21,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 998
+    },
+    "fixed": {
+      "effect": 0.4082031250029297,
+      "interval": [
+        0.388729858410614,
+        0.4269322713231384
+      ],
+      "losses": 34,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 974
+    },
+    "hand": {
+      "effect": 0.005045572916992188,
+      "interval": [
+        -0.0011393229162963865,
+        0.012125651044921875
+      ],
+      "losses": 9,
+      "margin": 0.0,
+      "passed": false,
+      "wins": 19
+    },
+    "masked": {
+      "effect": 0.41951497395214843,
+      "interval": [
+        0.4062266031670532,
+        0.4326288859015563
+      ],
+      "losses": 0,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 1005
+    },
+    "random_rule": {
+      "effect": 0.3655598958291016,
+      "interval": [
+        0.3465983072836182,
+        0.38332417806482527
+      ],
+      "losses": 1,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 886
+    },
+    "static": {
+      "effect": 0.4200846354091797,
+      "interval": [
+        0.4068079630406982,
+        0.43303578694981076
+      ],
+      "losses": 0,
+      "margin": 0.05,
+      "passed": true,
+      "wins": 1004
+    },
+    "union": {
+      "effect": -0.000162760416015625,
+      "interval": [
+        -0.0039062499990234374,
+        0.003662109377093506
+      ],
+      "losses": 4,
+      "margin": 0.0,
+      "passed": false,
+      "wins": 5
+    }
+  },
+  "transfer_useful": {
+    "combined": {
+      "effect": 0.357421875,
+      "interval": [
+        0.3076171875,
+        0.4063903808593743
+      ],
+      "losses": 17,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 383
+    },
+    "fixed": {
+      "effect": 0.591796875,
+      "interval": [
+        0.5419921875,
+        0.6396484375
+      ],
+      "losses": 11,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 617
+    },
+    "hand": {
+      "effect": 0.009765625,
+      "interval": [
+        -0.0029296875,
+        0.0244140625
+      ],
+      "losses": 5,
+      "margin": 0.0,
+      "passed": false,
+      "wins": 15
+    },
+    "masked": {
+      "effect": 0.97265625,
+      "interval": [
+        0.955078125,
+        0.9873046875
+      ],
+      "losses": 0,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 996
+    },
+    "random_rule": {
+      "effect": 0.826171875,
+      "interval": [
+        0.7890625,
+        0.8604919433593743
+      ],
+      "losses": 0,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 846
+    },
+    "static": {
+      "effect": 0.98046875,
+      "interval": [
+        0.96484375,
+        0.9931640625
+      ],
+      "losses": 0,
+      "margin": 0.0,
+      "passed": true,
+      "wins": 1004
+    },
+    "union": {
+      "effect": 0.0009765625,
+      "interval": [
+        -0.0068359375,
+        0.009765625
+      ],
+      "losses": 3,
+      "margin": 0.0,
+      "passed": false,
+      "wins": 4
+    }
+  },
+  "wide": {
+    "combined": {
+      "harm": 964,
+      "hits": 51014,
+      "mean": 0.5682439239872283,
+      "useful": 10
+    },
+    "extra": {
+      "harm": 0,
+      "hits": 66625,
+      "mean": 0.7445518080393345,
+      "useful": 691
+    },
+    "fixed": {
+      "harm": 850,
+      "hits": 52598,
+      "mean": 0.5886016467128832,
+      "useful": 53
+    },
+    "hand": {
+      "harm": 3,
+      "hits": 68600,
+      "mean": 0.7658914387312094,
+      "useful": 849
+    },
+    "learned": {
+      "harm": 3,
+      "hits": 70084,
+      "mean": 0.7825137293211091,
+      "useful": 914
+    },
+    "masked": {
+      "harm": 59,
+      "hits": 60826,
+      "mean": 0.6792270006183656,
+      "useful": 33
+    },
+    "n": 89542,
+    "random_rule": {
+      "harm": 4,
+      "hits": 63456,
+      "mean": 0.7088973266275534,
+      "useful": 270
+    },
+    "static": {
+      "harm": 0,
+      "hits": 60719,
+      "mean": 0.6781363914048553,
+      "useful": 0
+    },
+    "union": {
+      "harm": 4,
+      "hits": 71535,
+      "mean": 0.7989246968881162,
+      "useful": 932
+    }
+  }
+}

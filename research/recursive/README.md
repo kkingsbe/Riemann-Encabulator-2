@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Study 8E · Learning restrictions on composition](constraints/README.md)** searched 529 programs and tested each winner on eight-bit encodings. The learned filter solved 95.09% of the repeated new-pair tests versus 53.08% after removing it. On identical transfer lists it made the same exclusions as the hand-written rule. A [finite proof](constraints/THEOREM.md) identifies three tests with the same rejection power as all 32 and explains how to catch the last four invalid joins.
+
 **[Study 8D · Ranking by mathematical properties](structural/README.md)** solved 83.75% at six bits and 61.38% on the original seven-bit test. Reordering the same proposals preserved all 162,696 decision traces. Feedback hurt on a separate two-gate test, and the combined order won on new rule pairs. A [forbidden-word proof](structural/OBSTRUCTION.md) explains a recurring failure on four pairs and suggests a test for Study 8E.
 
 **[Study 8C · Learning from failed checks](ranking/README.md)** limited each solver to three tool proposals. In 1,024 paired runs, feedback raised six-bit solve rates from 69.72% for the best fixed triple to 72.93%. At seven bits it solved 49.94%, behind the original combined order at 55.27%. An [exact finite bound](ranking/BOUND.md) shows that three feedback-guided choices could outperform every fixed triple at both widths.

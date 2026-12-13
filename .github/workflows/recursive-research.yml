@@ -75,3 +75,11 @@ jobs:
           python -m research.recursive.structural.run replay research/recursive/structural/results --jobs 2
           python -m research.recursive.structural.diagnose
           python -m research.recursive.structural.obstruction
+      - name: Study 8E induction and composition certificates
+        run: |
+          python -m unittest -v research.recursive.constraints.test_constraints
+          python -m research.recursive.constraints.build
+          python -m research.recursive.constraints.audit research/recursive/constraints/results --jobs 2
+          python -m research.recursive.constraints.run replay research/recursive/constraints/results --jobs 2
+          python -m research.recursive.constraints.proof
+          python -m research.recursive.constraints.limits
