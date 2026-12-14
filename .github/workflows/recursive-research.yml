@@ -223,3 +223,9 @@ jobs:
           python -m research.recursive.persistent.implications.audit
           python -m research.recursive.persistent.implications.stress
           python -m research.recursive.persistent.implications.calendar
+      - name: Closed Loop 7G net discovery cost and proof withdrawal
+        run: |
+          python -m unittest -v research.recursive.persistent.frontier.test_frontier
+          python -m research.recursive.persistent.frontier.study replay --workers 2
+          python -m research.recursive.persistent.frontier.audit
+          python -m research.recursive.persistent.frontier.timing

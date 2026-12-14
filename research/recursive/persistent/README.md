@@ -1,6 +1,8 @@
 # Persistent recursive engine
 
-Start with [Closed Loop 7F](implications/README.md) for proofs that transfer to tasks with different hypotheses. The [worked example](implications/THEOREM.md) shows how one claim becomes two safe bounds on different structures.
+Start with [Closed Loop 7G](frontier/README.md) for online learning that repays its own costs. The [example](frontier/THEOREM.md) follows a conditional proof as arcs close and reopen. The audit removes unfinished proofs while keeping completed routes.
+
+[Closed Loop 7F](implications/README.md) demonstrates proofs that transfer to tasks with different hypotheses. The [worked example](implications/THEOREM.md) shows how one claim becomes two safe bounds on different structures.
 
 [Closed Loop 7E](envelopes/README.md) developed verified proposal rules that improve discovery of further rules in the same proof search. Its [example](envelopes/THEOREM.md) links the saved checkpoints, intervention costs and transfer argument.
 

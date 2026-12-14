@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-14 December 2026, updated after Closed Loop 7F
+14 December 2026, updated after Closed Loop 7G
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -14,7 +14,7 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 ## Current decision
 
-See the [six blockers and their exit tests](BLOCKERS.md). The first three have passed their bounded tests. Loop 7D learned useful mathematical representations. Loop 7E showed two causal improvements to proof search. Loop 7F transferred proofs from integer sets to two new structures. The next challenge is recovering discovery costs against strong alternatives that retain their work.
+See the [six blockers and their exit tests](BLOCKERS.md). The first four have passed their bounded tests in separate experiments. Loop 7D learned useful mathematical representations. Loop 7E showed two causal improvements to proof search. Loop 7F transferred proofs from integer sets to two new structures. Loop 7G recovered its learning costs against alternatives that retained their work. The next challenge is choosing the research agenda.
 
 [Study 7](scaling/README.md) established the benchmark without meeting its scaling criterion. [Study 8](library/README.md) completed the library and intervention. Growth helped the original bank, but removing the selected tool improved the useful-run rate. Two gate substitutions could reach none of the 28 transfer pairs even after relaxing intermediate verification. The [general proof from run 0](library/THEOREM.md) is a separate mathematical result.
 
@@ -66,7 +66,9 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 7F](persistent/implications/README.md) learned explicit conditions for using earlier proofs. On fresh graphs and trees it saved 16.24% and 22.48% of work respectively. Blind reuse gave 57 wrong answers. A direct solver with a complete cache tied every time. When travel schedules changed, cheaper short-window procedures often won. This study tested the resulting rules across structures. Replicating the whole recursive chain across structures remains open.
 
-**Next priority is blocker 4.** Estimate the best attainable savings before learning. Fix a workload and charge discovery, verification, loading, failed attempts and repeated use. Include cached direct methods, shorter proof windows and abstention. Require a net win without loss of verified results. Preserve the reserved polynomial bank. The [blocker register](BLOCKERS.md) records the exit criteria.
+[Closed Loop 7G](persistent/frontier/README.md) learned conditional lower bounds during exact route search. With learning, verification and reloading billed, total work fell 13.55% and 13.89% against the cheapest of 13 alternatives on two orders of 4,608 questions. Removing the pending proofs at the midpoint hurt every network. The original time differences were uncertain. Grouped uniform restrictions lost on elapsed time. The workload and refinement procedure came from a researcher.
+
+**Next priority is blocker 5.** Let the engine use its own receipts to propose questions, estimate their value and decide where to spend its next bounded research budget. Compare successive cycles with fixed and randomized agendas. Preserve rejected directions, the independent evaluator and the reserved polynomial bank. The [blocker register](BLOCKERS.md) records the exit criteria.
 
 **Later, test transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
 

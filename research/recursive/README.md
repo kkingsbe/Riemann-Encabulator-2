@@ -4,6 +4,8 @@
 
 **[Six blockers and exit tests](BLOCKERS.md)** tracks progress toward a system that improves its own mathematical discovery process. Start here for the current decision.
 
+**[Closed Loop 7G · Paying for discovery](persistent/frontier/README.md)** cleared blocker 4 on a recurring route workload. Retaining unfinished proofs saved 13.55% and 13.89% of total work against the strongest of 13 alternatives. All 4,608 answers were independently verified. The [proof](persistent/frontier/THEOREM.md) shows when a partial result survives changing restrictions. The next test concerns autonomous choice of research questions.
+
 **[Closed Loop 7F · Generalizing earlier proofs](persistent/implications/README.md)** cleared blocker 3 on two fresh-solver tests. A frozen rule library trained on integer sets saved 16.24% on directed routes and 22.48% on marked trees. A full cache erased the advantage. The [proof](persistent/implications/THEOREM.md) explains when the engine can safely reuse or weaken a theorem.
 
 **[Closed Loop 7E · Improving the discovery procedure](persistent/envelopes/README.md)** cleared the bounded test for blocker 2. Removing A reduced on-budget discoveries of B from 56 to three. Removing B reduced discoveries of C from 58 to 35. C then saved 7.62% on fresh questions. The [proof](persistent/envelopes/THEOREM.md) explains the reach and limits of the new rules.

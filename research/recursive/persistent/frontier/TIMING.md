@@ -1,0 +1,5 @@
+# Timing follow-up
+
+The original time intervals included zero, so repeat the measurements on the same assessment networks. This supplementary experiment cannot change the original decision. Commit the procedure before collecting timings. Use both orders, three complete repetitions per network and order, sequentially in one process. Randomize the method order deterministically. Rebuild and check from scratch every time. Include the original fastest competitor on both orders, its two neighboring price limits and one wider catalogue. Also compare a different index for the same conditional proof language. Every arm must reproduce every optimum. Require exact identity of all deterministic receipts for original arms.
+
+Sum across the three repetitions per network. Estimate uncertainty by paired resampling of the 24 networks, never by counting repetitions or queries as independent. Compare separately against the aggregate leader of the four global catalogues and against the alternative index. Report elapsed, process CPU and work, including losses. Recheck the saved summaries from the raw clocks on replay.

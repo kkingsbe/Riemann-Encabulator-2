@@ -14,8 +14,8 @@ Work on one blocker at a time in the order below. The numbers follow the origina
 | 1 | Researcher-defined mathematical language | [Loop 4](persistent/reductions/README.md) synthesized 16 operations inside a supplied formula template. | **Cleared under the stated bounded exit test.** [Loop 7D](persistent/observables/README.md) demonstrated repeated useful language extension. |
 | 2 | Discoveries seldom improve discovery itself | [Loop 3](loop3/README.md) reused earlier strategies. Both tested withdrawals failed to hurt the final score. | **Cleared under the stated bounded exit test.** [Loop 7E](persistent/envelopes/README.md) measured two successive improvements to proposal generation. |
 | 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | **Cleared under the stated bounded exit test.** [Loop 7F](persistent/implications/README.md) transferred conditional proofs to directed routes and branching trees. |
-| 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | Next. In Loop 7F a full cache erased the advantage. |
-| 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | Open |
+| 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | **Cleared under the stated bounded exit test.** [Loop 7G](persistent/frontier/README.md) saved 13.55% and 13.89% after all online learning costs. |
+| 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | Next. Preserve the independent evaluator and the reserved assessment bank. |
 | 6 | Narrow mathematical environments | The main test beds have been cellular automata and polynomial first integrals. Both have reached ceilings on earlier tasks. | Open |
 
 ### 1. Researcher-defined mathematical language
@@ -90,6 +90,17 @@ This establishes useful cross-structure generalization for a fresh solver throug
 **Build.** Track what each method costs to propose, prove, serialize, load, select and apply. Include failed attempts, discarded candidates and downstream effects of memory. Estimate available savings before fitting.
 
 **Exit test.** At a workload fixed in advance, recover all learning costs and beat the strongest equal-budget alternative without losing verified outcomes. For comparable work studies keep the existing 5% screening threshold and report elapsed time separately. For new-discovery coverage, specify the comparable quality and cost criterion before the run.
+
+**Closed Loop 7G decision.** The [locked workload](persistent/frontier/PROTOCOL.md) specified 192 successive edge restrictions on each graph. The solver learns a [conditional minimum over route prefixes](persistent/frontier/THEOREM.md). This test begins from empty memory on each graph. It covers the cost of learning these new bounds during search. It does not establish repayment for the separate 7E or 7F programs.
+
+| Check | Result |
+| --- | --- |
+| Before fitting | [Controls only](persistent/frontier/results/preflight/summary.json) left at least 34.02% and 35.14% optimistic room. Eight [development networks](persistent/frontier/results/development/summary.json) passed before assessment. |
+| Economic exit | On [24 new networks](persistent/frontier/results/assessment/summary.json), total work fell 13.55% mixed and 13.89% grouped against the best of 13 alternatives. Paired 97.5% intervals were 9.93–15.36% and 10.58–15.71%. Every method delivered all 4,608 verified answers per order. |
+| Causal check | [Withdrawing unfinished proofs](persistent/frontier/results/audit.json) halfway through while keeping solved routes hurt all 24 networks on each order. Restoring them saved 2.77% and 2.53% over withdrawal, including checkpoint costs. |
+| Limits | Original elapsed savings of 2.07% and 4.85% had intervals crossing zero. A [repeat](persistent/frontier/results/timing.json) on the same tasks saved 6.11% and 7.69% against the best catalogue. [Uniform closures](persistent/frontier/results/uniform/summary.json) cost 0.30% more elapsed time on grouped questions. |
+
+The four results so far come from separate studies. Reproducing language growth, causal discovery gains, transfer and full cost recovery together in one autonomous run remains open.
 
 ### 5. Researchers still choose the next problem
 
