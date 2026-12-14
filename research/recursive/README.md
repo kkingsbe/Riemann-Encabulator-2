@@ -10,6 +10,8 @@
 
 **[Persistent recursive engine](persistent/README.md)** saves verified methods as reusable parents. Start or continue a search, fork it with a discovery removed, verify its history or export a method to a fresh solver.
 
+**[Closed Loop 7B · Learning the downstream value of discoveries](persistent/credit/README.md)** compared 827 deployments with matched copies and standard mutations. Learned blocks gained 195 hits over copies but lost 296 to ordinary mutations. [Removing the extra edit](persistent/credit/results/edits.json) recovered 386 hits in a diagnostic. The full solver reached 364 of 1,152 validation statements against 367 for ordinary search. The assessment gate stayed closed.
+
 **[Closed Loop 6 · Learning from a failed plan](persistent/guards/README.md)** rescued all 44 dependent plans in each order by finding a new independent equation. Continuing from the surviving pivots saved 22.34% of work on the mixed stream against restarting. Remembering the replacement saved a further 0.24%. [Seven withdrawals](persistent/guards/THEOREM.md) separate the effects of earlier plans in an eight-case chain.
 
 **[Closed Loop 5 · Reusable pivot plans](persistent/scheduling/README.md)** verified, repaired and reused elimination plans across 240 new polynomial fields. Reuse saved 27.82% of work against solving from scratch. Feedback saved 1.29% against the best fixed rule in mixed order and lost in grouped order. The [longest observed chain](persistent/scheduling/THEOREM.md) helped its last case but raised total cost.

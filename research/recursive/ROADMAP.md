@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-14 December 2026, updated after Closed Loop 7
+14 December 2026, updated after Closed Loop 7B
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -56,9 +56,11 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 7](persistent/language/README.md) tested a growing instruction vocabulary and an editable selector on this fork's cellular-automaton solver. In 256 paired runs the selector changed 812 times. It scored 754 of 2,560 held-out statements against 766 with a fixed selector. Variable-length search without a library led with 852. A [practice-only diagnostic](persistent/language/results/opportunity.json) found that maximizing immediate hits recovered only five of the 391 extra hits attainable with perfect knowledge of the next generation.
 
+[Closed Loop 7B](persistent/credit/README.md) taught the selector to value verified descendants relative to a copied span. In 192 paired development runs, the full solver scored 364 of 1,152 against 367 for both ordinary search and the fixed rule with reinvestment. The editable selector scored 344. Across 827 deployments, the named blocks beat matched copies by 195 hits. A [withdrawal analysis](persistent/credit/results/withdrawals.json) found that ordinary mutations still earned 296 more hits. The [additional outside substitution](persistent/credit/results/edits.json) accounted for 386 lost hits on these exact inputs. Assessment stayed sealed.
+
 **Hold Study 9.** We still need two successive improvements caused by learned methods under matched compute.
 
-**Next priority is measuring the value of an invented instruction to its descendants.** Keep B's span edits available and test matched replacements on fresh practice problems. Charge the full comparison. Require evidence of a predictable advantage over copying a span and over a fixed selector before fitting a successor. The [blocker register](BLOCKERS.md) records the decision and exit criteria.
+**Next priority is deciding when an instruction earns a search slot.** Use the ordinary proposal that would otherwise occupy that slot as the comparison. Keep the parent and budget fixed. Allow a single insertion without an extra edit, preserve ordinary search when the evidence is weak and check for a net benefit to future champions before assessment. The [blocker register](BLOCKERS.md) records the decision and exit criteria.
 
 **Later, test transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
 

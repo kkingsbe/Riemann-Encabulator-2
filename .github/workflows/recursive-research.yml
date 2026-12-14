@@ -194,3 +194,11 @@ jobs:
           python -m research.recursive.persistent.language.audit
           python -m research.recursive.persistent.language.intervention
           python -m research.recursive.persistent.language.opportunity
+      - name: Closed Loop 7B downstream credit, matched descendants and causal replay
+        run: |
+          python -m unittest -v research.recursive.persistent.credit.test_credit
+          python -m research.recursive.persistent.credit.study replay
+          python -m research.recursive.persistent.credit.audit
+          python -m research.recursive.persistent.credit.intervention
+          python -m research.recursive.persistent.credit.withdrawals
+          python -m research.recursive.persistent.credit.edits
