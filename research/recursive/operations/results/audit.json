@@ -1,0 +1,51 @@
+{
+  "audit_sources": {
+    "audit.py": "e4709b47ffa7af2fc87eb0d95ca1afd289d98a778e6231052acbbd66d830b346",
+    "review.cpp": "85c6e57bf52db69e74fd87acecc339916566b4b65b77329e5b770d3ed7e6c7c8"
+  },
+  "development": 37904,
+  "panels": {
+    "target15": {
+      "accepted": 51,
+      "assignments": 4608,
+      "coverage": 61,
+      "decisions": 36864,
+      "endpoint": 3984,
+      "verified": 4096
+    },
+    "target16": {
+      "accepted": 0,
+      "assignments": 3456,
+      "coverage": 0,
+      "decisions": 36864,
+      "endpoint": 4096,
+      "verified": 4096
+    },
+    "transfer15": {
+      "accepted": 1,
+      "assignments": 58752,
+      "coverage": 13,
+      "decisions": 11628,
+      "endpoint": 1278,
+      "verified": 1292
+    },
+    "transfer17": {
+      "accepted": 0,
+      "assignments": 80640,
+      "coverage": 10,
+      "decisions": 18954,
+      "endpoint": 2096,
+      "verified": 2106
+    },
+    "transfer19": {
+      "accepted": 2,
+      "assignments": 110592,
+      "coverage": 2,
+      "decisions": 27108,
+      "endpoint": 3008,
+      "verified": 3012
+    }
+  },
+  "premises": 7025,
+  "summary": "11c557cfec5f1c2ed4e211f7f6c8b9f2e2d1a73bbacd54642c3a8ac42310933f"
+}

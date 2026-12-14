@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Study 8H-C · Compiling a verified operation](operations/README.md)** reached two family relations beyond strict composition at any depth on the same bank. A [complete target census](operations/THEOREM.md) found 398 distinct maps and proved that 30 saved results suffice to reconstruct them in one more join each. The empirical search picked the same checks as the certified search. A fixed order solved all 384 attainable transfer assignments, ahead of the learned program's 338.
+
 **[Study 8H-B · Which intermediate checks can wait?](conjectures/README.md)** used counterexamples and a graph proof to refine conjectures about a three-map construction. The selected checks retained all 1,754 valid held-out paths, including 390 blocked by strict admission. The empirical selector chose the same program and a fixed ordering solved 47 more budgeted tasks overall. A [general proof](conjectures/THEOREM.md) explains why deferring these checks can recover a width without discovering a new pair of symmetry families.
 
 **[Study 8H-A2 · Recursion depth and saturation](depth/README.md)** reached six compositions in a 125,000-proposal search and ten in a separate depth-first probe. All 220 attainable directed rule pairs were present by generation two. A [proof of the ceiling](depth/THEOREM.md) also explains how a direct three-map construction solves 237 → 4, which no chain of fully admitted intermediates can solve from these 512 premises.

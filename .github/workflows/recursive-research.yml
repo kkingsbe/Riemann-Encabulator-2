@@ -143,3 +143,11 @@ jobs:
           python -m research.recursive.conjectures.run replay
           python -m research.recursive.conjectures.audit
           python -m research.recursive.conjectures.limit
+      - name: Study 8H-C compiled operations, complete target census and minimum library
+        run: |
+          python -m unittest -v research.recursive.operations.test_operations
+          python -m research.recursive.operations.run replay
+          python -m research.recursive.operations.audit
+          python -m research.recursive.operations.cascade library
+          python -m research.recursive.operations.cascade census
+          python -m research.recursive.operations.cover

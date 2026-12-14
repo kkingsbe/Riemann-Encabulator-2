@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8H-B
+13 December 2026, updated after Study 8H-C
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -36,13 +36,15 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8H-B](conjectures/README.md) used development counterexamples and abstract graph countermodels to generate 30 minimal word conditions. The certified program retained all 1,754 valid assessment paths. It recovered 390 blocked by strict composition. With equal work budgets it solved 13,498 assignments against 6,169 for direct construction. The empirical selector tied it and a fixed ordering solved 13,545. The full unproved set of word claims would have discarded 1,143 valid paths. The complete certified set discarded none. A [separate proof](conjectures/THEOREM.md) shows that any three-map gain over strict admission has the same source and target symmetry families as its first leaf.
 
-**Hold Study 9.** We have a way to turn developmental patterns into safe conditions in a supplied language. We still need a discovered method whose use measurably improves the next discovery.
+[Study 8H-C](operations/README.md) compiled earlier proof obligations into checks on four-map chains. Partial composition reaches 36 → 200 and 72 → 200, two family relations beyond strict composition at every depth on the 7,025-map bank. Direct construction also reaches both. The empirical search selected the same program. Withdrawing its proof activated a fixed order that solved 384 transfer assignments against 338 for the learned program. Restoration reproduced the original trace. Only three of 217 transfer tasks had solutions. A [separate census and proof](operations/THEOREM.md) found 398 distinct target statements and a minimum library of 30 saved three-map results for reconstructing them with one ordinary join.
 
-**Study 8H-C should turn a verified discovery into a new operation.** Let the solver compile the accepted obligations into an operation on partial proofs, with a separate type for results that still owe checks. Save the derivation and test removal and restoration in a fresh solver. Keep the final verifier unchanged. Use the strongest 8H-B fixed order, empirical selection and direct construction as controls. Charge synthesis and execution. Distinguish new widths from new family relations and exclude every original family pair when measuring discovery. Before evaluating family expansion, establish that the construction space can reach the target. Investigate longer compositions or other constructors if needed. The three-map result alone gives no guarantee for four maps.
+**Hold Study 9.** A verified result now enables a new family relation through reuse. We still need a discovered method whose use measurably improves the next discovery.
 
 **Study 8I should test whether a solver can use earlier proofs to replace expensive steps in compact screening.** Let it synthesize a cheaper order of checks from development traces, reuse intermediate word sets and stop building tables once a failure is proved. Compare with compact, the fixed bounded path rule, the smaller 8H rule and the strongest fixed ordering on development data. Remove and restore the earlier proof information to isolate its contribution.
 
 Before fitting, measure the available savings against every fixed control. Check that the transfer generator supplies several independent source families and enough tasks to amortize learning without inspecting assessment outcomes. Freeze the generator and the cost decision. Require identical verified answers, audit all rejections and charge training, first use and repeated use. Only repeatable work and time savings over the strongest fixed method would justify attempting the next discovery cycle.
+
+Use a separate feasibility bank to check how many source families actually have solutions and whether a fixed rule already reaches every available solution within budget. In 8H-C the fixed fallback reached the ceiling. Keep its nested checks as a control wherever the construction applies. For a later library-selection test, predict which intermediates to save before observing their descendants. Keep the [30-result minimum](operations/results/cover.json) as a hindsight comparison on the known bank and reserve unseen targets for evaluation.
 
 **Studies 8J and 8K should test how the system chooses what to learn.** First compare a curriculum of problems the solver generates from its own failures with a fixed curriculum. Then compare competing lines of discovery under equal total budgets. Save ancestry and evaluate their descendants on the same untouched tasks. Advance to Study 9 only when a discovered method has made a further discovery measurably easier.
 

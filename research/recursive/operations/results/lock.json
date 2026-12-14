@@ -1,0 +1,131 @@
+{
+  "inputs": {
+    "development": {
+      "groups": 40,
+      "population": 37904,
+      "sample": 37904,
+      "shape": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sources": [
+        2,
+        10,
+        12,
+        34,
+        42
+      ]
+    },
+    "target15": {
+      "groups": 2,
+      "population": 92800,
+      "sample": 4096,
+      "shape": [
+        6,
+        4,
+        4,
+        4
+      ],
+      "sources": [
+        36,
+        72
+      ]
+    },
+    "target16": {
+      "groups": 2,
+      "population": 10880,
+      "sample": 4096,
+      "shape": [
+        6,
+        5,
+        4,
+        4
+      ],
+      "sources": [
+        36,
+        72
+      ]
+    },
+    "transfer15": {
+      "groups": 51,
+      "population": 168630,
+      "sample": 1292,
+      "shape": [
+        6,
+        4,
+        4,
+        4
+      ],
+      "sources": [
+        24,
+        46,
+        76,
+        138
+      ]
+    },
+    "transfer17": {
+      "groups": 70,
+      "population": 138828,
+      "sample": 2106,
+      "shape": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "sources": [
+        24,
+        46,
+        76,
+        138
+      ]
+    },
+    "transfer19": {
+      "groups": 96,
+      "population": 5595214,
+      "sample": 3012,
+      "shape": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "sources": [
+        23,
+        24,
+        46,
+        76,
+        77,
+        130,
+        132,
+        134,
+        138,
+        162,
+        178,
+        232
+      ]
+    }
+  },
+  "prior": "f5ee3ca150e7501be9874329296bbd7e06d5e8d6bca6b242ac3b7f9fd01aeb19",
+  "reach": "2e98ce8e40481cba2282346b1cc3a708a3e87fdddde255d8e4cf0ffd7b6cf3e6",
+  "sources": {
+    "../certificates/results/library.jsonl.gz": "32d960f703f9f2e123ac801fde0a8c2bdf93bf5ce1ae872e961156c7b5dc0fde",
+    "../conjectures/results/fit.json": "b2a6ac440ad49d0d019f416ae552b78d6b68380b442339c72c80f9111561df86",
+    "../conjectures/results/lock.json": "66e9d0b842e3158b9b0e1905a8f9aa501bbffffbba0ebf07e8819d35df3958dc",
+    "../conjectures/results/seed.json": "0a044bcb93abfee9c0d80b4e60b09c67bac910efd60b131fcfad63a6ff11be7e",
+    "../conjectures/results/summary.json": "ea2b07f4fb16a2370a1f5311548f32c234336cd036b9a63900476f891346405e",
+    "../depth/closure.py": "b07dc7884cf29a27c40f3d07445f76152acb466badfbb3b75b125c7f6f2a7d2d",
+    "../depth/symbolic.py": "4da5182e9d3449be74f03357d450afa38bb785bfa57efe6ccfd00ec58c49ab32",
+    "PROTOCOL.md": "6f51648665c54b98b195464db721caa5e77cc30e229464f2d0eb40088f10f217",
+    "__init__.py": "0b5d265436aae10befebde5dcf892de5bf637b040a8fb47ce5199210ce717363",
+    "compiler.py": "ca20c5ea48f78669a0e9c5f181ebe899c4903099163ce72f7727acc74d99b222",
+    "domain.py": "82f5667a5b59e224aba1e8b5cb3e869518db9b0e2ba9e31b7a43e6e3e2fe7412",
+    "engine.py": "549b25957cb2691cc055cf069752a36e732a2c6594e67e12978837e66f9e4ae8",
+    "partial.cpp": "b2bd511c62ac1d0a88f6c4cf037b1d1d05e08722ddaed70485f933d3a61330b8",
+    "reach.py": "4e97056d75a287f421a16c946675b95d00477b18b87a9608fc05e0f51323f1e5",
+    "run.py": "a700ccbf95478e7e23a511b9bee314edfa6bdbf4f5aa5ff079431a62fdb05c50",
+    "score.py": "c749f5850929aadc8f44dee2d86352499719607b8f0c696e2b57f24388dfd474"
+  }
+}

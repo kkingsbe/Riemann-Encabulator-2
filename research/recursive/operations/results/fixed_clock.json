@@ -1,0 +1,8 @@
+{
+  "load_ns": 250000,
+  "target15_ns": 97240800,
+  "target16_ns": 184317500,
+  "transfer15_ns": 24295500,
+  "transfer17_ns": 103435200,
+  "transfer19_ns": 770944500
+}

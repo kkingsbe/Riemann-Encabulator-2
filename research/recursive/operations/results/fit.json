@@ -1,0 +1,202 @@
+{
+  "compiled": {
+    "development_cost": 1942929485,
+    "evaluated": 11085,
+    "ledger": "78b1c0a03ea86a05c03d10618bd23809f4370c6c068ccf34cb17b0ec2ea22420",
+    "missed": 0,
+    "plan": {
+      "masks": {},
+      "order": [
+        "ABE",
+        "BCE",
+        "CDE",
+        "BCDE"
+      ]
+    },
+    "positives": 12,
+    "proof": {
+      "derivation": [
+        {
+          "child": "ABC",
+          "parent": "ABCD",
+          "role": "prefix",
+          "steps": {
+            "high": "single affected window",
+            "low": "single affected window"
+          }
+        },
+        {
+          "child": "BCD",
+          "parent": "ABCD",
+          "role": "suffix",
+          "steps": {
+            "coverage": "restriction of domain",
+            "high": "substitution at the high input",
+            "low": "substitution at the low input"
+          }
+        },
+        {
+          "child": "AB",
+          "parent": "ABC",
+          "role": "prefix",
+          "steps": {
+            "high": "single affected window",
+            "low": "single affected window"
+          }
+        },
+        {
+          "child": "BC",
+          "parent": "ABC",
+          "role": "suffix",
+          "steps": {
+            "high": "substitution at the high input",
+            "low": "substitution at the low input"
+          }
+        },
+        {
+          "child": "BC",
+          "parent": "BCD",
+          "role": "prefix",
+          "steps": {
+            "high": "single affected window",
+            "low": "single affected window"
+          }
+        },
+        {
+          "child": "CD",
+          "parent": "BCD",
+          "role": "suffix",
+          "steps": {
+            "coverage": "restriction of domain",
+            "high": "substitution at the high input",
+            "low": "substitution at the low input"
+          }
+        }
+      ],
+      "requires": {
+        "8H-B": "023e75e807a74d48e27c93e2e17b18e6e61ba42e3b4a3ba970768b6a3289b28f"
+      },
+      "tokens": {
+        "ABCE": [],
+        "ABCW": [
+          1,
+          2,
+          256,
+          12,
+          4112,
+          56,
+          196,
+          208,
+          2072,
+          5124,
+          12292,
+          16452,
+          16464
+        ],
+        "ABE": [],
+        "ABW": [
+          1,
+          2,
+          256,
+          12,
+          4112,
+          56,
+          196,
+          208,
+          2072,
+          5124,
+          12292,
+          16452,
+          16464
+        ],
+        "BCDE": [],
+        "BCDT": [],
+        "BCDW": [
+          1,
+          2,
+          128,
+          256,
+          16384,
+          12,
+          40,
+          48,
+          1028,
+          2056,
+          2064,
+          3072,
+          4112,
+          5120,
+          8196,
+          8224,
+          12288
+        ],
+        "BCE": [],
+        "BCW": [
+          1,
+          2,
+          256,
+          12,
+          4112,
+          56,
+          196,
+          208,
+          2072,
+          5124,
+          12292,
+          16452,
+          16464
+        ],
+        "CDE": [],
+        "CDT": [],
+        "CDW": [
+          1,
+          2,
+          128,
+          256,
+          16384,
+          12,
+          40,
+          48,
+          1028,
+          2056,
+          2064,
+          3072,
+          4112,
+          5120,
+          8196,
+          8224,
+          12288
+        ]
+      }
+    },
+    "scoring": {
+      "feature_rows": 3032320,
+      "programs": 11085
+    },
+    "work": 51671040
+  },
+  "development": "48603bec6281482108e44e01432a2d7e23989c3c0519e560cc6f3e3184fcf0c7",
+  "empirical": {
+    "development_cost": 1950411684,
+    "evaluated": 26196,
+    "ledger": "8e7266fe947dddc32222faef6feead6fa5576e876bcc558ec322857a7d3dee53",
+    "missed": 0,
+    "plan": {
+      "masks": {},
+      "order": [
+        "ABE",
+        "BCE",
+        "CDE",
+        "BCDE"
+      ]
+    },
+    "positives": 12,
+    "scoring": {
+      "feature_rows": 10499408,
+      "programs": 26196
+    },
+    "work": 51671040
+  },
+  "fallback": "nested",
+  "lock": "69ac66c6262f35305ebd62059fbd9172afc993f53965ec8648a9fef9a3420ebf"
+}
