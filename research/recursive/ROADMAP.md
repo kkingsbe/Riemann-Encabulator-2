@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8E
+13 December 2026, updated after Study 8F
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -24,7 +24,9 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8E](constraints/README.md) learned which two tests to combine from 32 supplied mathematical checks. On the 12 reserved eight-bit pairs the learned tool solved 95.09% of attempts, versus 53.08% after removal. It cleared 22 of 28 comparisons. Every learned program, the [8D rule](structural/OBSTRUCTION.md) and the complete set of checks rejected the same 76 transfer compositions. A [separate calculation](constraints/THEOREM.md) found a unique three-test minimum for matching the full set on the entire eight-bit catalogue. The measured benefit established the value of screening compositions. The extra benefit of learning which checks to retain remains unresolved.
 
-**Hold Study 9.** In Study 8F, test whether the system can derive a cheaper sufficient test from a general description of two linked maps. Let it propose the intermediate information to retain and prove a rejection with an independent verifier. Compare against the 8D rule, the 8E compact and full checks, the new finite bound and direct verification. Count the actual cost of constructing and applying only the tests each method uses. Measure verified solves per fixed compute budget as well as equal-call coverage. On development data first confirm that the candidate methods can disagree and that exhaustive checking costs enough for selection to matter. Freeze an independent transfer generator before evaluation and report all generated cases. Repeat the removal and restoration experiment. Advance only with a useful held-family and transfer advantage over the best cost-matched control.
+[Study 8F](economy/README.md) derived rejection tests by identifying intermediate bits that separate incompatible words. It counted discovery, tuning and application separately. The learner improved coverage at three verification calls, but passed only two of 28 compute comparisons. On the eleven-bit transfer panel, the learned program solved 19.42% within the work budget, versus 45.18% for the compact 8E rule. Even without the cost of learning, it reached only 20.48%. A [finite calculation](economy/THEOREM.md) found 50 invalid compositions that needed a longer output window than the 8E bound.
+
+**Hold Study 9.** Study 8G should test whether the solver can learn when a proof is worth computing. Let it choose among immediate verification, existing tests and newly derived tests. Estimate the work saved by filtering a whole group of candidates that share a shorter map, including the cost to compile each test. Learn from development cases only. Compare with direct search, the strongest fixed screen, a simple hand-written policy based on width and group size, and the same learned chooser with new tests disabled. Include a control that changes only the order of the work. Charge discovery, compilation and selection. Keep cold and repeated-use results separate. Freeze a new transfer generator, count every problem and require the learned additions to survive removal and restoration at equal cost.
 
 The original milestone plans follow.
 

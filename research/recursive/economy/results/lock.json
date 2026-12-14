@@ -1,0 +1,23 @@
+{
+  "../codes/results/fit.json.gz": "e2b08d052287e9822c5b2444ee3c1829af6e09c92a5987291b0c670c6b6df946",
+  "../codes/scan.c": "325c66b752186b757d4fc6350d3b716e365501b5fe2cf300a5998d4579bddf64",
+  "../codes/truth.py": "dfdd86df0d0eec92d65259e17286d57cbfe0409c6f6eafe1f4d233e9c48cd1ec",
+  "../discovery/machine.cpp": "101a80e1208b8dfc40d4e60d76617eb1d552513b6fb3af4d04f971b81e6c621a",
+  "../library/tools.py": "94be339a24a7f0d6f696fc13eebc5a3427bd793add575e51c0315d663b6f143a",
+  "../routing/catalogue.py": "6789d699fcfd5e0d8594412df244ec6f8677be6ce1428ad8de7130c40702d02b",
+  "../routing/five.json": "d4a035589a63bb4b7937a5acad8a422e4a4b69b4a24be24e245ab6b9007908cf",
+  "../scaling/bank.json": "dd917226973f1e90dc49b7c7fa5979162f2dbe02861c5a0aa769f2eba04847a6",
+  "../scaling/bank.py": "85d899f0c1a61b9ba3371ea65c6e85d258fa9d9d76265a8573b46ba1b11e821b",
+  "../scaling/native.py": "a816a77e392a843fda65eeda64d40dc1f5d0a599627221310ec6ca2c7274ba8b",
+  "../scaling/policy.py": "362d15c246e34ca37e7401e5f35a8fe9864407b276af675176b30f06c8d40c03",
+  "../scaling/wide.cpp": "29b33bf10eb09d140dfdedb4c965bc4b6b89903dcd8657ecd8c2247e6d8e0bbd",
+  "PROTOCOL.md": "cd3651a90666602009c21955bf2f2e7e954b901c50c6f51e21ba9688f2228ad4",
+  "__init__.py": "30b12555f0bca33d676aebf9f37f0f1775c4a697c50ff7a7fb0b5e686d01b208",
+  "domain.py": "367a4a751be680aaa43782382e0e55ea1c0b3a9d788ef6804963177ca0d2e0ac",
+  "engine.cpp": "48d44b7b433db0688acd506f1eb1623ba7a940df1e1289b4f70e0897bf7efc53",
+  "experiment.py": "8a3ec32c278acd15176770172c546093a799b64c38c36447a8a129c13d212041",
+  "native.py": "20273cf65cbbe6a78d5e0f4fe435d9dcf3fd8a9838ec931d5eba659ae91e3b8d",
+  "pilot.json": "0266fbdbe098bb185d864e9630c4c5b37267a0aca23bb58ca2e68851179638bf",
+  "pilot.py": "ce55a8ca745b5d6ad65b1799760475c1064134bf411a4cc795c07ce833b6a360",
+  "run.py": "763afdb973b8044f1c537f9981279c78e49e50c2c11bccbf30356e2d73a865ee"
+}

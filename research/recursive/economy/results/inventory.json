@@ -1,0 +1,136 @@
+{
+  "common_pairs": 61,
+  "held": {
+    "counts": {
+      "both": 956,
+      "bound_misses": 0,
+      "compact": 2594,
+      "families": 24,
+      "hand": 1198,
+      "inactive": 2336,
+      "joins": 4278,
+      "missing": 1324,
+      "mixed": 116,
+      "pairs": 236,
+      "possible": 131,
+      "valid": 1574
+    },
+    "digest": "20436bc1bb5b8dc0586455ca0f9eaa0aa798634cc6cede7fc2981eb3de0e3d01",
+    "examples": {
+      "6": {
+        "pair": [
+          10,
+          34
+        ],
+        "parents": [
+          [
+            4,
+            62776
+          ],
+          [
+            5,
+            3759206416
+          ]
+        ],
+        "preimages": 2,
+        "recipe": [
+          449,
+          920
+        ],
+        "required": 6,
+        "spurious": [
+          52,
+          116
+        ],
+        "triple": 5,
+        "width": 7
+      }
+    },
+    "spans": {
+      "4": 320,
+      "5": 44,
+      "6": 4,
+      "endpoint": 2336
+    }
+  },
+  "transfer": {
+    "counts": {
+      "both": 4420,
+      "bound_misses": 50,
+      "compact": 11570,
+      "families": 12,
+      "hand": 4314,
+      "inactive": 11430,
+      "joins": 14704,
+      "missing": 5172,
+      "mixed": 47,
+      "pairs": 73,
+      "possible": 47,
+      "valid": 2522
+    },
+    "digest": "991a7a431f0c300155fd87ed25d6a5000f0d8e1ad3c866546051019f9f49e0d6",
+    "examples": {
+      "6": {
+        "pair": [
+          2,
+          34
+        ],
+        "parents": [
+          [
+            6,
+            18298406696523988464
+          ],
+          [
+            6,
+            9838333874722605192
+          ]
+        ],
+        "preimages": 1,
+        "recipe": [
+          784,
+          280
+        ],
+        "required": 6,
+        "spurious": [
+          187
+        ],
+        "triple": 5,
+        "width": 8
+      },
+      "7": {
+        "pair": [
+          162,
+          128
+        ],
+        "parents": [
+          [
+            6,
+            12152963594459283456
+          ],
+          [
+            6,
+            17149707381026848768
+          ]
+        ],
+        "preimages": 1,
+        "recipe": [
+          364,
+          454
+        ],
+        "required": 7,
+        "spurious": [
+          249
+        ],
+        "triple": 5,
+        "width": 8
+      }
+    },
+    "spans": {
+      "4": 520,
+      "5": 112,
+      "6": 70,
+      "7": 50,
+      "endpoint": 11430
+    }
+  }
+}

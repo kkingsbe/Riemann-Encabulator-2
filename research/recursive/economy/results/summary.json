@@ -1,0 +1,719 @@
+{
+  "advance": false,
+  "alpha": 0.0008928571428571429,
+  "held": {
+    "blocked": {
+      "charged": 1849376962,
+      "checks": 405559,
+      "cold": 44902,
+      "elapsed": 40876,
+      "entries": 0,
+      "fit_ns": 69355000,
+      "mean": {
+        "cold": 0.3669889843148784,
+        "elapsed": 0.33138137847666865,
+        "three": 0.4369949374239074,
+        "warm": 0.42028282247080145
+      },
+      "ns": 561986600,
+      "payload": 108355584,
+      "peak_payload": 151552,
+      "probes": 0,
+      "screened": 0,
+      "startup": 144532905,
+      "three": 52382,
+      "total": 67172,
+      "useful": 0,
+      "visited": 405559,
+      "warm": 51033,
+      "work": 1704844057
+    },
+    "bound": {
+      "charged": 1936263412,
+      "checks": 67172,
+      "cold": 41192,
+      "elapsed": 25236,
+      "entries": 870680,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.3388335162391477,
+        "elapsed": 0.20808883297124886,
+        "three": 0.5611163558562916,
+        "warm": 0.3388335162391477
+      },
+      "ns": 941205100,
+      "payload": 299016160,
+      "peak_payload": 418016,
+      "probes": 787458,
+      "screened": 338387,
+      "startup": 0,
+      "three": 67172,
+      "total": 67172,
+      "useful": 1,
+      "visited": 405559,
+      "warm": 41192,
+      "work": 1936263412
+    },
+    "compact": {
+      "charged": 1531332655,
+      "checks": 72455,
+      "cold": 55574,
+      "elapsed": 32351,
+      "entries": 896003,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.4559886219145274,
+        "elapsed": 0.2660693626310867,
+        "three": 0.5594242296050914,
+        "warm": 0.4559886219145274
+      },
+      "ns": 765756500,
+      "payload": 260816768,
+      "peak_payload": 356512,
+      "probes": 825579,
+      "screened": 333104,
+      "startup": 0,
+      "three": 66962,
+      "total": 67172,
+      "useful": 665,
+      "visited": 405559,
+      "warm": 55574,
+      "work": 1531332655
+    },
+    "direct": {
+      "charged": 1704844057,
+      "checks": 405559,
+      "cold": 51033,
+      "elapsed": 50006,
+      "entries": 0,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.42028282247080145,
+        "elapsed": 0.41110612054382667,
+        "three": 0.4369949374239074,
+        "warm": 0.42028282247080145
+      },
+      "ns": 564269700,
+      "payload": 108355584,
+      "peak_payload": 151552,
+      "probes": 0,
+      "screened": 0,
+      "startup": 0,
+      "three": 52382,
+      "total": 67172,
+      "useful": 0,
+      "visited": 405559,
+      "warm": 51033,
+      "work": 1704844057
+    },
+    "full": {
+      "charged": 3216676180,
+      "checks": 67252,
+      "cold": 22506,
+      "elapsed": 13103,
+      "entries": 3191151,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.18569828007358707,
+        "elapsed": 0.10840748175227383,
+        "three": 0.5611163558562916,
+        "warm": 0.18569828007358707
+      },
+      "ns": 1838246900,
+      "payload": 351254928,
+      "peak_payload": 493008,
+      "probes": 3775301,
+      "screened": 338307,
+      "startup": 0,
+      "three": 67172,
+      "total": 67172,
+      "useful": 0,
+      "visited": 405559,
+      "warm": 22506,
+      "work": 3216676180
+    },
+    "hand": {
+      "charged": 1403987121,
+      "checks": 172665,
+      "cold": 61842,
+      "elapsed": 44211,
+      "entries": 491957,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.5090843524526015,
+        "elapsed": 0.3630097674867937,
+        "three": 0.5040773722280382,
+        "warm": 0.5090843524526015
+      },
+      "ns": 598551700,
+      "payload": 192443936,
+      "peak_payload": 261312,
+      "probes": 405559,
+      "screened": 232894,
+      "startup": 0,
+      "three": 60372,
+      "total": 67172,
+      "useful": 1001,
+      "visited": 405559,
+      "warm": 61842,
+      "work": 1403987121
+    },
+    "learned": {
+      "charged": 2048303368,
+      "checks": 308132,
+      "cold": 37197,
+      "elapsed": 22797,
+      "entries": 537436,
+      "fit_ns": 165376400,
+      "mean": {
+        "cold": 0.2997353796997627,
+        "elapsed": 0.18054105334944595,
+        "three": 0.4652315853145852,
+        "warm": 0.41637923235323504
+      },
+      "ns": 695302300,
+      "payload": 187067488,
+      "peak_payload": 372800,
+      "probes": 475987,
+      "screened": 97427,
+      "startup": 326402925,
+      "three": 55821,
+      "total": 67172,
+      "useful": 22,
+      "visited": 405559,
+      "warm": 50705,
+      "work": 1721900443
+    },
+    "minimal": {
+      "charged": 1585089337,
+      "checks": 67252,
+      "cold": 53079,
+      "elapsed": 30469,
+      "entries": 946034,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.4360331775362058,
+        "elapsed": 0.251139400078087,
+        "three": 0.5611163558562916,
+        "warm": 0.4360331775362058
+      },
+      "ns": 802409000,
+      "payload": 261491616,
+      "peak_payload": 360160,
+      "probes": 933630,
+      "screened": 338307,
+      "startup": 0,
+      "three": 67172,
+      "total": 67172,
+      "useful": 466,
+      "visited": 405559,
+      "warm": 53079,
+      "work": 1585089337
+    },
+    "n": 120665,
+    "offers": 1028656
+  },
+  "held_cold": {
+    "blocked": {
+      "effect": -0.06725360463671876,
+      "interval": [
+        -0.07357191646571044,
+        -0.06080172037931521
+      ],
+      "losses": 853,
+      "passed": false,
+      "wins": 109
+    },
+    "bound": {
+      "effect": -0.039098136538085936,
+      "interval": [
+        -0.04626888679547119,
+        -0.03174075889318853
+      ],
+      "losses": 652,
+      "passed": false,
+      "wins": 325
+    },
+    "compact": {
+      "effect": -0.15625324221191406,
+      "interval": [
+        -0.16330246282982788,
+        -0.14903561054328007
+      ],
+      "losses": 1014,
+      "passed": false,
+      "wins": 5
+    },
+    "direct": {
+      "effect": -0.12054744277050781,
+      "interval": [
+        -0.1280855144999756,
+        -0.11286303440792239
+      ],
+      "losses": 962,
+      "passed": false,
+      "wins": 35
+    },
+    "full": {
+      "effect": 0.11403709963476563,
+      "interval": [
+        0.10611202547044678,
+        0.12200002646564322
+      ],
+      "losses": 77,
+      "passed": true,
+      "wins": 914
+    },
+    "hand": {
+      "effect": -0.2093489727578125,
+      "interval": [
+        -0.2169416350179016,
+        -0.20156724887268676
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 0
+    },
+    "minimal": {
+      "effect": -0.1362977978359375,
+      "interval": [
+        -0.1434907403083191,
+        -0.12902501468632202
+      ],
+      "losses": 993,
+      "passed": false,
+      "wins": 14
+    }
+  },
+  "held_elapsed": {
+    "blocked": {
+      "effect": -0.150840325140625,
+      "interval": [
+        -0.15657335188121338,
+        -0.14519843723723147
+      ],
+      "losses": 1018,
+      "passed": false,
+      "wins": 4
+    },
+    "bound": {
+      "effect": -0.027547779629882814,
+      "interval": [
+        -0.034762443261206054,
+        -0.020511686329785166
+      ],
+      "losses": 613,
+      "passed": false,
+      "wins": 353
+    },
+    "compact": {
+      "effect": -0.08552830929296874,
+      "interval": [
+        -0.09277717691176757,
+        -0.07850697492114261
+      ],
+      "losses": 880,
+      "passed": false,
+      "wins": 109
+    },
+    "direct": {
+      "effect": -0.23056506718261718,
+      "interval": [
+        -0.23897877976480103,
+        -0.22247665668855593
+      ],
+      "losses": 1018,
+      "passed": false,
+      "wins": 4
+    },
+    "full": {
+      "effect": 0.07213357160351562,
+      "interval": [
+        0.06471326207122803,
+        0.0794730689515747
+      ],
+      "losses": 165,
+      "passed": true,
+      "wins": 823
+    },
+    "hand": {
+      "effect": -0.18246871412109375,
+      "interval": [
+        -0.19031128524738772,
+        -0.1747354803854614
+      ],
+      "losses": 1015,
+      "passed": false,
+      "wins": 8
+    },
+    "minimal": {
+      "effect": -0.0705983467265625,
+      "interval": [
+        -0.07765246999070434,
+        -0.06344931368768925
+      ],
+      "losses": 821,
+      "passed": false,
+      "wins": 147
+    }
+  },
+  "nanoseconds": 3600,
+  "runs": 1024,
+  "transfer": {
+    "blocked": {
+      "charged": 18880761739,
+      "checks": 641565,
+      "cold": 13578,
+      "elapsed": 11302,
+      "entries": 0,
+      "fit_ns": 69355000,
+      "mean": {
+        "cold": 0.18164062499999997,
+        "elapsed": 0.15119327910958902,
+        "three": 0.3280179794520548,
+        "warm": 0.1860284674657534
+      },
+      "ns": 7064881400,
+      "payload": 817659904,
+      "peak_payload": 851968,
+      "probes": 0,
+      "screened": 0,
+      "startup": 144532905,
+      "three": 24520,
+      "total": 42717,
+      "useful": 0,
+      "visited": 641565,
+      "warm": 13906,
+      "work": 18736228834
+    },
+    "bound": {
+      "charged": 10137177389,
+      "checks": 43774,
+      "cold": 24358,
+      "elapsed": 18462,
+      "entries": 834189,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.32585081335616434,
+        "elapsed": 0.24697666952054795,
+        "three": 0.5713960830479452,
+        "warm": 0.32585081335616434
+      },
+      "ns": 4125355400,
+      "payload": 1271131744,
+      "peak_payload": 1369856,
+      "probes": 1064956,
+      "screened": 597791,
+      "startup": 0,
+      "three": 42713,
+      "total": 42717,
+      "useful": 1024,
+      "visited": 641565,
+      "warm": 24358,
+      "work": 10137177389
+    },
+    "compact": {
+      "charged": 7783184309,
+      "checks": 51474,
+      "cold": 33771,
+      "elapsed": 24579,
+      "entries": 997537,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.4517738655821917,
+        "elapsed": 0.3288072559931507,
+        "three": 0.5693760702054793,
+        "warm": 0.4517738655821917
+      },
+      "ns": 3220268400,
+      "payload": 1101538240,
+      "peak_payload": 1159712,
+      "probes": 1314282,
+      "screened": 590091,
+      "startup": 0,
+      "three": 42562,
+      "total": 42717,
+      "useful": 1024,
+      "visited": 641565,
+      "warm": 33771,
+      "work": 7783184309
+    },
+    "direct": {
+      "charged": 18736228834,
+      "checks": 641565,
+      "cold": 13906,
+      "elapsed": 11758,
+      "entries": 0,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.1860284674657534,
+        "elapsed": 0.15729345034246575,
+        "three": 0.3280179794520548,
+        "warm": 0.1860284674657534
+      },
+      "ns": 7038063400,
+      "payload": 817659904,
+      "peak_payload": 851968,
+      "probes": 0,
+      "screened": 0,
+      "startup": 0,
+      "three": 24520,
+      "total": 42717,
+      "useful": 0,
+      "visited": 641565,
+      "warm": 13906,
+      "work": 18736228834
+    },
+    "full": {
+      "charged": 12049670297,
+      "checks": 46375,
+      "cold": 20552,
+      "elapsed": 15922,
+      "entries": 2970503,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.27493578767123283,
+        "elapsed": 0.2129976455479452,
+        "three": 0.5711552868150684,
+        "warm": 0.27493578767123283
+      },
+      "ns": 4866364900,
+      "payload": 1193478368,
+      "peak_payload": 1259456,
+      "probes": 3234011,
+      "screened": 595190,
+      "startup": 0,
+      "three": 42695,
+      "total": 42717,
+      "useful": 1006,
+      "visited": 641565,
+      "warm": 20552,
+      "work": 12049670297
+    },
+    "hand": {
+      "charged": 9337024007,
+      "checks": 173285,
+      "cold": 27606,
+      "elapsed": 21529,
+      "entries": 565950,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.3693011558219178,
+        "elapsed": 0.28800567208904104,
+        "three": 0.4148383989726027,
+        "warm": 0.3693011558219178
+      },
+      "ns": 3691531100,
+      "payload": 968316864,
+      "peak_payload": 1015584,
+      "probes": 641565,
+      "screened": 468280,
+      "startup": 0,
+      "three": 31010,
+      "total": 42717,
+      "useful": 1024,
+      "visited": 641565,
+      "warm": 27606,
+      "work": 9337024007
+    },
+    "learned": {
+      "charged": 17276774701,
+      "checks": 518633,
+      "cold": 14520,
+      "elapsed": 11511,
+      "entries": 622286,
+      "fit_ns": 165376400,
+      "mean": {
+        "cold": 0.19424229452054792,
+        "elapsed": 0.15398919092465752,
+        "three": 0.3896216823630137,
+        "warm": 0.20482395119863012
+      },
+      "ns": 6528431300,
+      "payload": 948687840,
+      "peak_payload": 1289824,
+      "probes": 762887,
+      "screened": 122932,
+      "startup": 326402925,
+      "three": 29125,
+      "total": 42717,
+      "useful": 220,
+      "visited": 641565,
+      "warm": 15311,
+      "work": 16950371776
+    },
+    "minimal": {
+      "charged": 8436802601,
+      "checks": 46375,
+      "cold": 30461,
+      "elapsed": 22485,
+      "entries": 1116270,
+      "fit_ns": 0,
+      "mean": {
+        "cold": 0.407494113869863,
+        "elapsed": 0.3007946275684931,
+        "three": 0.5711552868150684,
+        "warm": 0.407494113869863
+      },
+      "ns": 3476556900,
+      "payload": 1138711520,
+      "peak_payload": 1202784,
+      "probes": 1485064,
+      "screened": 595190,
+      "startup": 0,
+      "three": 42695,
+      "total": 42717,
+      "useful": 1024,
+      "visited": 641565,
+      "warm": 30461,
+      "work": 8436802601
+    },
+    "n": 74752,
+    "offers": 1107968
+  },
+  "transfer_cold": {
+    "blocked": {
+      "effect": 0.01260166944921875,
+      "interval": [
+        0.010591188133807373,
+        0.014614073805560275
+      ],
+      "losses": 97,
+      "passed": false,
+      "wins": 559
+    },
+    "bound": {
+      "effect": -0.1316085188828125,
+      "interval": [
+        -0.1352415320494873,
+        -0.12787425424324342
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 0
+    },
+    "compact": {
+      "effect": -0.2575315710351562,
+      "interval": [
+        -0.2613040453472412,
+        -0.2535163774647766
+      ],
+      "losses": 1024,
+      "passed": false,
+      "wins": 0
+    },
+    "direct": {
+      "effect": 0.0082138270078125,
+      "interval": [
+        0.0062874571552673335,
+        0.010233839845849609
+      ],
+      "losses": 135,
+      "passed": false,
+      "wins": 447
+    },
+    "full": {
+      "effect": -0.0806934931875,
+      "interval": [
+        -0.0842786815355835,
+        -0.07699743822004397
+      ],
+      "losses": 1004,
+      "passed": false,
+      "wins": 5
+    },
+    "hand": {
+      "effect": -0.17505886134570312,
+      "interval": [
+        -0.17929194205265503,
+        -0.17080287152507326
+      ],
+      "losses": 1024,
+      "passed": false,
+      "wins": 0
+    },
+    "minimal": {
+      "effect": -0.21325181933300782,
+      "interval": [
+        -0.21709310450062258,
+        -0.20939715658698732
+      ],
+      "losses": 1024,
+      "passed": false,
+      "wins": 0
+    }
+  },
+  "transfer_elapsed": {
+    "blocked": {
+      "effect": 0.0027959117958984373,
+      "interval": [
+        0.0008026541050476074,
+        0.0048025470591552735
+      ],
+      "losses": 224,
+      "passed": false,
+      "wins": 332
+    },
+    "bound": {
+      "effect": -0.09298747863964844,
+      "interval": [
+        -0.09636054891760254,
+        -0.0895359823667481
+      ],
+      "losses": 1014,
+      "passed": false,
+      "wins": 5
+    },
+    "compact": {
+      "effect": -0.17481806512109374,
+      "interval": [
+        -0.1788045805185791,
+        -0.17091365454985968
+      ],
+      "losses": 1024,
+      "passed": false,
+      "wins": 0
+    },
+    "direct": {
+      "effect": -0.00330425940625,
+      "interval": [
+        -0.005421761276202393,
+        -0.0011237157526489258
+      ],
+      "losses": 358,
+      "passed": false,
+      "wins": 229
+    },
+    "full": {
+      "effect": -0.059008454666992186,
+      "interval": [
+        -0.06212735115435791,
+        -0.05579399215334474
+      ],
+      "losses": 970,
+      "passed": false,
+      "wins": 21
+    },
+    "hand": {
+      "effect": -0.13401648121484375,
+      "interval": [
+        -0.1379514093639221,
+        -0.12994777737130128
+      ],
+      "losses": 1021,
+      "passed": false,
+      "wins": 3
+    },
+    "minimal": {
+      "effect": -0.1468054367060547,
+      "interval": [
+        -0.1505301698402954,
+        -0.14301573876661378
+      ],
+      "losses": 1020,
+      "passed": false,
+      "wins": 1
+    }
+  },
+  "units": 11000
+}

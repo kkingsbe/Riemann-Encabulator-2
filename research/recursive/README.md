@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Study 8F · The cost of proving a proposal will fail](economy/README.md)** let the solver derive which intermediate bits to retain and charged for discovery, tuning and execution. The learned test improved coverage with three direct verifications but missed the compute criterion. The compact 8E rule led on the independently generated eleven-bit problems. A [finite counterexample](economy/THEOREM.md) shows why the six-symbol test from Study 8E missed 50 invalid joins.
+
 **[Study 8E · Learning restrictions on composition](constraints/README.md)** searched 529 programs and tested each winner on eight-bit encodings. The learned filter solved 95.09% of the repeated new-pair tests versus 53.08% after removing it. On identical transfer lists it made the same exclusions as the hand-written rule. A [finite proof](constraints/THEOREM.md) identifies three tests with the same rejection power as all 32 and explains how to catch the last four invalid joins.
 
 **[Study 8D · Ranking by mathematical properties](structural/README.md)** solved 83.75% at six bits and 61.38% on the original seven-bit test. Reordering the same proposals preserved all 162,696 decision traces. Feedback hurt on a separate two-gate test, and the combined order won on new rule pairs. A [forbidden-word proof](structural/OBSTRUCTION.md) explains a recurring failure on four pairs and suggests a test for Study 8E.

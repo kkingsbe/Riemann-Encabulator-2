@@ -1,0 +1,1829 @@
+{
+  "arms": {
+    "blocked": {
+      "hits": 109889,
+      "rejections": 0,
+      "visits": 1047124
+    },
+    "bound": {
+      "hits": 109889,
+      "rejections": 936178,
+      "visits": 1047124
+    },
+    "compact": {
+      "hits": 109889,
+      "rejections": 923195,
+      "visits": 1047124
+    },
+    "direct": {
+      "hits": 109889,
+      "rejections": 0,
+      "visits": 1047124
+    },
+    "full": {
+      "hits": 109889,
+      "rejections": 933497,
+      "visits": 1047124
+    },
+    "hand": {
+      "hits": 109889,
+      "rejections": 701174,
+      "visits": 1047124
+    },
+    "learned": {
+      "hits": 109889,
+      "rejections": 220359,
+      "visits": 1047124
+    },
+    "minimal": {
+      "hits": 109889,
+      "rejections": 933497,
+      "visits": 1047124
+    }
+  },
+  "counts": {
+    "derive": 84184677,
+    "runs": 1024
+  },
+  "pairs": [
+    [
+      2,
+      34,
+      {
+        "available": 699,
+        "blocked": 221,
+        "bound": 400,
+        "compact": 559,
+        "direct": 227,
+        "full": 335,
+        "hand": 463,
+        "learned": 232,
+        "minimal": 511,
+        "trials": 1024
+      }
+    ],
+    [
+      16,
+      48,
+      {
+        "available": 684,
+        "blocked": 202,
+        "bound": 366,
+        "compact": 530,
+        "direct": 207,
+        "full": 303,
+        "hand": 428,
+        "learned": 217,
+        "minimal": 480,
+        "trials": 1024
+      }
+    ],
+    [
+      32,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      32,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      34,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      34,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      42,
+      46,
+      {
+        "available": 1023,
+        "blocked": 327,
+        "bound": 599,
+        "compact": 813,
+        "direct": 337,
+        "full": 514,
+        "hand": 669,
+        "learned": 357,
+        "minimal": 737,
+        "trials": 1024
+      }
+    ],
+    [
+      42,
+      162,
+      {
+        "available": 1019,
+        "blocked": 311,
+        "bound": 566,
+        "compact": 793,
+        "direct": 322,
+        "full": 476,
+        "hand": 635,
+        "learned": 341,
+        "minimal": 712,
+        "trials": 1024
+      }
+    ],
+    [
+      48,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      48,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      72,
+      200,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      76,
+      200,
+      {
+        "available": 899,
+        "blocked": 291,
+        "bound": 536,
+        "compact": 725,
+        "direct": 300,
+        "full": 454,
+        "hand": 598,
+        "learned": 315,
+        "minimal": 653,
+        "trials": 1024
+      }
+    ],
+    [
+      112,
+      116,
+      {
+        "available": 1024,
+        "blocked": 350,
+        "bound": 615,
+        "compact": 820,
+        "direct": 357,
+        "full": 513,
+        "hand": 687,
+        "learned": 371,
+        "minimal": 745,
+        "trials": 1024
+      }
+    ],
+    [
+      112,
+      176,
+      {
+        "available": 1023,
+        "blocked": 318,
+        "bound": 583,
+        "compact": 817,
+        "direct": 326,
+        "full": 490,
+        "hand": 662,
+        "learned": 341,
+        "minimal": 725,
+        "trials": 1024
+      }
+    ],
+    [
+      130,
+      128,
+      {
+        "available": 871,
+        "blocked": 283,
+        "bound": 487,
+        "compact": 672,
+        "direct": 285,
+        "full": 411,
+        "hand": 559,
+        "learned": 294,
+        "minimal": 609,
+        "trials": 1024
+      }
+    ],
+    [
+      130,
+      160,
+      {
+        "available": 1022,
+        "blocked": 326,
+        "bound": 588,
+        "compact": 824,
+        "direct": 331,
+        "full": 492,
+        "hand": 674,
+        "learned": 342,
+        "minimal": 745,
+        "trials": 1024
+      }
+    ],
+    [
+      132,
+      128,
+      {
+        "available": 898,
+        "blocked": 272,
+        "bound": 523,
+        "compact": 729,
+        "direct": 276,
+        "full": 437,
+        "hand": 595,
+        "learned": 295,
+        "minimal": 660,
+        "trials": 1024
+      }
+    ],
+    [
+      132,
+      160,
+      {
+        "available": 1024,
+        "blocked": 343,
+        "bound": 584,
+        "compact": 811,
+        "direct": 348,
+        "full": 503,
+        "hand": 666,
+        "learned": 361,
+        "minimal": 728,
+        "trials": 1024
+      }
+    ],
+    [
+      134,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      134,
+      160,
+      {
+        "available": 1024,
+        "blocked": 297,
+        "bound": 556,
+        "compact": 818,
+        "direct": 303,
+        "full": 456,
+        "hand": 652,
+        "learned": 320,
+        "minimal": 739,
+        "trials": 1024
+      }
+    ],
+    [
+      144,
+      128,
+      {
+        "available": 863,
+        "blocked": 267,
+        "bound": 494,
+        "compact": 680,
+        "direct": 283,
+        "full": 420,
+        "hand": 556,
+        "learned": 290,
+        "minimal": 610,
+        "trials": 1024
+      }
+    ],
+    [
+      144,
+      160,
+      {
+        "available": 1020,
+        "blocked": 325,
+        "bound": 584,
+        "compact": 821,
+        "direct": 331,
+        "full": 484,
+        "hand": 658,
+        "learned": 342,
+        "minimal": 742,
+        "trials": 1024
+      }
+    ],
+    [
+      146,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      148,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      148,
+      160,
+      {
+        "available": 1024,
+        "blocked": 298,
+        "bound": 567,
+        "compact": 799,
+        "direct": 303,
+        "full": 461,
+        "hand": 658,
+        "learned": 323,
+        "minimal": 725,
+        "trials": 1024
+      }
+    ],
+    [
+      158,
+      250,
+      {
+        "available": 1017,
+        "blocked": 308,
+        "bound": 578,
+        "compact": 798,
+        "direct": 316,
+        "full": 494,
+        "hand": 645,
+        "learned": 327,
+        "minimal": 713,
+        "trials": 1024
+      }
+    ],
+    [
+      158,
+      254,
+      {
+        "available": 538,
+        "blocked": 175,
+        "bound": 292,
+        "compact": 402,
+        "direct": 184,
+        "full": 255,
+        "hand": 328,
+        "learned": 183,
+        "minimal": 358,
+        "trials": 1024
+      }
+    ],
+    [
+      162,
+      128,
+      {
+        "available": 683,
+        "blocked": 201,
+        "bound": 370,
+        "compact": 514,
+        "direct": 204,
+        "full": 308,
+        "hand": 416,
+        "learned": 218,
+        "minimal": 463,
+        "trials": 1024
+      }
+    ],
+    [
+      162,
+      160,
+      {
+        "available": 1024,
+        "blocked": 320,
+        "bound": 599,
+        "compact": 819,
+        "direct": 330,
+        "full": 506,
+        "hand": 671,
+        "learned": 352,
+        "minimal": 743,
+        "trials": 1024
+      }
+    ],
+    [
+      171,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      171,
+      139,
+      {
+        "available": 1022,
+        "blocked": 332,
+        "bound": 594,
+        "compact": 845,
+        "direct": 340,
+        "full": 500,
+        "hand": 695,
+        "learned": 363,
+        "minimal": 755,
+        "trials": 1024
+      }
+    ],
+    [
+      171,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      171,
+      162,
+      {
+        "available": 994,
+        "blocked": 328,
+        "bound": 571,
+        "compact": 782,
+        "direct": 336,
+        "full": 487,
+        "hand": 637,
+        "learned": 352,
+        "minimal": 708,
+        "trials": 1024
+      }
+    ],
+    [
+      171,
+      191,
+      {
+        "available": 1019,
+        "blocked": 329,
+        "bound": 589,
+        "compact": 820,
+        "direct": 339,
+        "full": 494,
+        "hand": 676,
+        "learned": 349,
+        "minimal": 734,
+        "trials": 1024
+      }
+    ],
+    [
+      176,
+      128,
+      {
+        "available": 667,
+        "blocked": 228,
+        "bound": 382,
+        "compact": 535,
+        "direct": 231,
+        "full": 328,
+        "hand": 438,
+        "learned": 229,
+        "minimal": 483,
+        "trials": 1024
+      }
+    ],
+    [
+      176,
+      160,
+      {
+        "available": 1024,
+        "blocked": 330,
+        "bound": 608,
+        "compact": 814,
+        "direct": 337,
+        "full": 496,
+        "hand": 685,
+        "learned": 355,
+        "minimal": 747,
+        "trials": 1024
+      }
+    ],
+    [
+      178,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      178,
+      160,
+      {
+        "available": 1024,
+        "blocked": 300,
+        "bound": 578,
+        "compact": 810,
+        "direct": 306,
+        "full": 488,
+        "hand": 645,
+        "learned": 319,
+        "minimal": 727,
+        "trials": 1024
+      }
+    ],
+    [
+      178,
+      250,
+      {
+        "available": 1024,
+        "blocked": 330,
+        "bound": 570,
+        "compact": 789,
+        "direct": 334,
+        "full": 478,
+        "hand": 632,
+        "learned": 349,
+        "minimal": 701,
+        "trials": 1024
+      }
+    ],
+    [
+      178,
+      254,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      182,
+      254,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      186,
+      250,
+      {
+        "available": 1012,
+        "blocked": 312,
+        "bound": 577,
+        "compact": 780,
+        "direct": 323,
+        "full": 487,
+        "hand": 651,
+        "learned": 332,
+        "minimal": 711,
+        "trials": 1024
+      }
+    ],
+    [
+      186,
+      254,
+      {
+        "available": 776,
+        "blocked": 258,
+        "bound": 451,
+        "compact": 623,
+        "direct": 262,
+        "full": 377,
+        "hand": 511,
+        "learned": 275,
+        "minimal": 560,
+        "trials": 1024
+      }
+    ],
+    [
+      187,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      187,
+      139,
+      {
+        "available": 1024,
+        "blocked": 335,
+        "bound": 604,
+        "compact": 805,
+        "direct": 345,
+        "full": 502,
+        "hand": 674,
+        "learned": 354,
+        "minimal": 733,
+        "trials": 1024
+      }
+    ],
+    [
+      187,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      187,
+      171,
+      {
+        "available": 1024,
+        "blocked": 346,
+        "bound": 589,
+        "compact": 813,
+        "direct": 355,
+        "full": 519,
+        "hand": 663,
+        "learned": 367,
+        "minimal": 727,
+        "trials": 1024
+      }
+    ],
+    [
+      190,
+      250,
+      {
+        "available": 955,
+        "blocked": 321,
+        "bound": 527,
+        "compact": 742,
+        "direct": 326,
+        "full": 461,
+        "hand": 595,
+        "learned": 342,
+        "minimal": 672,
+        "trials": 1024
+      }
+    ],
+    [
+      190,
+      254,
+      {
+        "available": 759,
+        "blocked": 241,
+        "bound": 406,
+        "compact": 593,
+        "direct": 247,
+        "full": 340,
+        "hand": 474,
+        "learned": 255,
+        "minimal": 537,
+        "trials": 1024
+      }
+    ],
+    [
+      191,
+      139,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      191,
+      162,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      191,
+      187,
+      {
+        "available": 624,
+        "blocked": 209,
+        "bound": 363,
+        "compact": 482,
+        "direct": 214,
+        "full": 314,
+        "hand": 405,
+        "learned": 218,
+        "minimal": 440,
+        "trials": 1024
+      }
+    ],
+    [
+      214,
+      250,
+      {
+        "available": 1011,
+        "blocked": 345,
+        "bound": 577,
+        "compact": 787,
+        "direct": 350,
+        "full": 500,
+        "hand": 650,
+        "learned": 370,
+        "minimal": 709,
+        "trials": 1024
+      }
+    ],
+    [
+      214,
+      254,
+      {
+        "available": 537,
+        "blocked": 173,
+        "bound": 285,
+        "compact": 406,
+        "direct": 176,
+        "full": 245,
+        "hand": 315,
+        "learned": 181,
+        "minimal": 358,
+        "trials": 1024
+      }
+    ],
+    [
+      222,
+      250,
+      {
+        "available": 947,
+        "blocked": 300,
+        "bound": 521,
+        "compact": 738,
+        "direct": 312,
+        "full": 435,
+        "hand": 592,
+        "learned": 332,
+        "minimal": 669,
+        "trials": 1024
+      }
+    ],
+    [
+      222,
+      254,
+      {
+        "available": 714,
+        "blocked": 229,
+        "bound": 406,
+        "compact": 569,
+        "direct": 235,
+        "full": 343,
+        "hand": 470,
+        "learned": 241,
+        "minimal": 518,
+        "trials": 1024
+      }
+    ],
+    [
+      241,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      241,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      241,
+      176,
+      {
+        "available": 996,
+        "blocked": 319,
+        "bound": 602,
+        "compact": 813,
+        "direct": 328,
+        "full": 506,
+        "hand": 682,
+        "learned": 346,
+        "minimal": 741,
+        "trials": 1024
+      }
+    ],
+    [
+      241,
+      209,
+      {
+        "available": 1024,
+        "blocked": 309,
+        "bound": 554,
+        "compact": 804,
+        "direct": 318,
+        "full": 462,
+        "hand": 643,
+        "learned": 341,
+        "minimal": 711,
+        "trials": 1024
+      }
+    ],
+    [
+      241,
+      247,
+      {
+        "available": 1016,
+        "blocked": 324,
+        "bound": 586,
+        "compact": 811,
+        "direct": 332,
+        "full": 504,
+        "hand": 661,
+        "learned": 348,
+        "minimal": 726,
+        "trials": 1024
+      }
+    ],
+    [
+      242,
+      250,
+      {
+        "available": 1012,
+        "blocked": 309,
+        "bound": 577,
+        "compact": 801,
+        "direct": 317,
+        "full": 475,
+        "hand": 652,
+        "learned": 331,
+        "minimal": 722,
+        "trials": 1024
+      }
+    ],
+    [
+      242,
+      254,
+      {
+        "available": 790,
+        "blocked": 253,
+        "bound": 439,
+        "compact": 624,
+        "direct": 260,
+        "full": 376,
+        "hand": 499,
+        "learned": 266,
+        "minimal": 552,
+        "trials": 1024
+      }
+    ],
+    [
+      243,
+      128,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      243,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      243,
+      209,
+      {
+        "available": 1024,
+        "blocked": 327,
+        "bound": 597,
+        "compact": 802,
+        "direct": 335,
+        "full": 506,
+        "hand": 665,
+        "learned": 352,
+        "minimal": 731,
+        "trials": 1024
+      }
+    ],
+    [
+      243,
+      241,
+      {
+        "available": 1024,
+        "blocked": 328,
+        "bound": 589,
+        "compact": 821,
+        "direct": 335,
+        "full": 504,
+        "hand": 677,
+        "learned": 352,
+        "minimal": 749,
+        "trials": 1024
+      }
+    ],
+    [
+      246,
+      250,
+      {
+        "available": 957,
+        "blocked": 319,
+        "bound": 558,
+        "compact": 756,
+        "direct": 323,
+        "full": 474,
+        "hand": 628,
+        "learned": 337,
+        "minimal": 674,
+        "trials": 1024
+      }
+    ],
+    [
+      246,
+      254,
+      {
+        "available": 718,
+        "blocked": 221,
+        "bound": 420,
+        "compact": 574,
+        "direct": 228,
+        "full": 353,
+        "hand": 472,
+        "learned": 248,
+        "minimal": 524,
+        "trials": 1024
+      }
+    ],
+    [
+      247,
+      176,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      247,
+      209,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ],
+    [
+      247,
+      243,
+      {
+        "available": 620,
+        "blocked": 188,
+        "bound": 351,
+        "compact": 488,
+        "direct": 192,
+        "full": 286,
+        "hand": 399,
+        "learned": 195,
+        "minimal": 444,
+        "trials": 1024
+      }
+    ],
+    [
+      251,
+      160,
+      {
+        "available": 0,
+        "blocked": 0,
+        "bound": 0,
+        "compact": 0,
+        "direct": 0,
+        "full": 0,
+        "hand": 0,
+        "learned": 0,
+        "minimal": 0,
+        "trials": 1024
+      }
+    ]
+  ],
+  "programs": [
+    [
+      [
+        8194
+      ],
+      299
+    ],
+    [
+      [
+        9218
+      ],
+      197
+    ],
+    [
+      [
+        8194,
+        9218
+      ],
+      102
+    ],
+    [
+      [
+        7455
+      ],
+      51
+    ],
+    [
+      [
+        7199
+      ],
+      44
+    ],
+    [
+      [
+        9218,
+        8194
+      ],
+      38
+    ],
+    [
+      [
+        2063
+      ],
+      38
+    ],
+    [
+      [
+        2319
+      ],
+      18
+    ],
+    [
+      [
+        8206
+      ],
+      17
+    ],
+    [
+      [
+        5135
+      ],
+      13
+    ],
+    [
+      [
+        7455,
+        9218
+      ],
+      11
+    ],
+    [
+      [
+        9230
+      ],
+      10
+    ],
+    [
+      [
+        5391
+      ],
+      9
+    ],
+    [
+      [
+        3087
+      ],
+      9
+    ],
+    [
+      [
+        2079
+      ],
+      9
+    ],
+    [
+      [
+        7199,
+        8194
+      ],
+      9
+    ],
+    [
+      [
+        8222
+      ],
+      8
+    ],
+    [
+      [
+        7455,
+        8194
+      ],
+      8
+    ],
+    [
+      [
+        2078
+      ],
+      7
+    ],
+    [
+      [
+        3102
+      ],
+      7
+    ],
+    [
+      [
+        2335
+      ],
+      6
+    ],
+    [
+      [
+        8198
+      ],
+      6
+    ],
+    [
+      [
+        7199,
+        9218
+      ],
+      5
+    ],
+    [
+      [
+        2110
+      ],
+      5
+    ],
+    [
+      [
+        5150
+      ],
+      5
+    ],
+    [
+      [
+        2327
+      ],
+      4
+    ],
+    [
+      [
+        9222
+      ],
+      4
+    ],
+    [
+      [
+        2102
+      ],
+      3
+    ],
+    [
+      [
+        5151
+      ],
+      3
+    ],
+    [
+      [
+        2071
+      ],
+      3
+    ],
+    [
+      [
+        8206,
+        9218
+      ],
+      3
+    ],
+    [
+      [
+        8196,
+        9218
+      ],
+      3
+    ],
+    [
+      [
+        2110,
+        8194
+      ],
+      2
+    ],
+    [
+      [
+        2059
+      ],
+      2
+    ],
+    [
+      [
+        2063,
+        8194
+      ],
+      2
+    ],
+    [
+      [
+        2334
+      ],
+      2
+    ],
+    [
+      [
+        8196
+      ],
+      2
+    ],
+    [
+      [
+        5143
+      ],
+      2
+    ],
+    [
+      [
+        6415
+      ],
+      2
+    ],
+    [
+      [
+        7231
+      ],
+      2
+    ],
+    [
+      [
+        9220
+      ],
+      2
+    ],
+    [
+      [
+        9246
+      ],
+      2
+    ],
+    [
+      [
+        7183
+      ],
+      2
+    ],
+    [
+      [
+        9218,
+        8198
+      ],
+      2
+    ],
+    [
+      [
+        2061
+      ],
+      1
+    ],
+    [
+      [
+        5406
+      ],
+      1
+    ],
+    [
+      [
+        2071,
+        8194
+      ],
+      1
+    ],
+    [
+      [
+        7199,
+        7455
+      ],
+      1
+    ],
+    [
+      [
+        2319,
+        7183,
+        8194,
+        9218
+      ],
+      1
+    ],
+    [
+      [
+        8222,
+        9246
+      ],
+      1
+    ],
+    [
+      [
+        3103
+      ],
+      1
+    ],
+    [
+      [
+        5167
+      ],
+      1
+    ],
+    [
+      [
+        2079,
+        7199
+      ],
+      1
+    ],
+    [
+      [
+        5135,
+        9218
+      ],
+      1
+    ],
+    [
+      [
+        2070
+      ],
+      1
+    ],
+    [
+      [
+        2315
+      ],
+      1
+    ],
+    [
+      [
+        7199,
+        8194,
+        9218,
+        9230
+      ],
+      1
+    ],
+    [
+      [
+        5135,
+        8194,
+        9218,
+        9230,
+        2063,
+        2319
+      ],
+      1
+    ],
+    [
+      [
+        2351
+      ],
+      1
+    ],
+    [
+      [
+        6431
+      ],
+      1
+    ],
+    [
+      [
+        2063,
+        9218
+      ],
+      1
+    ],
+    [
+      [
+        7455,
+        8194,
+        9218,
+        5150,
+        5407,
+        8206
+      ],
+      1
+    ],
+    [
+      [
+        7199,
+        8194,
+        9218,
+        5391
+      ],
+      1
+    ],
+    [
+      [
+        5407,
+        8194
+      ],
+      1
+    ],
+    [
+      [
+        2319,
+        9218
+      ],
+      1
+    ],
+    [
+      [
+        7199,
+        8194,
+        7455,
+        8222,
+        3103,
+        5135
+      ],
+      1
+    ],
+    [
+      [
+        9222,
+        8194
+      ],
+      1
+    ],
+    [
+      [
+        7183,
+        9218
+      ],
+      1
+    ],
+    [
+      [
+        5150,
+        5406
+      ],
+      1
+    ],
+    [
+      [
+        8222,
+        9218
+      ],
+      1
+    ],
+    [
+      [
+        2078,
+        8194
+      ],
+      1
+    ],
+    [
+      [
+        7455,
+        9218,
+        8194,
+        8222
+      ],
+      1
+    ],
+    [
+      [
+        7197
+      ],
+      1
+    ],
+    [
+      [
+        2095
+      ],
+      1
+    ],
+    [
+      [
+        8218,
+        9218
+      ],
+      1
+    ],
+    [
+      [
+        8204
+      ],
+      1
+    ],
+    [
+      [
+        2109
+      ],
+      1
+    ],
+    [
+      [
+        5150,
+        8194
+      ],
+      1
+    ],
+    [
+      [
+        2319,
+        9230
+      ],
+      1
+    ],
+    [
+      [
+        5142
+      ],
+      1
+    ],
+    [
+      [
+        8198,
+        9230
+      ],
+      1
+    ],
+    [
+      [
+        8220
+      ],
+      1
+    ],
+    [
+      [
+        2319,
+        8194
+      ],
+      1
+    ],
+    [
+      [
+        2079,
+        7455
+      ],
+      1
+    ],
+    [
+      [
+        9230,
+        8194
+      ],
+      1
+    ],
+    [
+      [
+        9244
+      ],
+      1
+    ],
+    [
+      [
+        7199,
+        8194,
+        9218,
+        8198,
+        9220,
+        9244
+      ],
+      1
+    ],
+    [
+      [
+        2319,
+        9218,
+        8194,
+        8222,
+        9230
+      ],
+      1
+    ],
+    [
+      [
+        3102,
+        5150
+      ],
+      1
+    ],
+    [
+      [
+        3087,
+        5135
+      ],
+      1
+    ]
+  ]
+}

@@ -83,3 +83,9 @@ jobs:
           python -m research.recursive.constraints.run replay research/recursive/constraints/results --jobs 2
           python -m research.recursive.constraints.proof
           python -m research.recursive.constraints.limits
+      - name: Study 8F cost, derived projections and longer compositions
+        run: |
+          python -m unittest -v research.recursive.economy.test_economy
+          python -m research.recursive.economy.run replay research/recursive/economy/results
+          python -m research.recursive.economy.inventory
+          python -m research.recursive.economy.audit

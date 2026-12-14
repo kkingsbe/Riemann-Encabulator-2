@@ -1,0 +1,13 @@
+{
+  "cpu_seconds": 0.640625,
+  "design": "15122203b9befb74510144c505e14a83e9ace3943c4ddc945f27bd7e7e22d419",
+  "fit": null,
+  "generator": null,
+  "hash": "e0219e39e9e99d2766f99eaed065687830ca9c0d9926b42b6eaeae339adcff70",
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "seed": "45e780946ba7244d91e6e80e55405def",
+  "system": "Windows-11-10.0.26300-SP0",
+  "time_hash": "0a29abdc814fc476eda48c8b8aef9d07a3bbaffd9e14f99ee95914f00886ed3e",
+  "wall_seconds": 0.6612349000060931
+}
