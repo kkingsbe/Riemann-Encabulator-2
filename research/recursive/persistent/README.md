@@ -1,5 +1,7 @@
 # Persistent recursive engine
 
+The [failure and recovery extension](guards/README.md) adds independently checked row dependencies, a library of conditional replacement equations and a journal with three withdrawal types. The default experimental run uses a fixed similarity threshold, checks for a breakdown during elimination and remembers just the replacement. The [proof](guards/THEOREM.md) explains when the engine can continue safely.
+
 The [plan scheduler](scheduling/README.md) turns a verified elimination into a conditional program. It selects plans using current field features and past costs. Every changed pivot must work on the current equations before the engine can save the revised program. Its separate journal supports restart, proof replay, export and per-admission withdrawal. See the [worked chain](scheduling/THEOREM.md) for an example of a saved program changing twice.
 
 The [algebraic extension](reductions/README.md) adds a second type of library. It discovers formulas for combining equations, proves cancellation identities and reuses derived equations in later searches. Its journal stays separate so the original strategy run remains replayable. The commands below operate the original strategy engine.

@@ -6,6 +6,8 @@
 
 **[Persistent recursive engine](persistent/README.md)** saves verified methods as reusable parents. Start or continue a search, fork it with a discovery removed, verify its history or export a method to a fresh solver.
 
+**[Closed Loop 6 · Learning from a failed plan](persistent/guards/README.md)** rescued all 44 dependent plans in each order by finding a new independent equation. Continuing from the surviving pivots saved 22.34% of work on the mixed stream against restarting. Remembering the replacement saved a further 0.24%. [Seven withdrawals](persistent/guards/THEOREM.md) separate the effects of earlier plans in an eight-case chain.
+
 **[Closed Loop 5 · Reusable pivot plans](persistent/scheduling/README.md)** verified, repaired and reused elimination plans across 240 new polynomial fields. Reuse saved 27.82% of work against solving from scratch. Feedback saved 1.29% against the best fixed rule in mixed order and lost in grouped order. The [longest observed chain](persistent/scheduling/THEOREM.md) helped its last case but raised total cost.
 
 **[Closed Loop 4 · Discovering algebraic operations](persistent/reductions/README.md)** learned 16 formulas for combining equations. The engine [rediscovered signed minors](persistent/reductions/THEOREM.md) by solving symbolic coefficient constraints. Fifteen formulas fired on fresh problems. Six generations enabled 786 additional variable eliminations, against 177 with the first generation alone and 830 with direct cancellation. The extension remains experimental.

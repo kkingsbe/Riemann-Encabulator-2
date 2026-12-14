@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-14 December 2026, updated after Closed Loop 5
+14 December 2026, updated after Closed Loop 6
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -50,11 +50,13 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 5](persistent/scheduling/README.md) found that even perfect free choice among the recorded Loop 4 prefixes could repay less than half of discovery over fifty sweeps. We moved the two-row identity into sparse elimination and let the engine store, verify and repair pivot plans. On 240 fresh fields it solved all 192 positives within budget. Reuse saved 27.82% of work against starting from scratch. Feedback saved 1.29% against the best fixed rule and lost in grouped order. Direct elimination with the same scheduler matched every receipt. In the [longest audited chain](persistent/scheduling/THEOREM.md), each of three ancestors reduced the cost of the last case but raised total cost. Six of fourteen repaired admissions helped overall.
 
-**Hold Study 9.** A verified plan can generate a successor that generates another successor. We still need two successive improvements under matched compute.
+[Closed Loop 6](persistent/guards/README.md) established a bound below 5% on free detection using dependencies involving at most twelve equations on the old streams. The new solver keeps independent pivots and finds replacement equations from failed polynomial identities. On 240 fresh fields, this saved 22.34% of mixed work and 22.36% of grouped work against restarting. Remembering the replacements saved another 0.24%. All 20 uses per order stayed within the source template. The learned early guards cost more than checking on demand. An [eight-case chain](persistent/guards/THEOREM.md) also appeared with the prior solver. Removing its first ancestor reduced total work.
 
-**Next priority is to detect failed reuse early.** The [public bills](persistent/scheduling/results/bounds.json) leave less than 5% for perfect switching between storing repairs and using them once. In contrast, failed attempts alone cost over 11% in both orders for the use-once rule. Test whether the engine can extract a cheap necessary condition from a failed pivot sequence. A zero selected equation or a proven dependence rules out that plan. A single missing pivot may be repairable. Rejecting a plan must never reject the underlying field. Require an independent check, keep full fallback and charge feature extraction and unsuccessful guards.
+**Hold Study 9.** The best gain in Loop 6 came from a supplied recovery algorithm. We still need two successive improvements caused by learned methods under matched compute.
 
-Compare a fixed similarity rule, repair without inheritance, direct substitution and a fixed early check under both arrival orders. Measure downstream effects of retaining a repair with and without the new checks. Give each new guard the same verified input and output format as its parents. Withdraw it, replay all later learning and restore it. If the available savings after charging guards miss 5%, change the task family before fitting.
+**Next priority is transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
+
+Use fixed recovery without memory and an equally optimized direct implementation with shared arithmetic as controls. For the main transfer test, prevent a method from drawing credit for use on another coefficient variant of its source template. Withhold each ancestor, rebuild later admissions and restore the original run. If the best attainable margin on either order is below 5%, change the mathematical workload before training.
 
 Before fitting, require room for a useful successor on both development and calibration at each link. Include synthesis, verification and all expanded calls. Only then run three rounds from one frozen interpreter, rebuild downstream searches after withdrawing each parent, restore them and check the final method in a fresh solver. Keep the original assessment reserve sealed until that decision.
 

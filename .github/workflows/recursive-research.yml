@@ -181,3 +181,9 @@ jobs:
           python -m research.recursive.persistent.scheduling.audit
           python -m research.recursive.persistent.scheduling.cascade
           python -m research.recursive.persistent.scheduling.bounds
+      - name: Closed Loop 6 dependency guards, rank recovery and cost bounds
+        run: |
+          python -m unittest -v research.recursive.persistent.guards.test_guards
+          python -m research.recursive.persistent.guards.study replay
+          python -m research.recursive.persistent.guards.audit
+          python -m research.recursive.persistent.guards.bounds
