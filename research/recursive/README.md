@@ -4,6 +4,8 @@
 
 **[Six blockers and exit tests](BLOCKERS.md)** tracks progress toward a system that improves its own mathematical discovery process. Start here for the current decision.
 
+**[Closed Loop 7F · Generalizing earlier proofs](persistent/implications/README.md)** cleared blocker 3 on two fresh-solver tests. A frozen rule library trained on integer sets saved 16.24% on directed routes and 22.48% on marked trees. A full cache erased the advantage. The [proof](persistent/implications/THEOREM.md) explains when the engine can safely reuse or weaken a theorem.
+
 **[Closed Loop 7E · Improving the discovery procedure](persistent/envelopes/README.md)** cleared the bounded test for blocker 2. Removing A reduced on-budget discoveries of B from 56 to three. Removing B reduced discoveries of C from 58 to 35. C then saved 7.62% on fresh questions. The [proof](persistent/envelopes/THEOREM.md) explains the reach and limits of the new rules.
 
 **[Closed Loop 7D · Discovering a mathematical representation](persistent/observables/README.md)** cleared the bounded language-extension test. The engine inferred usable operations on its own coordinates and proved 72 of 72 fresh invariants. In all 24 coupled cases it needed two successive reductions within budget. The [worked proof](persistent/observables/THEOREM.md) shows the same interpreter deriving new laws from its final publication.

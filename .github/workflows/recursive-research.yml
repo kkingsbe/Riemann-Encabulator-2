@@ -216,3 +216,10 @@ jobs:
           python -m research.recursive.persistent.envelopes.study replay --workers 2
           python -m research.recursive.persistent.envelopes.audit --workers 2
           python -m research.recursive.persistent.envelopes.stress --workers 2
+      - name: Closed Loop 7F conditional proofs and structural transfer
+        run: |
+          python -m unittest -v research.recursive.persistent.implications.test_implications
+          python -m research.recursive.persistent.implications.study replay --workers 2
+          python -m research.recursive.persistent.implications.audit
+          python -m research.recursive.persistent.implications.stress
+          python -m research.recursive.persistent.implications.calendar

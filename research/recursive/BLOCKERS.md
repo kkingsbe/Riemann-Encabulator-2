@@ -13,8 +13,8 @@ Work on one blocker at a time in the order below. The numbers follow the origina
 | --- | --- | --- | --- |
 | 1 | Researcher-defined mathematical language | [Loop 4](persistent/reductions/README.md) synthesized 16 operations inside a supplied formula template. | **Cleared under the stated bounded exit test.** [Loop 7D](persistent/observables/README.md) demonstrated repeated useful language extension. |
 | 2 | Discoveries seldom improve discovery itself | [Loop 3](loop3/README.md) reused earlier strategies. Both tested withdrawals failed to hurt the final score. | **Cleared under the stated bounded exit test.** [Loop 7E](persistent/envelopes/README.md) measured two successive improvements to proposal generation. |
-| 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | Next. Loop 7E reused necessary conditions under stronger restrictions. |
-| 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | Open |
+| 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | **Cleared under the stated bounded exit test.** [Loop 7F](persistent/implications/README.md) transferred conditional proofs to directed routes and branching trees. |
+| 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | Next. In Loop 7F a full cache erased the advantage. |
 | 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | Open |
 | 6 | Narrow mathematical environments | The main test beds have been cellular automata and polynomial first integrals. Both have reached ceilings on earlier tasks. | Open |
 
@@ -72,6 +72,18 @@ This establishes bounded causal improvement of a supplied kind of proof search. 
 **Build.** Derive reusable statements with explicit hypotheses from specific successes and counterexamples. Separate problems by mathematical structure before learning.
 
 **Exit test.** A frozen method must benefit unseen structures outside its source template and its symmetries. Test a second family independently. Count coefficient changes and renamings as within-template reuse. Verify the side conditions and every final claim.
+
+**Exit audit, 14 December 2026.** [Loop 7F](persistent/implications/README.md) passed the [locked test](persistent/implications/PROTOCOL.md) separately on two families. The frozen method inferred which span bounds survived when earlier restrictions were removed. A human supplied the midpoint vocabulary and the projection of each target into it.
+
+| Requirement | Evidence |
+| --- | --- |
+| Statements from successes and counterexamples | From 216 earlier bounds, the [program](persistent/implications/learn.py) compressed 664,529 cheaper counterexamples into 43,463 conditional clauses. The [proof](persistent/implications/THEOREM.md) shows one theorem yielding different bounds in different contexts. |
+| Separate structures and exclude symmetries | The [source seal](persistent/implications/results/seal.json) precedes target draws. The [audit](persistent/implications/results/audit.json) verified 96 distinct structures across stages, ignoring tolls and names and excluding reflected or isomorphic marked trees. |
+| Benefit on two unseen families | On [fresh assessment](persistent/implications/results/assessment/summary.json), the same program saved 16.24% on 32 directed Hamiltonian routes and 22.48% on 32 marked trees versus the cheapest tested direct alternative on each input. Both passed independently. |
+| Verify applicability and final claims | Every certified result passed a separate optimality search. Of 96,768 projected bounds, 52,057 weakened. Blindly reusing the original prices gave 57 wrong optima among 64 negative controls. |
+| Limits and counterexamples | [Retaining tables](persistent/implications/results/stress.json) reduced the savings to 0.36% and 11.29% on the first traversal. All later queries tied once fully cached. On [new schedules](persistent/implications/CALENDAR.md), the learned procedure used 30.33% more work than the cheapest cached alternative per question. |
+
+This establishes useful cross-structure generalization for a fresh solver through a shared path representation. Learning costs remain unrecovered. The mechanism does not choose its own target representation or show that the two causal discovery improvements recur in a new domain.
 
 ### 4. Discovery costs consume the gains
 

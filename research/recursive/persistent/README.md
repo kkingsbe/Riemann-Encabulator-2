@@ -1,6 +1,8 @@
 # Persistent recursive engine
 
-Start with [Closed Loop 7E](envelopes/README.md) for verified proposal rules that improve discovery of further rules in the same proof search. Its [example](envelopes/THEOREM.md) links the saved checkpoints, intervention costs and transfer argument.
+Start with [Closed Loop 7F](implications/README.md) for proofs that transfer to tasks with different hypotheses. The [worked example](implications/THEOREM.md) shows how one claim becomes two safe bounds on different structures.
+
+[Closed Loop 7E](envelopes/README.md) developed verified proposal rules that improve discovery of further rules in the same proof search. Its [example](envelopes/THEOREM.md) links the saved checkpoints, intervention costs and transfer argument.
 
 [Observable discovery](observables/README.md) infers new coordinates and their operators, verifies exact polynomial identities, persists its discoveries and reuses the resulting language on new equations. [The example](observables/THEOREM.md) includes the final scalar system re-entering the same search. [Loop 7C](insertion/README.md) records the preceding feasibility screen on program insertions.
 

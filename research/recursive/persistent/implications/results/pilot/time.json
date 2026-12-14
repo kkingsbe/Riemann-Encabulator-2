@@ -1,0 +1,1 @@
+{"route":{"seconds":0.5165218999609351,"worker_cpu":{"adjacent":0.25,"audit_and_negative":0.140625,"direct8":0.09375,"local4":0.125,"local6":0.125,"transfer":0.09375}},"tree":{"seconds":1.1731258999789134,"worker_cpu":{"adjacent":0.390625,"audit_and_negative":0.328125,"direct8":0.328125,"local4":0.328125,"local6":0.25,"transfer":0.21875}},"workers":4}
