@@ -1,0 +1,468 @@
+{
+  "advance": false,
+  "alpha": 0.0010416666666666667,
+  "held": {
+    "bounded": {
+      "calls": 196728,
+      "cold_ns": 849776800,
+      "cold_work": 1620748726,
+      "covered_ns": 195342,
+      "covered_work": 196728,
+      "extension": 60437742,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 477784768,
+      "probes": 2074920,
+      "reuse_ns": 3864838400,
+      "reuse_work": 8303521860,
+      "total_ns": 4714615200,
+      "total_work": 9924270586
+    },
+    "compact": {
+      "calls": 254557,
+      "cold_ns": 848484100,
+      "cold_work": 1663569471,
+      "covered_ns": 195059,
+      "covered_work": 196728,
+      "extension": 0,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 477784768,
+      "probes": 0,
+      "reuse_ns": 3852301000,
+      "reuse_work": 8786608581,
+      "total_ns": 4700785100,
+      "total_work": 10450178052
+    },
+    "complete": {
+      "calls": 196728,
+      "cold_ns": 842055600,
+      "cold_work": 1627522155,
+      "covered_ns": 195159,
+      "covered_work": 196728,
+      "extension": 141970693,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 477784768,
+      "probes": 2074920,
+      "reuse_ns": 3871869700,
+      "reuse_work": 8378281382,
+      "total_ns": 4713925300,
+      "total_work": 10005803537
+    },
+    "hits": 196728,
+    "learned": {
+      "calls": 204209,
+      "cold_ns": 856124700,
+      "cold_work": 1664587081,
+      "covered_ns": 195137,
+      "covered_work": 196728,
+      "extension": 16236094,
+      "fit_ns": 21350700,
+      "fit_work": 38996112,
+      "payload": 477784768,
+      "probes": 618139,
+      "reuse_ns": 3755582100,
+      "reuse_work": 8371498637,
+      "total_ns": 4611706800,
+      "total_work": 10036085718
+    },
+    "n": 439920,
+    "offers": 5529552,
+    "removed": {
+      "calls": 254557,
+      "cold_ns": 868124000,
+      "cold_work": 1702565583,
+      "covered_ns": 193960,
+      "covered_work": 196728,
+      "extension": 0,
+      "fit_ns": 21350700,
+      "fit_work": 38996112,
+      "payload": 477784768,
+      "probes": 0,
+      "reuse_ns": 3911861600,
+      "reuse_work": 8786608581,
+      "total_ns": 4779985600,
+      "total_work": 10489174164
+    },
+    "unguarded": {
+      "calls": 202485,
+      "cold_ns": 858450300,
+      "cold_work": 1665084622,
+      "covered_ns": 195275,
+      "covered_work": 196728,
+      "extension": 37035960,
+      "fit_ns": 21350700,
+      "fit_work": 38996112,
+      "payload": 477784768,
+      "probes": 615541,
+      "reuse_ns": 3750681900,
+      "reuse_work": 8375461296,
+      "total_ns": 4609132200,
+      "total_work": 10040545918
+    },
+    "wide": {
+      "calls": 196728,
+      "cold_ns": 1495962200,
+      "cold_work": 2998093759,
+      "covered_ns": 171426,
+      "covered_work": 196701,
+      "extension": 0,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 929239232,
+      "probes": 0,
+      "reuse_ns": 5412944400,
+      "reuse_work": 11778634601,
+      "total_ns": 6908906600,
+      "total_work": 14776728360
+    }
+  },
+  "held_total_ns": {
+    "bounded": {
+      "interval": [
+        -0.003956830058239406,
+        0.04710277262050027
+      ],
+      "passed": false,
+      "saving": 0.021827528999609602,
+      "wins": 152
+    },
+    "compact": {
+      "interval": [
+        -0.007895059762164789,
+        0.04564964143906745
+      ],
+      "passed": false,
+      "saving": 0.0189496643869127,
+      "wins": 146
+    },
+    "complete": {
+      "interval": [
+        -0.005389763976612879,
+        0.04982887341550826
+      ],
+      "passed": false,
+      "saving": 0.021684369924147906,
+      "wins": 163
+    },
+    "removed": {
+      "interval": [
+        0.009095086015782882,
+        0.06086559194557439
+      ],
+      "passed": true,
+      "saving": 0.03520487593100696,
+      "wins": 165
+    },
+    "unguarded": {
+      "interval": [
+        -0.02424969627974439,
+        0.023771006161962246
+      ],
+      "passed": false,
+      "saving": -0.0005585867118327315,
+      "wins": 122
+    },
+    "wide": {
+      "interval": [
+        0.31543868435122174,
+        0.3486768178159307
+      ],
+      "passed": true,
+      "saving": 0.33249831456688095,
+      "wins": 255
+    }
+  },
+  "held_total_work": {
+    "bounded": {
+      "interval": [
+        -0.013401235965526092,
+        -0.009472343468788108
+      ],
+      "passed": false,
+      "saving": -0.01126683629099512,
+      "wins": 0
+    },
+    "compact": {
+      "interval": [
+        0.03665578769692319,
+        0.04250886719062732
+      ],
+      "passed": true,
+      "saving": 0.03962538551395778,
+      "wins": 255
+    },
+    "complete": {
+      "interval": [
+        -0.0051407918213326005,
+        -0.0012353440423843948
+      ],
+      "passed": false,
+      "saving": -0.0030264616817650136,
+      "wins": 107
+    },
+    "removed": {
+      "interval": [
+        0.04021801888122745,
+        0.04609756883419923
+      ],
+      "passed": true,
+      "saving": 0.043195816840857604,
+      "wins": 256
+    },
+    "unguarded": {
+      "interval": [
+        0.00015323486005619792,
+        0.0007207943287898144
+      ],
+      "passed": true,
+      "saving": 0.0004442188737968644,
+      "wins": 160
+    },
+    "wide": {
+      "interval": [
+        0.3145469928464519,
+        0.3268892698105142
+      ],
+      "passed": true,
+      "saving": 0.3208181490858779,
+      "wins": 256
+    }
+  },
+  "nanoseconds": 14400,
+  "passed": 10,
+  "required": 24,
+  "runs": 256,
+  "transfer": {
+    "bounded": {
+      "calls": 12288,
+      "cold_ns": 113747400,
+      "cold_work": 211587871,
+      "covered_ns": 12288,
+      "covered_work": 12288,
+      "extension": 3284398,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 50052352,
+      "probes": 128617,
+      "reuse_ns": 327935500,
+      "reuse_work": 786227576,
+      "total_ns": 441682900,
+      "total_work": 997815447
+    },
+    "compact": {
+      "calls": 16126,
+      "cold_ns": 116089300,
+      "cold_work": 217638867,
+      "covered_ns": 12288,
+      "covered_work": 12288,
+      "extension": 0,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 50052352,
+      "probes": 0,
+      "reuse_ns": 347721400,
+      "reuse_work": 847885822,
+      "total_ns": 463810700,
+      "total_work": 1065524689
+    },
+    "complete": {
+      "calls": 12288,
+      "cold_ns": 113646800,
+      "cold_work": 212078710,
+      "covered_ns": 12288,
+      "covered_work": 12288,
+      "extension": 9174787,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 50052352,
+      "probes": 128617,
+      "reuse_ns": 330599200,
+      "reuse_work": 791627126,
+      "total_ns": 444246000,
+      "total_work": 1003705836
+    },
+    "hits": 12288,
+    "learned": {
+      "calls": 12814,
+      "cold_ns": 135876200,
+      "cold_work": 251024600,
+      "covered_ns": 12288,
+      "covered_work": 12288,
+      "extension": 1272355,
+      "fit_ns": 21350700,
+      "fit_work": 38996112,
+      "payload": 50052352,
+      "probes": 38856,
+      "reuse_ns": 327240300,
+      "reuse_work": 793490982,
+      "total_ns": 463116500,
+      "total_work": 1044515582
+    },
+    "n": 61440,
+    "offers": 884736,
+    "removed": {
+      "calls": 16126,
+      "cold_ns": 137595800,
+      "cold_work": 256634979,
+      "covered_ns": 12288,
+      "covered_work": 12288,
+      "extension": 0,
+      "fit_ns": 21350700,
+      "fit_work": 38996112,
+      "payload": 50052352,
+      "probes": 0,
+      "reuse_ns": 341948100,
+      "reuse_work": 847885822,
+      "total_ns": 479543900,
+      "total_work": 1104520801
+    },
+    "unguarded": {
+      "calls": 12405,
+      "cold_ns": 135875200,
+      "cold_work": 250566372,
+      "covered_ns": 12288,
+      "covered_work": 12288,
+      "extension": 2409797,
+      "fit_ns": 21350700,
+      "fit_work": 38996112,
+      "payload": 50052352,
+      "probes": 38655,
+      "reuse_ns": 318633800,
+      "reuse_work": 787537148,
+      "total_ns": 454509000,
+      "total_work": 1038103520
+    },
+    "wide": {
+      "calls": 12288,
+      "cold_ns": 152990400,
+      "cold_work": 289030783,
+      "covered_ns": 12288,
+      "covered_work": 12288,
+      "extension": 0,
+      "fit_ns": 0,
+      "fit_work": 0,
+      "payload": 56863232,
+      "probes": 0,
+      "reuse_ns": 336216300,
+      "reuse_work": 782395432,
+      "total_ns": 489206700,
+      "total_work": 1071426215
+    }
+  },
+  "transfer_total_ns": {
+    "bounded": {
+      "interval": [
+        -0.08884733201285162,
+        -0.009139113119870916
+      ],
+      "passed": false,
+      "saving": -0.04852712205974008,
+      "wins": 72
+    },
+    "compact": {
+      "interval": [
+        -0.03448573690825479,
+        0.03672175095655618
+      ],
+      "passed": false,
+      "saving": 0.0014967313173240848,
+      "wins": 140
+    },
+    "complete": {
+      "interval": [
+        -0.07789798745361882,
+        -0.00842913200073561
+      ],
+      "passed": false,
+      "saving": -0.042477591244490576,
+      "wins": 69
+    },
+    "removed": {
+      "interval": [
+        -0.0019080072073387137,
+        0.07094408327196547
+      ],
+      "passed": false,
+      "saving": 0.034256300622320546,
+      "wins": 172
+    },
+    "unguarded": {
+      "interval": [
+        -0.05284042784943942,
+        0.01234443193035047
+      ],
+      "passed": false,
+      "saving": -0.01893801882911017,
+      "wins": 113
+    },
+    "wide": {
+      "interval": [
+        0.021290548329409926,
+        0.08399524597543417
+      ],
+      "passed": true,
+      "saving": 0.053331648973736434,
+      "wins": 196
+    }
+  },
+  "transfer_total_work": {
+    "bounded": {
+      "interval": [
+        -0.05018312618460793,
+        -0.0440910374134911
+      ],
+      "passed": false,
+      "saving": -0.04680237727368031,
+      "wins": 0
+    },
+    "compact": {
+      "interval": [
+        0.015550038548324943,
+        0.023678030624033633
+      ],
+      "passed": true,
+      "saving": 0.019717147070254293,
+      "wins": 218
+    },
+    "complete": {
+      "interval": [
+        -0.04401466425099229,
+        -0.037966765274164226
+      ],
+      "passed": false,
+      "saving": -0.04065907015409653,
+      "wins": 0
+    },
+    "removed": {
+      "interval": [
+        0.05061159877081757,
+        0.057860919449447594
+      ],
+      "passed": true,
+      "saving": 0.0543269252563402,
+      "wins": 249
+    },
+    "unguarded": {
+      "interval": [
+        -0.007506604630417599,
+        -0.004938893697883593
+      ],
+      "passed": false,
+      "saving": -0.006176707694816486,
+      "wins": 72
+    },
+    "wide": {
+      "interval": [
+        0.021945319944639847,
+        0.027659066230775346
+      ],
+      "passed": true,
+      "saving": 0.025116646039876844,
+      "wins": 249
+    }
+  },
+  "units": 44000,
+  "waves": 12
+}

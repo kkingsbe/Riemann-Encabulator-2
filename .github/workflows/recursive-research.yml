@@ -97,3 +97,11 @@ jobs:
           python -m research.recursive.selection.audit
           python -m research.recursive.selection.ceiling
           python -m research.recursive.selection.coverage
+      - name: Study 8H residual failures, exact paths and work bounds
+        run: |
+          python -m unittest -v research.recursive.residual.test_residual
+          python -m research.recursive.residual.ledger
+          python -m research.recursive.residual.run replay research/recursive/residual/results
+          python -m research.recursive.residual.inventory
+          python -m research.recursive.residual.audit
+          python -m research.recursive.residual.bound

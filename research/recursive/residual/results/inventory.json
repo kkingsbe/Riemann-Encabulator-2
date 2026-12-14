@@ -1,0 +1,106 @@
+{
+  "common_pairs": 20,
+  "held": {
+    "counts": {
+      "both": 8124,
+      "bound_misses": 72,
+      "compact": 27474,
+      "families": 25,
+      "hand": 9814,
+      "inactive": 26456,
+      "joins": 42174,
+      "missing": 11324,
+      "mixed": 110,
+      "pairs": 235,
+      "possible": 110,
+      "valid": 12518
+    },
+    "digest": "6c9253aa8d12ac6acac2b0c28295466ecde366cffddcbf7b0151f458cf944172",
+    "examples": {
+      "6": {
+        "pair": [
+          42,
+          34
+        ],
+        "parents": [
+          [
+            5,
+            143165448
+          ],
+          [
+            6,
+            18446743150291517440
+          ]
+        ],
+        "preimages": 4,
+        "recipe": [
+          35,
+          6168
+        ],
+        "required": 6,
+        "spurious": [
+          148
+        ],
+        "triple": 5,
+        "width": 8
+      },
+      "7": {
+        "pair": [
+          42,
+          162
+        ],
+        "parents": [
+          [
+            5,
+            4143974400
+          ],
+          [
+            6,
+            2462943576215134754
+          ]
+        ],
+        "preimages": 2,
+        "recipe": [
+          546,
+          1215
+        ],
+        "required": 7,
+        "spurious": [
+          101,
+          229
+        ],
+        "triple": 7,
+        "width": 8
+      }
+    },
+    "spans": {
+      "4": 2618,
+      "5": 292,
+      "6": 218,
+      "7": 72,
+      "endpoint": 26456
+    }
+  },
+  "transfer": {
+    "counts": {
+      "both": 252,
+      "bound_misses": 0,
+      "compact": 672,
+      "families": 1,
+      "hand": 600,
+      "inactive": 344,
+      "joins": 804,
+      "missing": 612,
+      "mixed": 4,
+      "pairs": 20,
+      "possible": 4,
+      "valid": 100
+    },
+    "digest": "69766d2fb605cb03fb4e92cf365d01f7a3f4cbcdd87d3e2750b5b217e41e464c",
+    "examples": {},
+    "spans": {
+      "4": 360,
+      "endpoint": 344
+    }
+  }
+}

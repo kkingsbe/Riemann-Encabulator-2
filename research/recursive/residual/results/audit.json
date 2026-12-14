@@ -1,0 +1,188 @@
+{
+  "panels": {
+    "held": {
+      "avoidable": 586345208,
+      "bounded_proofs": 57829,
+      "bounded_saved": 586345208,
+      "complete_proofs": 57829,
+      "complete_saved": 586345208,
+      "learned_proofs": 50348,
+      "learned_saved": 469324540,
+      "residual": 57829,
+      "screened": 21381880,
+      "survivors": 254557,
+      "unguarded_proofs": 52072,
+      "unguarded_saved": 485664206,
+      "visits": 22887872
+    },
+    "transfer": {
+      "avoidable": 70993640,
+      "bounded_proofs": 3838,
+      "bounded_saved": 70993640,
+      "complete_proofs": 3838,
+      "complete_saved": 70993640,
+      "learned_proofs": 3312,
+      "learned_saved": 61277574,
+      "residual": 3838,
+      "screened": 4845565,
+      "survivors": 16126,
+      "unguarded_proofs": 3721,
+      "unguarded_saved": 68827078,
+      "visits": 4939900
+    }
+  },
+  "programs": [
+    [
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      156
+    ],
+    [
+      [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      48
+    ],
+    [
+      [
+        [
+          0,
+          2
+        ]
+      ],
+      27
+    ],
+    [
+      [
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      6
+    ],
+    [
+      [
+        [
+          2,
+          1
+        ]
+      ],
+      5
+    ],
+    [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      4
+    ],
+    [
+      [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      3
+    ],
+    [
+      [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      2
+    ],
+    [
+      [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      1
+    ],
+    [
+      [
+        [
+          2,
+          4
+        ]
+      ],
+      1
+    ],
+    [
+      [
+        [
+          2,
+          2
+        ]
+      ],
+      1
+    ],
+    [
+      [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      1
+    ],
+    [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      1
+    ]
+  ],
+  "restored": 256,
+  "screened": 26227445,
+  "visits": 27827772
+}
