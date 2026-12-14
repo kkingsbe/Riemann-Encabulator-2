@@ -16,7 +16,7 @@ Work on one blocker at a time in the order below. The numbers follow the origina
 | 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | **Cleared under the stated bounded exit test.** [Loop 7F](persistent/implications/README.md) transferred conditional proofs to directed routes and branching trees. |
 | 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | **Cleared under the stated bounded exit test.** [Loop 7G](persistent/frontier/README.md) saved 13.55% and 13.89% after all online learning costs. |
 | 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | **Cleared under the stated bounded exit test.** [Loop 7H](persistent/agenda/README.md) chose questions for ten cycles and improved held-out proof coverage. |
-| 6 | Narrow mathematical environments | The main test beds have been cellular automata and polynomial first integrals. Both have reached ceilings on earlier tasks. | Next. Transfer a learned research method to a new environment and test increasing difficulty. |
+| 6 | Narrow mathematical environments | The main test beds have been cellular automata and polynomial first integrals. Both have reached ceilings on earlier tasks. | **Cleared under the stated bounded exit test.** [Loop 7I](persistent/exchange/README.md) transferred a proof strategy from graphs to finite-field equations across three rising difficulty levels. |
 
 ### 1. Researcher-defined mathematical language
 
@@ -125,7 +125,18 @@ The engine chose what to investigate inside a supplied mathematical field. The r
 
 **Exit test.** Demonstrate improvement on fresh, increasingly difficult families and transfer a learned research method into another mathematical environment. Recheck headroom as difficulty rises. Expanding a finite catalogue alone cannot establish sustained progress.
 
+**Exit audit, 14 December 2026.** [Closed Loop 7I](persistent/exchange/README.md) passed the [frozen protocol](persistent/exchange/PROTOCOL.md) after [unsuccessful pilots](persistent/exchange/pilots/README.md) in local repair, scheduling and cost forecasting.
+
+| Requirement | Evidence |
+| --- | --- |
+| Shared definitions, hypotheses, proofs and costs | [Two adapters](persistent/exchange/domains.py) translate original problems to lists and excluded pairs. The [protocol](persistent/exchange/PROTOCOL.md) identifies the supplied mathematical services. A [separate verifier](persistent/exchange/review.cpp) replays each split using the original equations. |
+| Fresh problems and rising difficulty | The [screen](persistent/exchange/results/screen/summary.json) found room at every level. On [assessment](persistent/exchange/results/assessment/summary.json) the best fixed typical cost rose from 17.02 to 34.97 nodes for graphs and from 18.13 to 34.59 for the field. All six adjusted intervals favored the learned rule. |
+| Transfer a learned research decision | One [method](persistent/exchange/results/training/method.json) trained on 512 graphs reduced typical proof size by 9.30% on new graphs and 7.82% on point counts over the field of seven elements. [Removal and restoration](persistent/exchange/results/audit.json) reproduced all 6,144 paired proofs. Every target instance rules out simple color renaming. |
+| Limits and strongest counterexample | The [largest reversal](persistent/exchange/THEOREM.md) cost 4,169 extra nodes. Total work rose 1.57% at the last graph level. Training charged 12,151,109 nodes for an assessment saving of 8,100. Both fields use a human-supplied binary constraint interface. |
+
 ## What would change the overall verdict?
+
+All six bounded tests have passed in separate experiments. We have yet to demonstrate the six capabilities together in a single continuing research process. The next decision concerns integration under a common cost ledger.
 
 A credible bounded result needs two causal improvements in succession, independent verification, matched compute, fresh transfer and reproducible removal and restoration. Then run longer without human edits and measure whether improvement continues, plateaus or reverses. No finite run establishes indefinite progress.
 

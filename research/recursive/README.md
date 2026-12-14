@@ -4,6 +4,8 @@
 
 **[Six blockers and exit tests](BLOCKERS.md)** tracks progress toward a system that improves its own mathematical discovery process. Start here for the current decision.
 
+**[Closed Loop 7I · Transferring a research method](persistent/exchange/README.md)** cleared the sixth bounded test. A method learned from graph proofs cut typical proof size by 9.30% on new graphs and 7.82% on finite-field problems over three rising levels. Total work rose on the hardest graphs. The [example](persistent/exchange/THEOREM.md) shows what transferred and why simple relabeling fails. The six successes belong to separate experiments.
+
 **[Closed Loop 7H · Choosing the next question](persistent/agenda/README.md)** cleared blocker 5 in a lattice proof system. Across ten autonomous cycles the engine learned rules that proved 28.76% and 16.78% more fresh consequences than the strongest control at the same proof depth. The [worked example](persistent/agenda/THEOREM.md) follows an invented rule becoming the subject of the next investigation.
 
 **[Closed Loop 7G · Paying for discovery](persistent/frontier/README.md)** cleared blocker 4 on a recurring route workload. Retaining unfinished proofs saved 13.55% and 13.89% of total work against the strongest of 13 alternatives. All 4,608 answers were independently verified. The [proof](persistent/frontier/THEOREM.md) shows when a partial result survives changing restrictions.

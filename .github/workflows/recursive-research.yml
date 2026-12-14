@@ -235,3 +235,9 @@ jobs:
           python -m research.recursive.persistent.agenda.study replay --workers 2
           python -m research.recursive.persistent.agenda.audit
           python -m research.recursive.persistent.agenda.stress
+      - name: Closed Loop 7I proof transfer and independent verification
+        run: |
+          python -m unittest -v research.recursive.persistent.exchange.test_exchange
+          python -m research.recursive.persistent.exchange.study replay --workers 2
+          python -m research.recursive.persistent.exchange.audit
+          python -m research.recursive.persistent.exchange.run verify research/recursive/persistent/exchange/example.json

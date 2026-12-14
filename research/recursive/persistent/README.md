@@ -1,6 +1,8 @@
 # Persistent recursive engine
 
-Start with [Closed Loop 7H](agenda/README.md) to run an autonomous research journal. The engine diagnoses delays in its own proofs, generates new questions, constructs candidate laws and chooses how to spend its experiment budget. The [example](agenda/THEOREM.md) traces three successive decisions before the independent evaluation.
+Start with [Closed Loop 7I](exchange/README.md) to apply a learned proof strategy in two mathematical environments. The [example](exchange/THEOREM.md) derives a finite-field point count with a rule trained only on graphs. The [deployment command](exchange/run.py) accepts new questions and checks proof receipts.
+
+[Closed Loop 7H](agenda/README.md) runs an autonomous research journal. The engine diagnoses delays in its own proofs, generates new questions, constructs candidate laws and chooses how to spend its experiment budget. The [example](agenda/THEOREM.md) traces three successive decisions before the independent evaluation.
 
 [Closed Loop 7G](frontier/README.md) demonstrates online learning that repays its own costs. The [example](frontier/THEOREM.md) follows a conditional proof as arcs close and reopen. The audit removes unfinished proofs while keeping completed routes.
 
