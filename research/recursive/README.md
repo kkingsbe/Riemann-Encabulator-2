@@ -1,10 +1,12 @@
 # Can a mathematical search program improve its own editor?
 
-**Research fork · 13 December 2026 · eight completed studies with separate follow-ups**
+**Research fork · 14 December 2026 · eight completed studies with separate follow-ups**
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
 **[Persistent recursive engine](persistent/README.md)** saves verified methods as reusable parents. Start or continue a search, fork it with a discovery removed, verify its history or export a method to a fresh solver.
+
+**[Closed Loop 5 · Reusable pivot plans](persistent/scheduling/README.md)** verified, repaired and reused elimination plans across 240 new polynomial fields. Reuse saved 27.82% of work against solving from scratch. Feedback saved 1.29% against the best fixed rule in mixed order and lost in grouped order. The [longest observed chain](persistent/scheduling/THEOREM.md) helped its last case but raised total cost.
 
 **[Closed Loop 4 · Discovering algebraic operations](persistent/reductions/README.md)** learned 16 formulas for combining equations. The engine [rediscovered signed minors](persistent/reductions/THEOREM.md) by solving symbolic coefficient constraints. Fifteen formulas fired on fresh problems. Six generations enabled 786 additional variable eliminations, against 177 with the first generation alone and 830 with direct cancellation. The extension remains experimental.
 

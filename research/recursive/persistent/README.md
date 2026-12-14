@@ -1,5 +1,7 @@
 # Persistent recursive engine
 
+The [plan scheduler](scheduling/README.md) turns a verified elimination into a conditional program. It selects plans using current field features and past costs. Every changed pivot must work on the current equations before the engine can save the revised program. Its separate journal supports restart, proof replay, export and per-admission withdrawal. See the [worked chain](scheduling/THEOREM.md) for an example of a saved program changing twice.
+
 The [algebraic extension](reductions/README.md) adds a second type of library. It discovers formulas for combining equations, proves cancellation identities and reuses derived equations in later searches. Its journal stays separate so the original strategy run remains replayable. The commands below operate the original strategy engine.
 
 The engine grows a library of executable strategies across process restarts. A strategy is an ordered choice between two earlier strategies, or a trusted primitive. The polynomial application in [Closed Loop 3](../loop3/README.md) uses this engine. A separate four-action example in [the tests](test_engine.py) checks that two learned parents can produce an improvement unavailable to the single-split control.

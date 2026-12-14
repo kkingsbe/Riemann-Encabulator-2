@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Closed Loop 4
+14 December 2026, updated after Closed Loop 5
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -48,9 +48,13 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 4](persistent/reductions/README.md) mined actual elimination traces and synthesized 16 operations with symbolic proofs. The engine rediscovered [signed maximal minors](persistent/reductions/THEOREM.md) for small sparse blocks. Eight operations combined two learned parents. On 240 fresh fields the full library enabled 786 additional eliminations, against 177 with its first formula. Direct cancellation enabled 830. The learned library used 1.65% more execution work than direct cancellation. Withdrawing either tested parent changed the next search. Both parents were rediscovered and both rebuilt libraries recovered 786 eliminations.
 
-**Hold Study 9.** Verified formulas already feed the next search. We still need evidence that doing so improves discovery under matched compute.
+[Closed Loop 5](persistent/scheduling/README.md) found that even perfect free choice among the recorded Loop 4 prefixes could repay less than half of discovery over fifty sweeps. We moved the two-row identity into sparse elimination and let the engine store, verify and repair pivot plans. On 240 fresh fields it solved all 192 positives within budget. Reuse saved 27.82% of work against starting from scratch. Feedback saved 1.29% against the best fixed rule and lost in grouped order. Direct elimination with the same scheduler matched every receipt. In the [longest audited chain](persistent/scheduling/THEOREM.md), each of three ancestors reduced the cost of the last case but raised total cost. Six of fourteen repaired admissions helped overall.
 
-**Next priority is to learn when a reduction is worth applying.** On the public traces, estimate how much work could be saved by skipping fruitless block matches, sharing common products across formulas and stopping once the residual is solved. Compare against an equally optimized direct canceller and against using no extra equations. Count the cost of choosing, proving and loading each operation. If even free selection cannot pay for discovery, change the mathematical task or operation family before fitting. Retain independently checked consequences and replayable withdrawal experiments.
+**Hold Study 9.** A verified plan can generate a successor that generates another successor. We still need two successive improvements under matched compute.
+
+**Next priority is to detect failed reuse early.** The [public bills](persistent/scheduling/results/bounds.json) leave less than 5% for perfect switching between storing repairs and using them once. In contrast, failed attempts alone cost over 11% in both orders for the use-once rule. Test whether the engine can extract a cheap necessary condition from a failed pivot sequence. A zero selected equation or a proven dependence rules out that plan. A single missing pivot may be repairable. Rejecting a plan must never reject the underlying field. Require an independent check, keep full fallback and charge feature extraction and unsuccessful guards.
+
+Compare a fixed similarity rule, repair without inheritance, direct substitution and a fixed early check under both arrival orders. Measure downstream effects of retaining a repair with and without the new checks. Give each new guard the same verified input and output format as its parents. Withdraw it, replay all later learning and restore it. If the available savings after charging guards miss 5%, change the task family before fitting.
 
 Before fitting, require room for a useful successor on both development and calibration at each link. Include synthesis, verification and all expanded calls. Only then run three rounds from one frozen interpreter, rebuild downstream searches after withdrawing each parent, restore them and check the final method in a fresh solver. Keep the original assessment reserve sealed until that decision.
 

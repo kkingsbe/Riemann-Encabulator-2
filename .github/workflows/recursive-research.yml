@@ -174,3 +174,10 @@ jobs:
           python -m unittest -v research.recursive.persistent.reductions.test_reductions
           python -m research.recursive.persistent.reductions.study replay
           python -m research.recursive.persistent.reductions.audit
+      - name: Closed Loop 5 plan selection, independent pivots and withdrawal
+        run: |
+          python -m unittest -v research.recursive.persistent.scheduling.test_scheduling
+          python -m research.recursive.persistent.scheduling.study replay
+          python -m research.recursive.persistent.scheduling.audit
+          python -m research.recursive.persistent.scheduling.cascade
+          python -m research.recursive.persistent.scheduling.bounds
