@@ -2,9 +2,11 @@
 
 **Research fork · 14 December 2026 · nine completed studies with separate follow-ups**
 
+**[Current roadmap · Studies 10–14](ROADMAP.md)** asks whether the engine can improve its own discovery algorithms on outside mathematics. The next step is [Study 10A](ROADMAP.md#first-work-package), a public feasibility check. Assessment has yet to begin.
+
 **[Study 9 · Integrated recursive discovery](persistent/integrated/README.md)** passed all twelve bounded comparisons. In 313 of 320 histories the investigator twice used a verified change to its own representation to find a useful successor. Both families transferred to a different algebra and repaid discovery costs against the primary controls. The [worked proof](persistent/integrated/THEOREM.md) follows one program across the two links. Continuing past cycle three raised total cost, and the method lost on unstructured inputs.
 
-**[Six blockers and exit tests](BLOCKERS.md)** tracks progress toward a system that improves its own mathematical discovery process. Start here for the current decision.
+**[Six original blockers and exit tests](BLOCKERS.md)** records the bounded results that led to Study 9 and what each one left unresolved.
 
 **[Closed Loop 7I · Transferring a research method](persistent/exchange/README.md)** cleared the sixth bounded test. A method learned from graph proofs cut typical proof size by 9.30% on new graphs and 7.82% on finite-field problems over three rising levels. Total work rose on the hardest graphs. The [example](persistent/exchange/THEOREM.md) shows what transferred and why simple relabeling fails. The six successes belong to separate experiments.
 
@@ -22,7 +24,7 @@
 
 **[Closed Loop 7 · Recursive abstraction discovery](persistent/language/README.md)** let learned instructions participate in both search and the selection of new instructions. Across 256 paired runs, variable-length search led with 852 held-out statements solved. A growing library solved 766 with a fixed selector and 754 with a self-edited selector. [Replaying 43,708 alternative choices](persistent/language/results/opportunity.json) shows why strong immediate probes are weak evidence of better descendants.
 
-**[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
+**[Archived roadmap through Study 9](ROADMAP-STUDIES-1-9.md)** preserves the plan and decisions behind the first phase.
 
 **[Persistent recursive engine](persistent/README.md)** saves verified methods as reusable parents. Start or continue a search, fork it with a discovery removed, verify its history or export a method to a fresh solver.
 

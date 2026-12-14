@@ -1,11 +1,14 @@
 # Blockers to recursive mathematical self-improvement
 
-**14 December 2026 · Living research plan**
-[Roadmap](ROADMAP.md) · [Study index](README.md) · [Persistent engine](persistent/README.md)
+**14 December 2026 · Record of the six bounded tests through Study 9**
+
+[Current roadmap](ROADMAP.md) · [Original plan](ROADMAP-STUDIES-1-9.md) · [Study index](README.md) · [Persistent engine](persistent/README.md)
+
+The six tests below established particular capabilities in settings we designed. Three larger questions remain. Can the engine succeed on outside problems, improve the algorithms that invent methods, and produce independently replicated results and new mathematics? The [Studies 10–14 roadmap](ROADMAP.md) defines the next decisions.
 
 The goal is a system that uses its own mathematical discoveries to improve **how it makes the next discovery**. The decisive measurement is the ability to discover more verified, reusable mathematics under the same total budget. Solving a familiar problem faster is valuable, but it answers a different question.
 
-## How we will work
+## Original sequence
 
 Work on one blocker at a time in the order below. The numbers follow the original diagnosis. For each, define a test before drawing new cases, publish results including losses, and record what is still missing. Treat a working mechanism, a controlled advantage and an open-ended capability as three distinct claims. A narrow success can justify moving to the next experiment while a broader blocker stays open.
 
