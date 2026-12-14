@@ -229,3 +229,9 @@ jobs:
           python -m research.recursive.persistent.frontier.study replay --workers 2
           python -m research.recursive.persistent.frontier.audit
           python -m research.recursive.persistent.frontier.timing
+      - name: Closed Loop 7H autonomous questions and independent proof review
+        run: |
+          python -m unittest -v research.recursive.persistent.agenda.test_agenda
+          python -m research.recursive.persistent.agenda.study replay --workers 2
+          python -m research.recursive.persistent.agenda.audit
+          python -m research.recursive.persistent.agenda.stress

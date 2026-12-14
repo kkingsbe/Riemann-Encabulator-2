@@ -15,8 +15,8 @@ Work on one blocker at a time in the order below. The numbers follow the origina
 | 2 | Discoveries seldom improve discovery itself | [Loop 3](loop3/README.md) reused earlier strategies. Both tested withdrawals failed to hurt the final score. | **Cleared under the stated bounded exit test.** [Loop 7E](persistent/envelopes/README.md) measured two successive improvements to proposal generation. |
 | 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | **Cleared under the stated bounded exit test.** [Loop 7F](persistent/implications/README.md) transferred conditional proofs to directed routes and branching trees. |
 | 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | **Cleared under the stated bounded exit test.** [Loop 7G](persistent/frontier/README.md) saved 13.55% and 13.89% after all online learning costs. |
-| 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | Next. Preserve the independent evaluator and the reserved assessment bank. |
-| 6 | Narrow mathematical environments | The main test beds have been cellular automata and polynomial first integrals. Both have reached ceilings on earlier tasks. | Open |
+| 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | **Cleared under the stated bounded exit test.** [Loop 7H](persistent/agenda/README.md) chose questions for ten cycles and improved held-out proof coverage. |
+| 6 | Narrow mathematical environments | The main test beds have been cellular automata and polynomial first integrals. Both have reached ceilings on earlier tasks. | Next. Transfer a learned research method to a new environment and test increasing difficulty. |
 
 ### 1. Researcher-defined mathematical language
 
@@ -107,6 +107,17 @@ The four results so far come from separate studies. Reproducing language growth,
 **Build.** Let the engine identify limitations in its own receipts, propose research questions, estimate their value, allocate a bounded budget and decide when to change direction.
 
 **Exit test.** Run successive research cycles without a person supplying the next target, method or curriculum. Compare discoveries on independently defined evaluations against fixed and randomized research agendas. Preserve reasons for rejected directions. The engine cannot rewrite its evaluator or declare its own success.
+
+**Closed Loop 7H decision.** The [protocol](persistent/agenda/PROTOCOL.md) fixed a parallel proof problem and an independent grading procedure. The engine chose its own research questions, proof programs and experiment allocations from observations of delayed inferences. It completed ten cycles on each of 192 new theories.
+
+| Check | Evidence |
+| --- | --- |
+| Identify limitations and propose hypotheses | The [research procedure](persistent/agenda/research.py) locates late premises. In 131 runs a chosen question was absent at the outset. In the [worked example](persistent/agenda/THEOREM.md), the first new law became the next objective. |
+| Estimate value, budget trials and change direction | The [investigator](persistent/agenda/engine.py) ran 6,356 of 11,520 available probes and changed its forecast choice 990 times. The [journals](persistent/agenda/results/assessment/journal.jsonl.gz) preserve reasons for all 75,743 unselected question occurrences. |
+| Independent testing against fixed and randomized agendas | The [examiner](persistent/agenda/review.py) checked inert proofs and graded new boards drawn after the [seal](persistent/agenda/results/assessment/seal.json). On [assessment](persistent/agenda/results/assessment/summary.json) the gain over the strongest control was 28.76% on binary laws and 16.78% on mixed laws. That control committed to topics while continuing to invent methods. |
+| Reproduction and limits | The [audit](persistent/agenda/results/audit.json) checked the chosen bottlenecks, every final ground implication and interrupted journals. A simpler autonomous agenda nearly tied. [Four sequential primitive steps](persistent/agenda/results/stress.json) proved more than two with the learned library. |
+
+The engine chose what to investigate inside a supplied mathematical field. The result covers consequences within a depth limit. Combining the five bounded results in one autonomous system and sustaining gains across fields remain open.
 
 ### 6. Narrow mathematical environments
 

@@ -1,6 +1,8 @@
 # Persistent recursive engine
 
-Start with [Closed Loop 7G](frontier/README.md) for online learning that repays its own costs. The [example](frontier/THEOREM.md) follows a conditional proof as arcs close and reopen. The audit removes unfinished proofs while keeping completed routes.
+Start with [Closed Loop 7H](agenda/README.md) to run an autonomous research journal. The engine diagnoses delays in its own proofs, generates new questions, constructs candidate laws and chooses how to spend its experiment budget. The [example](agenda/THEOREM.md) traces three successive decisions before the independent evaluation.
+
+[Closed Loop 7G](frontier/README.md) demonstrates online learning that repays its own costs. The [example](frontier/THEOREM.md) follows a conditional proof as arcs close and reopen. The audit removes unfinished proofs while keeping completed routes.
 
 [Closed Loop 7F](implications/README.md) demonstrates proofs that transfer to tasks with different hypotheses. The [worked example](implications/THEOREM.md) shows how one claim becomes two safe bounds on different structures.
 
