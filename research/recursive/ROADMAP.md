@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-14 December 2026, updated after Closed Loop 6
+14 December 2026, updated after Closed Loop 7
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -13,6 +13,8 @@ Start with a mathematical result A that the system discovers. Show that using A 
 A proof establishes that a result is correct. A controlled comparison establishes whether it helped the next discovery. We need both at each step. Two successive improvements would demonstrate bounded recursion in the tested domain. Sustained improvement, acceleration and transfer to other fields each need further evidence.
 
 ## Current decision
+
+See the [six blockers and their exit tests](BLOCKERS.md). We are working on the first. The search language now accepts learned instructions both as building blocks and as parts of its own selector. Useful improvement from that extension remains unproven.
 
 [Study 7](scaling/README.md) established the benchmark without meeting its scaling criterion. [Study 8](library/README.md) completed the library and intervention. Growth helped the original bank, but removing the selected tool improved the useful-run rate. Two gate substitutions could reach none of the 28 transfer pairs even after relaxing intermediate verification. The [general proof from run 0](library/THEOREM.md) is a separate mathematical result.
 
@@ -52,9 +54,13 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 6](persistent/guards/README.md) established a bound below 5% on free detection using dependencies involving at most twelve equations on the old streams. The new solver keeps independent pivots and finds replacement equations from failed polynomial identities. On 240 fresh fields, this saved 22.34% of mixed work and 22.36% of grouped work against restarting. Remembering the replacements saved another 0.24%. All 20 uses per order stayed within the source template. The learned early guards cost more than checking on demand. An [eight-case chain](persistent/guards/THEOREM.md) also appeared with the prior solver. Removing its first ancestor reduced total work.
 
-**Hold Study 9.** The best gain in Loop 6 came from a supplied recovery algorithm. We still need two successive improvements caused by learned methods under matched compute.
+[Closed Loop 7](persistent/language/README.md) tested a growing instruction vocabulary and an editable selector on this fork's cellular-automaton solver. In 256 paired runs the selector changed 812 times. It scored 754 of 2,560 held-out statements against 766 with a fixed selector. Variable-length search without a library led with 852. A [practice-only diagnostic](persistent/language/results/opportunity.json) found that maximizing immediate hits recovered only five of the 391 extra hits attainable with perfect knowledge of the next generation.
 
-**Next priority is transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
+**Hold Study 9.** We still need two successive improvements caused by learned methods under matched compute.
+
+**Next priority is measuring the value of an invented instruction to its descendants.** Keep B's span edits available and test matched replacements on fresh practice problems. Charge the full comparison. Require evidence of a predictable advantage over copying a span and over a fixed selector before fitting a successor. The [blocker register](BLOCKERS.md) records the decision and exit criteria.
+
+**Later, test transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
 
 Use fixed recovery without memory and an equally optimized direct implementation with shared arithmetic as controls. For the main transfer test, prevent a method from drawing credit for use on another coefficient variant of its source template. Withhold each ancestor, rebuild later admissions and restore the original run. If the best attainable margin on either order is below 5%, change the mathematical workload before training.
 

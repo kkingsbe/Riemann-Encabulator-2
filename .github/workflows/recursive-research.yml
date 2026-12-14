@@ -187,3 +187,10 @@ jobs:
           python -m research.recursive.persistent.guards.study replay
           python -m research.recursive.persistent.guards.audit
           python -m research.recursive.persistent.guards.bounds
+      - name: Closed Loop 7 recursive language, paired replay and withdrawal
+        run: |
+          python -m unittest -v research.recursive.persistent.language.test_language
+          python -m research.recursive.persistent.language.study replay
+          python -m research.recursive.persistent.language.audit
+          python -m research.recursive.persistent.language.intervention
+          python -m research.recursive.persistent.language.opportunity

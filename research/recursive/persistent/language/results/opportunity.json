@@ -1,0 +1,1 @@
+{"continuations":{"alternatives":43708,"decisions":1792,"decisions_with_choice":1711,"evaluated_programs":30368,"fixed_next":6842,"fixed_now":5655,"oracle_next":7233,"probe_best_next":6847,"probe_best_now":9828,"probe_helps":57,"probe_hurts":61,"room":295},"predictability":{"fit_all":8668,"fixed":6353,"held_run":6442,"oracle":11135,"patterns":629}}

@@ -1,5 +1,7 @@
 # Persistent recursive engine
 
+The [recursive instruction language](language/README.md) turns recurring program fragments into parameterized instructions. Solvers, definitions and the selector that chooses the next instructions can all call them. The language journal supports restart, replay, per-admission withdrawal, a frozen-selector fork and deployment. [Closed Loop 7](language/PROTOCOL.md) fixes the comparison and [the blocker register](../BLOCKERS.md) tracks what remains.
+
 The [failure and recovery extension](guards/README.md) adds independently checked row dependencies, a library of conditional replacement equations and a journal with three withdrawal types. The default experimental run uses a fixed similarity threshold, checks for a breakdown during elimination and remembers just the replacement. The [proof](guards/THEOREM.md) explains when the engine can continue safely.
 
 The [plan scheduler](scheduling/README.md) turns a verified elimination into a conditional program. It selects plans using current field features and past costs. Every changed pivot must work on the current equations before the engine can save the revised program. Its separate journal supports restart, proof replay, export and per-admission withdrawal. See the [worked chain](scheduling/THEOREM.md) for an example of a saved program changing twice.
