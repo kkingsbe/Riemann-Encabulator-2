@@ -89,3 +89,11 @@ jobs:
           python -m research.recursive.economy.run replay research/recursive/economy/results
           python -m research.recursive.economy.inventory
           python -m research.recursive.economy.audit
+      - name: Study 8G group decisions, repeated use and coverage limits
+        run: |
+          python -m unittest -v research.recursive.selection.test_selection
+          python -m research.recursive.selection.run replay research/recursive/selection/results
+          python -m research.recursive.selection.inventory
+          python -m research.recursive.selection.audit
+          python -m research.recursive.selection.ceiling
+          python -m research.recursive.selection.coverage

@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8F
+13 December 2026, updated after Study 8G
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -26,7 +26,11 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8F](economy/README.md) derived rejection tests by identifying intermediate bits that separate incompatible words. It counted discovery, tuning and application separately. The learner improved coverage at three verification calls, but passed only two of 28 compute comparisons. On the eleven-bit transfer panel, the learned program solved 19.42% within the work budget, versus 45.18% for the compact 8E rule. Even without the cost of learning, it reached only 20.48%. A [finite calculation](economy/THEOREM.md) found 50 invalid compositions that needed a longer output window than the 8E bound.
 
-**Hold Study 9.** Study 8G should test whether the solver can learn when a proof is worth computing. Let it choose among immediate verification, existing tests and newly derived tests. Estimate the work saved by filtering a whole group of candidates that share a shorter map, including the cost to compile each test. Learn from development cases only. Compare with direct search, the strongest fixed screen, a simple hand-written policy based on width and group size, and the same learned chooser with new tests disabled. Include a control that changes only the order of the work. Charge discovery, compilation and selection. Keep cold and repeated-use results separate. Freeze a new transfer generator, count every problem and require the learned additions to survive removal and restoration at equal cost.
+[Study 8G](selection/README.md) let the solver choose between immediate verification, fixed checks and newly derived proofs for groups that share a map. It passed 9 of 64 comparisons. Under the ten-bit work budget, the new tests added 1.64 percentage points on the first sweep and lost 0.01 points over both sweeps. The [post-run proof](selection/BOUND.md) found nine comparisons that even a perfect selector could not pass. It also identified 423 visits where the solver had learned a check capable of ruling out a ten-bit candidate that passed compact. The chooser used that extra capability zero times.
+
+**Hold Study 9.** Study 8H should test whether the solver can improve an existing proof by learning from its failures. Start with the compact rule. Derive additional checks from development cases that pass compact and then fail direct verification. Estimate the extra work saved on those survivors, including the cost of recognizing when to apply the new proof. Compare with compact alone, an always-on extension, the strongest fixed wider check and a matched policy with the new checks removed and restored.
+
+Measure total work and elapsed time to finish identical lists with identical verified answers, charging all learning and deployment costs. Separate first use from reuse. On development data, establish how much improvement is possible even with perfect selection before locking the thresholds and a new transfer generator. Count every assigned problem, audit every rejection and report coverage at fixed budgets as a secondary measure. Only repeatable savings over the strongest existing method would justify attempting the next discovery cycle.
 
 The original milestone plans follow.
 

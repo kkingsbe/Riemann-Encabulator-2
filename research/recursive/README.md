@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Study 8G · When to compute a proof](selection/README.md)** compared direct checks, existing tests and newly derived proofs on groups of candidates sharing a map. The chooser passed 9 of 64 comparisons. Across two ten-bit sweeps the compact 8E rule solved all available cases within the work budget. A [proof of the scoring limit](selection/BOUND.md) also identifies 423 opportunities to apply a stronger learned check that the chooser missed.
+
 **[Study 8F · The cost of proving a proposal will fail](economy/README.md)** let the solver derive which intermediate bits to retain and charged for discovery, tuning and execution. The learned test improved coverage with three direct verifications but missed the compute criterion. The compact 8E rule led on the independently generated eleven-bit problems. A [finite counterexample](economy/THEOREM.md) shows why the six-symbol test from Study 8E missed 50 invalid joins.
 
 **[Study 8E · Learning restrictions on composition](constraints/README.md)** searched 529 programs and tested each winner on eight-bit encodings. The learned filter solved 95.09% of the repeated new-pair tests versus 53.08% after removing it. On identical transfer lists it made the same exclusions as the hand-written rule. A [finite proof](constraints/THEOREM.md) identifies three tests with the same rejection power as all 32 and explains how to catch the last four invalid joins.

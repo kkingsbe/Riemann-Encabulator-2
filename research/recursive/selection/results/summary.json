@@ -1,0 +1,1141 @@
+{
+  "advance": false,
+  "alpha": 0.000390625,
+  "held": {
+    "blocked": {
+      "cold_time": 24135,
+      "cold_total": 66714,
+      "cold_work": 46036,
+      "first_compiled": 149604352,
+      "first_groups": 229368,
+      "first_instructions": 214801,
+      "first_planning": 18174510,
+      "first_time": 963036400,
+      "first_verified": 308661,
+      "first_work": 1766397294,
+      "fit_ns": 126659600,
+      "joint_time": 60804,
+      "joint_work": 115460,
+      "repeat_time": 40951,
+      "repeat_total": 66724,
+      "repeat_work": 64990,
+      "second_compiled": 11077312,
+      "second_groups": 229200,
+      "second_instructions": 244100,
+      "second_planning": 18097669,
+      "second_time": 722879400,
+      "second_verified": 295904,
+      "second_work": 1210736924,
+      "startup": 199504485
+    },
+    "compact": {
+      "cold_time": 33031,
+      "cold_total": 66714,
+      "cold_work": 55312,
+      "first_compiled": 263023584,
+      "first_groups": 412408,
+      "first_instructions": 831271,
+      "first_planning": 0,
+      "first_time": 751088500,
+      "first_verified": 71851,
+      "first_work": 1532041634,
+      "fit_ns": 0,
+      "joint_time": 89583,
+      "joint_work": 132369,
+      "repeat_time": 66221,
+      "repeat_total": 66724,
+      "repeat_work": 66724,
+      "second_compiled": 38424416,
+      "second_groups": 411709,
+      "second_instructions": 829884,
+      "second_planning": 0,
+      "second_time": 357618500,
+      "second_verified": 71975,
+      "second_work": 823276174,
+      "startup": 0
+    },
+    "direct": {
+      "cold_time": 49498,
+      "cold_total": 66714,
+      "cold_work": 50394,
+      "first_compiled": 109330432,
+      "first_groups": 412408,
+      "first_instructions": 0,
+      "first_planning": 0,
+      "first_time": 564377800,
+      "first_verified": 412408,
+      "first_work": 1713599076,
+      "fit_ns": 0,
+      "joint_time": 114944,
+      "joint_work": 110262,
+      "repeat_time": 64046,
+      "repeat_total": 66724,
+      "repeat_work": 60299,
+      "second_compiled": 0,
+      "second_groups": 411709,
+      "second_instructions": 0,
+      "second_planning": 0,
+      "second_time": 431648800,
+      "second_verified": 411709,
+      "second_work": 1465204427,
+      "startup": 0
+    },
+    "group_compact": {
+      "cold_time": 33426,
+      "cold_total": 66714,
+      "cold_work": 55902,
+      "first_compiled": 261951744,
+      "first_groups": 229368,
+      "first_instructions": 839833,
+      "first_planning": 3573909,
+      "first_time": 749236500,
+      "first_verified": 72467,
+      "first_work": 1519717984,
+      "fit_ns": 0,
+      "joint_time": 90141,
+      "joint_work": 132484,
+      "repeat_time": 66161,
+      "repeat_total": 66724,
+      "repeat_work": 66723,
+      "second_compiled": 38084736,
+      "second_groups": 229200,
+      "second_instructions": 839111,
+      "second_planning": 3571896,
+      "second_time": 361927800,
+      "second_verified": 72588,
+      "second_work": 825034078,
+      "startup": 0
+    },
+    "group_hand": {
+      "cold_time": 44386,
+      "cold_total": 66714,
+      "cold_work": 60650,
+      "first_compiled": 194378784,
+      "first_groups": 229368,
+      "first_instructions": 420854,
+      "first_planning": 3573909,
+      "first_time": 595399600,
+      "first_verified": 185605,
+      "first_work": 1421261297,
+      "fit_ns": 0,
+      "joint_time": 120867,
+      "joint_work": 132655,
+      "repeat_time": 66485,
+      "repeat_total": 66724,
+      "repeat_work": 66720,
+      "second_compiled": 17323936,
+      "second_groups": 229200,
+      "second_instructions": 420501,
+      "second_planning": 3571896,
+      "second_time": 328328500,
+      "second_verified": 185411,
+      "second_work": 928408318,
+      "startup": 0
+    },
+    "hand": {
+      "cold_time": 44846,
+      "cold_total": 66714,
+      "cold_work": 61131,
+      "first_compiled": 194749984,
+      "first_groups": 412408,
+      "first_instructions": 412408,
+      "first_planning": 0,
+      "first_time": 589887000,
+      "first_verified": 175091,
+      "first_work": 1410376082,
+      "fit_ns": 0,
+      "joint_time": 122873,
+      "joint_work": 132904,
+      "repeat_time": 66597,
+      "repeat_total": 66724,
+      "repeat_work": 66723,
+      "second_compiled": 17689632,
+      "second_groups": 411709,
+      "second_instructions": 411709,
+      "second_planning": 0,
+      "second_time": 316859400,
+      "second_verified": 174861,
+      "second_work": 909229043,
+      "startup": 0
+    },
+    "learned": {
+      "cold_time": 20468,
+      "cold_total": 66714,
+      "cold_work": 48061,
+      "first_compiled": 170624224,
+      "first_groups": 229368,
+      "first_instructions": 555692,
+      "first_planning": 18105385,
+      "first_time": 1094246500,
+      "first_verified": 254145,
+      "first_work": 1700917503,
+      "fit_ns": 126659600,
+      "joint_time": 51317,
+      "joint_work": 120278,
+      "repeat_time": 35539,
+      "repeat_total": 66724,
+      "repeat_work": 66107,
+      "second_compiled": 14008896,
+      "second_groups": 229200,
+      "second_instructions": 583290,
+      "second_planning": 17935350,
+      "second_time": 823356300,
+      "second_verified": 243198,
+      "second_work": 1155545338,
+      "startup": 199504485
+    },
+    "n": 120850,
+    "offers": 2064560,
+    "order": {
+      "cold_time": 48532,
+      "cold_total": 66714,
+      "cold_work": 49873,
+      "first_compiled": 109330432,
+      "first_groups": 229368,
+      "first_instructions": 0,
+      "first_planning": 3573909,
+      "first_time": 575014600,
+      "first_verified": 420854,
+      "first_work": 1729701968,
+      "fit_ns": 0,
+      "joint_time": 112414,
+      "joint_work": 109040,
+      "repeat_time": 63075,
+      "repeat_total": 66724,
+      "repeat_work": 59700,
+      "second_compiled": 0,
+      "second_groups": 229200,
+      "second_instructions": 0,
+      "second_planning": 3571896,
+      "second_time": 443661200,
+      "second_verified": 420501,
+      "second_work": 1482502888,
+      "startup": 0
+    },
+    "size": {
+      "cold_time": 45291,
+      "cold_total": 66714,
+      "cold_work": 60329,
+      "first_compiled": 190853728,
+      "first_groups": 229368,
+      "first_instructions": 455407,
+      "first_planning": 4032645,
+      "first_time": 595950300,
+      "first_verified": 196872,
+      "first_work": 1435064419,
+      "fit_ns": 0,
+      "joint_time": 118545,
+      "joint_work": 132563,
+      "repeat_time": 66441,
+      "repeat_total": 66724,
+      "repeat_work": 66721,
+      "second_compiled": 19784928,
+      "second_groups": 229200,
+      "second_instructions": 455699,
+      "second_planning": 4030296,
+      "second_time": 347789300,
+      "second_verified": 196945,
+      "second_work": 996102799,
+      "startup": 0
+    }
+  },
+  "held_cold_time": {
+    "blocked": {
+      "effect": -0.028789249560546876,
+      "interval": [
+        -0.03209463948421059,
+        -0.025609769751920294
+      ],
+      "losses": 798,
+      "passed": false,
+      "wins": 57
+    },
+    "compact": {
+      "effect": -0.10583292478027344,
+      "interval": [
+        -0.11053975341061897,
+        -0.10096850732187454
+      ],
+      "losses": 1011,
+      "passed": false,
+      "wins": 9
+    },
+    "direct": {
+      "effect": -0.23992830577246094,
+      "interval": [
+        -0.24658576204655647,
+        -0.2330756303255342
+      ],
+      "losses": 1022,
+      "passed": false,
+      "wins": 1
+    },
+    "group_compact": {
+      "effect": -0.10927313099414063,
+      "interval": [
+        -0.11388375826501847,
+        -0.10457307687537297
+      ],
+      "losses": 1010,
+      "passed": false,
+      "wins": 12
+    },
+    "group_hand": {
+      "effect": -0.19859217297363282,
+      "interval": [
+        -0.20442590403637964,
+        -0.1927084278053875
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    },
+    "hand": {
+      "effect": -0.20219400569726562,
+      "interval": [
+        -0.2083622175972004,
+        -0.1963812010401736
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    },
+    "order": {
+      "effect": -0.23179353551367188,
+      "interval": [
+        -0.23843222691281396,
+        -0.22509823228118306
+      ],
+      "losses": 1024,
+      "passed": false,
+      "wins": 0
+    },
+    "size": {
+      "effect": -0.20396440563867188,
+      "interval": [
+        -0.20940454655502358,
+        -0.19859217643390642
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    }
+  },
+  "held_cold_work": {
+    "blocked": {
+      "effect": 0.016574839954101563,
+      "interval": [
+        0.01321475511869278,
+        0.019812361970526132
+      ],
+      "losses": 176,
+      "passed": false,
+      "wins": 618
+    },
+    "compact": {
+      "effect": -0.06264297266015625,
+      "interval": [
+        -0.06719127975314522,
+        -0.05826106765948741
+      ],
+      "losses": 936,
+      "passed": false,
+      "wins": 48
+    },
+    "direct": {
+      "effect": -0.023644557249023437,
+      "interval": [
+        -0.02877537731259155,
+        -0.019044640740991936
+      ],
+      "losses": 655,
+      "passed": false,
+      "wins": 270
+    },
+    "group_compact": {
+      "effect": -0.06768803365527344,
+      "interval": [
+        -0.07229381245125159,
+        -0.06317082492326613
+      ],
+      "losses": 959,
+      "passed": false,
+      "wins": 35
+    },
+    "group_hand": {
+      "effect": -0.1074818411796875,
+      "interval": [
+        -0.11261854340797921,
+        -0.10248770064925873
+      ],
+      "losses": 1016,
+      "passed": false,
+      "wins": 5
+    },
+    "hand": {
+      "effect": -0.11164393612988281,
+      "interval": [
+        -0.11693290842063865,
+        -0.10666324731134603
+      ],
+      "losses": 1020,
+      "passed": false,
+      "wins": 1
+    },
+    "order": {
+      "effect": -0.01919359662890625,
+      "interval": [
+        -0.024095529391349412,
+        -0.014505342381998824
+      ],
+      "losses": 604,
+      "passed": false,
+      "wins": 315
+    },
+    "size": {
+      "effect": -0.104761539796875,
+      "interval": [
+        -0.10947167775281677,
+        -0.10008349916797074
+      ],
+      "losses": 1022,
+      "passed": false,
+      "wins": 2
+    }
+  },
+  "held_joint_time": {
+    "blocked": {
+      "effect": -0.03772596070996094,
+      "interval": [
+        -0.04217875914296341,
+        -0.03369946943442421
+      ],
+      "losses": 877,
+      "passed": false,
+      "wins": 64
+    },
+    "compact": {
+      "effect": -0.15428988580664063,
+      "interval": [
+        -0.1601280093222572,
+        -0.14822687930365985
+      ],
+      "losses": 1013,
+      "passed": false,
+      "wins": 10
+    },
+    "direct": {
+      "effect": -0.2612233270595703,
+      "interval": [
+        -0.2688243379755036,
+        -0.25388365330896745
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    },
+    "group_compact": {
+      "effect": -0.15667450721875,
+      "interval": [
+        -0.16248825877305834,
+        -0.15069214263462313
+      ],
+      "losses": 1012,
+      "passed": false,
+      "wins": 9
+    },
+    "group_hand": {
+      "effect": -0.28566361643847654,
+      "interval": [
+        -0.2917995983328114,
+        -0.2791905471380289
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    },
+    "hand": {
+      "effect": -0.29416369054296876,
+      "interval": [
+        -0.30041667485053825,
+        -0.2873397201108207
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    },
+    "order": {
+      "effect": -0.25047231205566406,
+      "interval": [
+        -0.2579462211694408,
+        -0.24293451140694522
+      ],
+      "losses": 1022,
+      "passed": false,
+      "wins": 1
+    },
+    "size": {
+      "effect": -0.2734579837558594,
+      "interval": [
+        -0.27986458847964635,
+        -0.26711326751977554
+      ],
+      "losses": 1021,
+      "passed": false,
+      "wins": 1
+    }
+  },
+  "held_joint_work": {
+    "blocked": {
+      "effect": 0.02005224137890625,
+      "interval": [
+        0.015752208729792404,
+        0.024479750738317884
+      ],
+      "losses": 188,
+      "passed": false,
+      "wins": 559
+    },
+    "compact": {
+      "effect": -0.05599168862109375,
+      "interval": [
+        -0.06141636591196098,
+        -0.050387011414383995
+      ],
+      "losses": 777,
+      "passed": false,
+      "wins": 1
+    },
+    "direct": {
+      "effect": 0.04048848572070313,
+      "interval": [
+        0.03543516630772247,
+        0.04540087748260967
+      ],
+      "losses": 184,
+      "passed": true,
+      "wins": 794
+    },
+    "group_compact": {
+      "effect": -0.05669380347949219,
+      "interval": [
+        -0.062169509165296934,
+        -0.05104007727728995
+      ],
+      "losses": 778,
+      "passed": false,
+      "wins": 0
+    },
+    "group_hand": {
+      "effect": -0.058029811821289065,
+      "interval": [
+        -0.06365024796360244,
+        -0.05220378792001206
+      ],
+      "losses": 779,
+      "passed": false,
+      "wins": 0
+    },
+    "hand": {
+      "effect": -0.05958082214550781,
+      "interval": [
+        -0.06534709646571159,
+        -0.053557946838179556
+      ],
+      "losses": 779,
+      "passed": false,
+      "wins": 0
+    },
+    "order": {
+      "effect": 0.04578584102050781,
+      "interval": [
+        0.040885911068346784,
+        0.05059760075790418
+      ],
+      "losses": 157,
+      "passed": true,
+      "wins": 823
+    },
+    "size": {
+      "effect": -0.057445636552734373,
+      "interval": [
+        -0.06304280141880379,
+        -0.05170951643289791
+      ],
+      "losses": 779,
+      "passed": false,
+      "wins": 0
+    }
+  },
+  "nanoseconds": 3600,
+  "passed": 9,
+  "required": 64,
+  "runs": 1024,
+  "transfer": {
+    "blocked": {
+      "cold_time": 45283,
+      "cold_total": 109388,
+      "cold_work": 77048,
+      "first_compiled": 1064401056,
+      "first_groups": 907087,
+      "first_instructions": 2098256,
+      "first_planning": 71352519,
+      "first_time": 7420682300,
+      "first_verified": 770126,
+      "first_work": 14307273244,
+      "fit_ns": 126659600,
+      "joint_time": 101636,
+      "joint_work": 185357,
+      "repeat_time": 66446,
+      "repeat_total": 109376,
+      "repeat_work": 104263,
+      "second_compiled": 140819136,
+      "second_groups": 908093,
+      "second_instructions": 2234006,
+      "second_planning": 70964618,
+      "second_time": 5733186600,
+      "second_verified": 704810,
+      "second_work": 10403966573,
+      "startup": 199504485
+    },
+    "compact": {
+      "cold_time": 71193,
+      "cold_total": 109388,
+      "cold_work": 106030,
+      "first_compiled": 1452495200,
+      "first_groups": 1766868,
+      "first_instructions": 3429241,
+      "first_planning": 0,
+      "first_time": 4761227200,
+      "first_verified": 140858,
+      "first_work": 10808180727,
+      "fit_ns": 0,
+      "joint_time": 202086,
+      "joint_work": 218764,
+      "repeat_time": 109335,
+      "repeat_total": 109376,
+      "repeat_work": 109376,
+      "second_compiled": 320732928,
+      "second_groups": 1767748,
+      "second_instructions": 3430406,
+      "second_planning": 0,
+      "second_time": 2554714500,
+      "second_verified": 140950,
+      "second_work": 6428648439,
+      "startup": 0
+    },
+    "direct": {
+      "cold_time": 40229,
+      "cold_total": 109388,
+      "cold_work": 44538,
+      "first_compiled": 715030528,
+      "first_groups": 1766868,
+      "first_instructions": 0,
+      "first_planning": 0,
+      "first_time": 8625610300,
+      "first_verified": 1766868,
+      "first_work": 24600307740,
+      "fit_ns": 0,
+      "joint_time": 85802,
+      "joint_work": 93000,
+      "repeat_time": 49640,
+      "repeat_total": 109376,
+      "repeat_work": 50782,
+      "second_compiled": 16367616,
+      "second_groups": 1767748,
+      "second_instructions": 0,
+      "second_planning": 0,
+      "second_time": 7603955400,
+      "second_verified": 1767748,
+      "second_work": 22681272543,
+      "startup": 0
+    },
+    "group_compact": {
+      "cold_time": 71817,
+      "cold_total": 109388,
+      "cold_work": 107252,
+      "first_compiled": 1440590240,
+      "first_groups": 907087,
+      "first_instructions": 3459714,
+      "first_planning": 16152203,
+      "first_time": 4730601900,
+      "first_verified": 140820,
+      "first_work": 10701941926,
+      "fit_ns": 0,
+      "joint_time": 203605,
+      "joint_work": 218764,
+      "repeat_time": 109342,
+      "repeat_total": 109376,
+      "repeat_work": 109376,
+      "second_compiled": 315460832,
+      "second_groups": 908093,
+      "second_instructions": 3461982,
+      "second_planning": 16167521,
+      "second_time": 2549293300,
+      "second_verified": 140925,
+      "second_work": 6392083221,
+      "startup": 0
+    },
+    "group_hand": {
+      "cold_time": 60005,
+      "cold_total": 109388,
+      "cold_work": 79325,
+      "first_compiled": 1139079136,
+      "first_groups": 907087,
+      "first_instructions": 1785693,
+      "first_planning": 16152203,
+      "first_time": 5582913400,
+      "first_verified": 669447,
+      "first_work": 13766614200,
+      "fit_ns": 0,
+      "joint_time": 148337,
+      "joint_work": 188613,
+      "repeat_time": 100311,
+      "repeat_total": 109376,
+      "repeat_work": 109294,
+      "second_compiled": 173433088,
+      "second_groups": 908093,
+      "second_instructions": 1786972,
+      "second_planning": 16167521,
+      "second_time": 3770363200,
+      "second_verified": 669083,
+      "second_work": 10162443762,
+      "startup": 0
+    },
+    "hand": {
+      "cold_time": 60495,
+      "cold_total": 109388,
+      "cold_work": 79670,
+      "first_compiled": 1144999424,
+      "first_groups": 1766868,
+      "first_instructions": 1766868,
+      "first_planning": 0,
+      "first_time": 5543053400,
+      "first_verified": 656647,
+      "first_work": 13703963817,
+      "fit_ns": 0,
+      "joint_time": 149981,
+      "joint_work": 190158,
+      "repeat_time": 102180,
+      "repeat_total": 109376,
+      "repeat_work": 109356,
+      "second_compiled": 176130944,
+      "second_groups": 1767748,
+      "second_instructions": 1767748,
+      "second_planning": 0,
+      "second_time": 3698278300,
+      "second_verified": 656152,
+      "second_work": 10058869257,
+      "startup": 0
+    },
+    "learned": {
+      "cold_time": 45423,
+      "cold_total": 109388,
+      "cold_work": 80999,
+      "first_compiled": 1063512128,
+      "first_groups": 907087,
+      "first_instructions": 2981862,
+      "first_planning": 71195848,
+      "first_time": 7460423100,
+      "first_verified": 650174,
+      "first_work": 14036668051,
+      "fit_ns": 126659600,
+      "joint_time": 101909,
+      "joint_work": 185311,
+      "repeat_time": 65893,
+      "repeat_total": 109376,
+      "repeat_work": 100300,
+      "second_compiled": 136445184,
+      "second_groups": 908093,
+      "second_instructions": 3041393,
+      "second_planning": 70585034,
+      "second_time": 5865403800,
+      "second_verified": 613919,
+      "second_work": 10605446130,
+      "startup": 199504485
+    },
+    "n": 240640,
+    "offers": 6037504,
+    "order": {
+      "cold_time": 39894,
+      "cold_total": 109388,
+      "cold_work": 44194,
+      "first_compiled": 715030528,
+      "first_groups": 907087,
+      "first_instructions": 0,
+      "first_planning": 16152203,
+      "first_time": 8722174400,
+      "first_verified": 1785693,
+      "first_work": 24804244311,
+      "fit_ns": 0,
+      "joint_time": 84853,
+      "joint_work": 92203,
+      "repeat_time": 49045,
+      "repeat_total": 109376,
+      "repeat_work": 50264,
+      "second_compiled": 16367616,
+      "second_groups": 908093,
+      "second_instructions": 0,
+      "second_planning": 16167521,
+      "second_time": 7692465200,
+      "second_verified": 1786972,
+      "second_work": 22896263206,
+      "startup": 0
+    },
+    "size": {
+      "cold_time": 65005,
+      "cold_total": 109388,
+      "cold_work": 84427,
+      "first_compiled": 1105945600,
+      "first_groups": 907087,
+      "first_instructions": 2469394,
+      "first_planning": 17966377,
+      "first_time": 5236040100,
+      "first_verified": 661992,
+      "first_work": 13100572716,
+      "fit_ns": 0,
+      "joint_time": 160965,
+      "joint_work": 197968,
+      "repeat_time": 105500,
+      "repeat_total": 109376,
+      "repeat_work": 109373,
+      "second_compiled": 139693088,
+      "second_groups": 908093,
+      "second_instructions": 2470378,
+      "second_planning": 17983707,
+      "second_time": 3577407000,
+      "second_verified": 662870,
+      "second_work": 9910537646,
+      "startup": 0
+    }
+  },
+  "transfer_cold_time": {
+    "blocked": {
+      "effect": 0.000581781912109375,
+      "interval": [
+        -0.001242519941110611,
+        0.0024811618819653553
+      ],
+      "losses": 362,
+      "passed": false,
+      "wins": 426
+    },
+    "compact": {
+      "effect": -0.10708942817871094,
+      "interval": [
+        -0.11000644924937478,
+        -0.10416830344923739
+      ],
+      "losses": 1021,
+      "passed": false,
+      "wins": 0
+    },
+    "direct": {
+      "effect": 0.021584109022460937,
+      "interval": [
+        0.019256426212501527,
+        0.02393020141376956
+      ],
+      "losses": 127,
+      "passed": false,
+      "wins": 801
+    },
+    "group_compact": {
+      "effect": -0.10968251328417969,
+      "interval": [
+        -0.11279167173923492,
+        -0.10669880319505767
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    },
+    "group_hand": {
+      "effect": -0.06059674201269531,
+      "interval": [
+        -0.06354358103860702,
+        -0.0576156259165283
+      ],
+      "losses": 1010,
+      "passed": false,
+      "wins": 9
+    },
+    "hand": {
+      "effect": -0.06263297873632813,
+      "interval": [
+        -0.06562993639513015,
+        -0.05974016231747126
+      ],
+      "losses": 1016,
+      "passed": false,
+      "wins": 6
+    },
+    "order": {
+      "effect": 0.022976230008789063,
+      "interval": [
+        0.020706499745625304,
+        0.025289858510864675
+      ],
+      "losses": 97,
+      "passed": true,
+      "wins": 824
+    },
+    "size": {
+      "effect": -0.08137466756347657,
+      "interval": [
+        -0.08418437228683738,
+        -0.07861795303763425
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 1
+    }
+  },
+  "transfer_cold_work": {
+    "blocked": {
+      "effect": 0.016418716758789063,
+      "interval": [
+        0.011379276037366486,
+        0.02145737667932899
+      ],
+      "losses": 294,
+      "passed": false,
+      "wins": 586
+    },
+    "compact": {
+      "effect": -0.10401845079785156,
+      "interval": [
+        -0.11083960512364006,
+        -0.09694017937626527
+      ],
+      "losses": 946,
+      "passed": false,
+      "wins": 58
+    },
+    "direct": {
+      "effect": 0.151516788578125,
+      "interval": [
+        0.1442104112444107,
+        0.15848910556598944
+      ],
+      "losses": 2,
+      "passed": true,
+      "wins": 1020
+    },
+    "group_compact": {
+      "effect": -0.10909657579980468,
+      "interval": [
+        -0.11596656474186745,
+        -0.10214115873370205
+      ],
+      "losses": 960,
+      "passed": false,
+      "wins": 40
+    },
+    "group_hand": {
+      "effect": 0.006956449469726562,
+      "interval": [
+        0.00010751603505516053,
+        0.013873485821643428
+      ],
+      "losses": 451,
+      "passed": false,
+      "wins": 546
+    },
+    "hand": {
+      "effect": 0.005522772599609375,
+      "interval": [
+        -0.0013038213305675507,
+        0.012271243153902388
+      ],
+      "losses": 458,
+      "passed": false,
+      "wins": 536
+    },
+    "order": {
+      "effect": 0.15294630985546875,
+      "interval": [
+        0.14565108930970305,
+        0.1598238291843141
+      ],
+      "losses": 1,
+      "passed": true,
+      "wins": 1020
+    },
+    "size": {
+      "effect": -0.014245345745117188,
+      "interval": [
+        -0.021204666787574003,
+        -0.007315617014149685
+      ],
+      "losses": 556,
+      "passed": false,
+      "wins": 431
+    }
+  },
+  "transfer_joint_time": {
+    "blocked": {
+      "effect": 0.0005672373642578124,
+      "interval": [
+        -0.0015540630363334654,
+        0.0026387965437679292
+      ],
+      "losses": 433,
+      "passed": false,
+      "wins": 488
+    },
+    "compact": {
+      "effect": -0.20814702459082032,
+      "interval": [
+        -0.2117436834873108,
+        -0.20458321996882362
+      ],
+      "losses": 1024,
+      "passed": false,
+      "wins": 0
+    },
+    "direct": {
+      "effect": 0.03346700464453125,
+      "interval": [
+        0.030637693189587784,
+        0.0362148917927895
+      ],
+      "losses": 89,
+      "passed": true,
+      "wins": 882
+    },
+    "group_compact": {
+      "effect": -0.21130319146289062,
+      "interval": [
+        -0.21485102873998374,
+        -0.20748653816084361
+      ],
+      "losses": 1024,
+      "passed": false,
+      "wins": 0
+    },
+    "group_hand": {
+      "effect": -0.09646775266503907,
+      "interval": [
+        -0.09962458754388276,
+        -0.09301170268352948
+      ],
+      "losses": 1019,
+      "passed": false,
+      "wins": 5
+    },
+    "hand": {
+      "effect": -0.09988364361914062,
+      "interval": [
+        -0.10319227015062256,
+        -0.0963633208691737
+      ],
+      "losses": 1021,
+      "passed": false,
+      "wins": 3
+    },
+    "order": {
+      "effect": 0.035438829779296875,
+      "interval": [
+        0.03252667122187614,
+        0.03823346075153923
+      ],
+      "losses": 82,
+      "passed": true,
+      "wins": 907
+    },
+    "size": {
+      "effect": -0.12270611702148437,
+      "interval": [
+        -0.12607513833095169,
+        -0.11941242542224426
+      ],
+      "losses": 1023,
+      "passed": false,
+      "wins": 0
+    }
+  },
+  "transfer_joint_work": {
+    "blocked": {
+      "effect": -9.557845703125e-05,
+      "interval": [
+        -0.005730942251577759,
+        0.004969828189736221
+      ],
+      "losses": 320,
+      "passed": false,
+      "wins": 484
+    },
+    "compact": {
+      "effect": -0.06950839429394531,
+      "interval": [
+        -0.07712039380559692,
+        -0.062372209276978646
+      ],
+      "losses": 674,
+      "passed": false,
+      "wins": 0
+    },
+    "direct": {
+      "effect": 0.19180310838769532,
+      "interval": [
+        0.1842555204515999,
+        0.19894115856515532
+      ],
+      "losses": 3,
+      "passed": true,
+      "wins": 1021
+    },
+    "group_compact": {
+      "effect": -0.06950839429394531,
+      "interval": [
+        -0.07712039380559692,
+        -0.062372209276978646
+      ],
+      "losses": 674,
+      "passed": false,
+      "wins": 0
+    },
+    "group_hand": {
+      "effect": -0.006860870999023438,
+      "interval": [
+        -0.01434040798953209,
+        0.0005119177756816955
+      ],
+      "losses": 450,
+      "passed": false,
+      "wins": 563
+    },
+    "hand": {
+      "effect": -0.010071060506835938,
+      "interval": [
+        -0.017621645820692824,
+        -0.002689418378713472
+      ],
+      "losses": 462,
+      "passed": false,
+      "wins": 556
+    },
+    "order": {
+      "effect": 0.1934591090546875,
+      "interval": [
+        0.1858792828599247,
+        0.20065596643175335
+      ],
+      "losses": 1,
+      "passed": true,
+      "wins": 1022
+    },
+    "size": {
+      "effect": -0.026298620352539062,
+      "interval": [
+        -0.034015832449415584,
+        -0.01900255813547579
+      ],
+      "losses": 521,
+      "passed": false,
+      "wins": 492
+    }
+  },
+  "units": 11000
+}

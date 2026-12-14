@@ -1,0 +1,3416 @@
+{
+  "masks": [
+    [
+      2,
+      15,
+      381
+    ],
+    [
+      2,
+      31,
+      322
+    ],
+    [
+      2,
+      0,
+      65
+    ],
+    [
+      2,
+      23,
+      33
+    ],
+    [
+      14,
+      15,
+      31
+    ],
+    [
+      6,
+      15,
+      23
+    ],
+    [
+      0,
+      15,
+      21
+    ],
+    [
+      14,
+      31,
+      18
+    ],
+    [
+      6,
+      31,
+      18
+    ],
+    [
+      30,
+      31,
+      12
+    ],
+    [
+      2,
+      27,
+      12
+    ],
+    [
+      2,
+      11,
+      11
+    ],
+    [
+      4,
+      15,
+      9
+    ],
+    [
+      2,
+      29,
+      8
+    ],
+    [
+      30,
+      15,
+      8
+    ],
+    [
+      2,
+      13,
+      6
+    ],
+    [
+      2,
+      47,
+      5
+    ],
+    [
+      2,
+      63,
+      4
+    ],
+    [
+      4,
+      31,
+      4
+    ],
+    [
+      0,
+      31,
+      3
+    ],
+    [
+      2,
+      61,
+      3
+    ],
+    [
+      28,
+      15,
+      3
+    ],
+    [
+      22,
+      23,
+      3
+    ],
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      14,
+      0,
+      2
+    ],
+    [
+      8,
+      31,
+      1
+    ],
+    [
+      14,
+      47,
+      1
+    ],
+    [
+      14,
+      23,
+      1
+    ],
+    [
+      26,
+      11,
+      1
+    ],
+    [
+      0,
+      13,
+      1
+    ],
+    [
+      12,
+      15,
+      1
+    ],
+    [
+      30,
+      29,
+      1
+    ],
+    [
+      12,
+      13,
+      1
+    ],
+    [
+      6,
+      61,
+      1
+    ],
+    [
+      4,
+      11,
+      1
+    ],
+    [
+      0,
+      29,
+      1
+    ],
+    [
+      4,
+      13,
+      1
+    ],
+    [
+      30,
+      47,
+      1
+    ],
+    [
+      0,
+      23,
+      1
+    ],
+    [
+      6,
+      0,
+      1
+    ],
+    [
+      6,
+      11,
+      1
+    ],
+    [
+      4,
+      23,
+      1
+    ]
+  ],
+  "pairs": [
+    [
+      2,
+      8,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      2,
+      10,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      2,
+      34,
+      {
+        "assigned": 2048,
+        "available": 1434,
+        "blocked": 1214,
+        "compact": 1434,
+        "direct": 615,
+        "group_compact": 1434,
+        "group_hand": 1253,
+        "hand": 1263,
+        "learned": 1218,
+        "order": 609,
+        "size": 1313
+      }
+    ],
+    [
+      2,
+      42,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      2,
+      46,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      2,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      2,
+      174,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      4,
+      12,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1744,
+        "compact": 2048,
+        "direct": 834,
+        "group_compact": 2048,
+        "group_hand": 1754,
+        "hand": 1768,
+        "learned": 1727,
+        "order": 824,
+        "size": 1848
+      }
+    ],
+    [
+      4,
+      68,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1712,
+        "compact": 2048,
+        "direct": 883,
+        "group_compact": 2048,
+        "group_hand": 1753,
+        "hand": 1763,
+        "learned": 1733,
+        "order": 876,
+        "size": 1838
+      }
+    ],
+    [
+      10,
+      2,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1726,
+        "compact": 2048,
+        "direct": 876,
+        "group_compact": 2048,
+        "group_hand": 1770,
+        "hand": 1787,
+        "learned": 1728,
+        "order": 873,
+        "size": 1857
+      }
+    ],
+    [
+      10,
+      8,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      10,
+      34,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      10,
+      42,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      10,
+      46,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1741,
+        "compact": 2048,
+        "direct": 861,
+        "group_compact": 2048,
+        "group_hand": 1785,
+        "hand": 1793,
+        "learned": 1732,
+        "order": 857,
+        "size": 1864
+      }
+    ],
+    [
+      10,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      10,
+      174,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      12,
+      4,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      12,
+      200,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1720,
+        "compact": 2048,
+        "direct": 887,
+        "group_compact": 2048,
+        "group_hand": 1761,
+        "hand": 1774,
+        "learned": 1733,
+        "order": 881,
+        "size": 1843
+      }
+    ],
+    [
+      16,
+      48,
+      {
+        "assigned": 2048,
+        "available": 1482,
+        "blocked": 1254,
+        "compact": 1482,
+        "direct": 615,
+        "group_compact": 1482,
+        "group_hand": 1288,
+        "hand": 1300,
+        "learned": 1267,
+        "order": 612,
+        "size": 1346
+      }
+    ],
+    [
+      16,
+      64,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      16,
+      80,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      16,
+      112,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      16,
+      116,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      16,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      16,
+      244,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      19,
+      95,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      23,
+      128,
+      {
+        "assigned": 2048,
+        "available": 2046,
+        "blocked": 1734,
+        "compact": 2046,
+        "direct": 853,
+        "group_compact": 2046,
+        "group_hand": 1764,
+        "hand": 1776,
+        "learned": 1729,
+        "order": 844,
+        "size": 1845
+      }
+    ],
+    [
+      23,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1755,
+        "compact": 2048,
+        "direct": 876,
+        "group_compact": 2048,
+        "group_hand": 1765,
+        "hand": 1774,
+        "learned": 1733,
+        "order": 865,
+        "size": 1844
+      }
+    ],
+    [
+      24,
+      16,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1738,
+        "compact": 2048,
+        "direct": 866,
+        "group_compact": 2048,
+        "group_hand": 1759,
+        "hand": 1770,
+        "learned": 1745,
+        "order": 859,
+        "size": 1840
+      }
+    ],
+    [
+      24,
+      48,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1756,
+        "compact": 2048,
+        "direct": 879,
+        "group_compact": 2048,
+        "group_hand": 1784,
+        "hand": 1801,
+        "learned": 1741,
+        "order": 876,
+        "size": 1866
+      }
+    ],
+    [
+      24,
+      64,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1716,
+        "compact": 2048,
+        "direct": 866,
+        "group_compact": 2048,
+        "group_hand": 1745,
+        "hand": 1760,
+        "learned": 1726,
+        "order": 851,
+        "size": 1838
+      }
+    ],
+    [
+      24,
+      112,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      24,
+      116,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      24,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      24,
+      244,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      32,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      34,
+      2,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1725,
+        "compact": 2048,
+        "direct": 881,
+        "group_compact": 2048,
+        "group_hand": 1767,
+        "hand": 1780,
+        "learned": 1728,
+        "order": 874,
+        "size": 1845
+      }
+    ],
+    [
+      34,
+      8,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      34,
+      10,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      34,
+      42,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1732,
+        "compact": 2048,
+        "direct": 867,
+        "group_compact": 2048,
+        "group_hand": 1762,
+        "hand": 1786,
+        "learned": 1727,
+        "order": 860,
+        "size": 1857
+      }
+    ],
+    [
+      34,
+      46,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1749,
+        "compact": 2048,
+        "direct": 872,
+        "group_compact": 2048,
+        "group_hand": 1779,
+        "hand": 1794,
+        "learned": 1726,
+        "order": 863,
+        "size": 1874
+      }
+    ],
+    [
+      34,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      34,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      34,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      36,
+      200,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      42,
+      2,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1732,
+        "compact": 2048,
+        "direct": 862,
+        "group_compact": 2048,
+        "group_hand": 1773,
+        "hand": 1793,
+        "learned": 1735,
+        "order": 857,
+        "size": 1858
+      }
+    ],
+    [
+      42,
+      34,
+      {
+        "assigned": 2048,
+        "available": 2044,
+        "blocked": 1727,
+        "compact": 2044,
+        "direct": 849,
+        "group_compact": 2044,
+        "group_hand": 1763,
+        "hand": 1775,
+        "learned": 1724,
+        "order": 840,
+        "size": 1849
+      }
+    ],
+    [
+      42,
+      46,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1723,
+        "compact": 2048,
+        "direct": 879,
+        "group_compact": 2048,
+        "group_hand": 1759,
+        "hand": 1776,
+        "learned": 1733,
+        "order": 872,
+        "size": 1851
+      }
+    ],
+    [
+      42,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      42,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      42,
+      162,
+      {
+        "assigned": 2048,
+        "available": 2039,
+        "blocked": 1724,
+        "compact": 2039,
+        "direct": 871,
+        "group_compact": 2039,
+        "group_hand": 1744,
+        "hand": 1765,
+        "learned": 1730,
+        "order": 856,
+        "size": 1847
+      }
+    ],
+    [
+      42,
+      174,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1723,
+        "compact": 2048,
+        "direct": 865,
+        "group_compact": 2048,
+        "group_hand": 1774,
+        "hand": 1780,
+        "learned": 1736,
+        "order": 859,
+        "size": 1846
+      }
+    ],
+    [
+      46,
+      2,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      46,
+      42,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      46,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      46,
+      174,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      48,
+      16,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1726,
+        "compact": 2048,
+        "direct": 873,
+        "group_compact": 2048,
+        "group_hand": 1754,
+        "hand": 1769,
+        "learned": 1731,
+        "order": 867,
+        "size": 1847
+      }
+    ],
+    [
+      48,
+      64,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      48,
+      80,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      48,
+      112,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1730,
+        "compact": 2048,
+        "direct": 863,
+        "group_compact": 2048,
+        "group_hand": 1757,
+        "hand": 1774,
+        "learned": 1721,
+        "order": 858,
+        "size": 1843
+      }
+    ],
+    [
+      48,
+      116,
+      {
+        "assigned": 2048,
+        "available": 2047,
+        "blocked": 1723,
+        "compact": 2047,
+        "direct": 868,
+        "group_compact": 2047,
+        "group_hand": 1754,
+        "hand": 1768,
+        "learned": 1732,
+        "order": 859,
+        "size": 1837
+      }
+    ],
+    [
+      48,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      48,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      48,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      55,
+      5,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      66,
+      2,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1744,
+        "compact": 2048,
+        "direct": 872,
+        "group_compact": 2048,
+        "group_hand": 1784,
+        "hand": 1802,
+        "learned": 1742,
+        "order": 866,
+        "size": 1864
+      }
+    ],
+    [
+      66,
+      8,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1745,
+        "compact": 2048,
+        "direct": 849,
+        "group_compact": 2048,
+        "group_hand": 1750,
+        "hand": 1768,
+        "learned": 1740,
+        "order": 841,
+        "size": 1841
+      }
+    ],
+    [
+      66,
+      34,
+      {
+        "assigned": 2048,
+        "available": 2046,
+        "blocked": 1727,
+        "compact": 2046,
+        "direct": 874,
+        "group_compact": 2046,
+        "group_hand": 1760,
+        "hand": 1775,
+        "learned": 1705,
+        "order": 865,
+        "size": 1845
+      }
+    ],
+    [
+      66,
+      42,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      66,
+      46,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      66,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      66,
+      174,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      68,
+      4,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      68,
+      200,
+      {
+        "assigned": 2048,
+        "available": 2047,
+        "blocked": 1747,
+        "compact": 2047,
+        "direct": 871,
+        "group_compact": 2047,
+        "group_hand": 1773,
+        "hand": 1783,
+        "learned": 1746,
+        "order": 862,
+        "size": 1853
+      }
+    ],
+    [
+      72,
+      200,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      76,
+      4,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1733,
+        "compact": 2048,
+        "direct": 889,
+        "group_compact": 2048,
+        "group_hand": 1784,
+        "hand": 1799,
+        "learned": 1734,
+        "order": 887,
+        "size": 1861
+      }
+    ],
+    [
+      76,
+      12,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      76,
+      68,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      76,
+      200,
+      {
+        "assigned": 2048,
+        "available": 1942,
+        "blocked": 1645,
+        "compact": 1942,
+        "direct": 822,
+        "group_compact": 1942,
+        "group_hand": 1670,
+        "hand": 1686,
+        "learned": 1649,
+        "order": 815,
+        "size": 1757
+      }
+    ],
+    [
+      77,
+      250,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1736,
+        "compact": 2048,
+        "direct": 859,
+        "group_compact": 2048,
+        "group_hand": 1775,
+        "hand": 1788,
+        "learned": 1729,
+        "order": 856,
+        "size": 1860
+      }
+    ],
+    [
+      77,
+      254,
+      {
+        "assigned": 2048,
+        "available": 2012,
+        "blocked": 1721,
+        "compact": 2012,
+        "direct": 855,
+        "group_compact": 2012,
+        "group_hand": 1768,
+        "hand": 1784,
+        "learned": 1721,
+        "order": 847,
+        "size": 1846
+      }
+    ],
+    [
+      80,
+      16,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1731,
+        "compact": 2048,
+        "direct": 868,
+        "group_compact": 2048,
+        "group_hand": 1769,
+        "hand": 1782,
+        "learned": 1725,
+        "order": 863,
+        "size": 1850
+      }
+    ],
+    [
+      80,
+      48,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      80,
+      64,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      80,
+      112,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      80,
+      116,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1728,
+        "compact": 2048,
+        "direct": 872,
+        "group_compact": 2048,
+        "group_hand": 1748,
+        "hand": 1769,
+        "learned": 1732,
+        "order": 862,
+        "size": 1842
+      }
+    ],
+    [
+      80,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      80,
+      244,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      112,
+      16,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1726,
+        "compact": 2048,
+        "direct": 871,
+        "group_compact": 2048,
+        "group_hand": 1765,
+        "hand": 1777,
+        "learned": 1737,
+        "order": 863,
+        "size": 1841
+      }
+    ],
+    [
+      112,
+      48,
+      {
+        "assigned": 2048,
+        "available": 2045,
+        "blocked": 1712,
+        "compact": 2045,
+        "direct": 873,
+        "group_compact": 2045,
+        "group_hand": 1760,
+        "hand": 1774,
+        "learned": 1711,
+        "order": 868,
+        "size": 1845
+      }
+    ],
+    [
+      112,
+      116,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1723,
+        "compact": 2048,
+        "direct": 869,
+        "group_compact": 2048,
+        "group_hand": 1745,
+        "hand": 1761,
+        "learned": 1723,
+        "order": 858,
+        "size": 1828
+      }
+    ],
+    [
+      112,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      112,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      112,
+      176,
+      {
+        "assigned": 2048,
+        "available": 2043,
+        "blocked": 1724,
+        "compact": 2043,
+        "direct": 869,
+        "group_compact": 2043,
+        "group_hand": 1737,
+        "hand": 1749,
+        "learned": 1729,
+        "order": 863,
+        "size": 1821
+      }
+    ],
+    [
+      112,
+      244,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1736,
+        "compact": 2048,
+        "direct": 859,
+        "group_compact": 2048,
+        "group_hand": 1777,
+        "hand": 1794,
+        "learned": 1736,
+        "order": 850,
+        "size": 1863
+      }
+    ],
+    [
+      116,
+      16,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      116,
+      112,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      116,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      116,
+      244,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      130,
+      128,
+      {
+        "assigned": 2048,
+        "available": 2040,
+        "blocked": 1722,
+        "compact": 2040,
+        "direct": 869,
+        "group_compact": 2040,
+        "group_hand": 1763,
+        "hand": 1775,
+        "learned": 1718,
+        "order": 861,
+        "size": 1838
+      }
+    ],
+    [
+      130,
+      160,
+      {
+        "assigned": 2048,
+        "available": 1896,
+        "blocked": 1599,
+        "compact": 1896,
+        "direct": 797,
+        "group_compact": 1896,
+        "group_hand": 1630,
+        "hand": 1638,
+        "learned": 1608,
+        "order": 794,
+        "size": 1716
+      }
+    ],
+    [
+      132,
+      128,
+      {
+        "assigned": 2048,
+        "available": 1989,
+        "blocked": 1674,
+        "compact": 1989,
+        "direct": 858,
+        "group_compact": 1989,
+        "group_hand": 1717,
+        "hand": 1728,
+        "learned": 1689,
+        "order": 845,
+        "size": 1797
+      }
+    ],
+    [
+      132,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2019,
+        "blocked": 1734,
+        "compact": 2019,
+        "direct": 856,
+        "group_compact": 2019,
+        "group_hand": 1769,
+        "hand": 1778,
+        "learned": 1717,
+        "order": 850,
+        "size": 1853
+      }
+    ],
+    [
+      134,
+      128,
+      {
+        "assigned": 2048,
+        "available": 1846,
+        "blocked": 1573,
+        "compact": 1846,
+        "direct": 800,
+        "group_compact": 1846,
+        "group_hand": 1604,
+        "hand": 1613,
+        "learned": 1567,
+        "order": 793,
+        "size": 1684
+      }
+    ],
+    [
+      134,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2047,
+        "blocked": 1723,
+        "compact": 2047,
+        "direct": 889,
+        "group_compact": 2047,
+        "group_hand": 1773,
+        "hand": 1790,
+        "learned": 1721,
+        "order": 882,
+        "size": 1865
+      }
+    ],
+    [
+      138,
+      2,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      138,
+      8,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      138,
+      34,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      138,
+      46,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      144,
+      128,
+      {
+        "assigned": 2048,
+        "available": 2034,
+        "blocked": 1723,
+        "compact": 2034,
+        "direct": 849,
+        "group_compact": 2034,
+        "group_hand": 1743,
+        "hand": 1758,
+        "learned": 1726,
+        "order": 838,
+        "size": 1824
+      }
+    ],
+    [
+      144,
+      160,
+      {
+        "assigned": 2048,
+        "available": 1922,
+        "blocked": 1626,
+        "compact": 1922,
+        "direct": 831,
+        "group_compact": 1922,
+        "group_hand": 1652,
+        "hand": 1658,
+        "learned": 1623,
+        "order": 828,
+        "size": 1734
+      }
+    ],
+    [
+      146,
+      128,
+      {
+        "assigned": 2048,
+        "available": 1882,
+        "blocked": 1605,
+        "compact": 1882,
+        "direct": 811,
+        "group_compact": 1882,
+        "group_hand": 1614,
+        "hand": 1632,
+        "learned": 1593,
+        "order": 808,
+        "size": 1692
+      }
+    ],
+    [
+      148,
+      128,
+      {
+        "assigned": 2048,
+        "available": 1842,
+        "blocked": 1572,
+        "compact": 1842,
+        "direct": 779,
+        "group_compact": 1842,
+        "group_hand": 1606,
+        "hand": 1620,
+        "learned": 1552,
+        "order": 775,
+        "size": 1667
+      }
+    ],
+    [
+      148,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1732,
+        "compact": 2048,
+        "direct": 872,
+        "group_compact": 2048,
+        "group_hand": 1765,
+        "hand": 1779,
+        "learned": 1722,
+        "order": 861,
+        "size": 1859
+      }
+    ],
+    [
+      158,
+      250,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1729,
+        "compact": 2048,
+        "direct": 840,
+        "group_compact": 2048,
+        "group_hand": 1741,
+        "hand": 1750,
+        "learned": 1728,
+        "order": 832,
+        "size": 1837
+      }
+    ],
+    [
+      158,
+      254,
+      {
+        "assigned": 2048,
+        "available": 1851,
+        "blocked": 1565,
+        "compact": 1851,
+        "direct": 777,
+        "group_compact": 1851,
+        "group_hand": 1586,
+        "hand": 1598,
+        "learned": 1568,
+        "order": 770,
+        "size": 1666
+      }
+    ],
+    [
+      162,
+      128,
+      {
+        "assigned": 2048,
+        "available": 2020,
+        "blocked": 1715,
+        "compact": 2020,
+        "direct": 863,
+        "group_compact": 2020,
+        "group_hand": 1746,
+        "hand": 1762,
+        "learned": 1704,
+        "order": 853,
+        "size": 1829
+      }
+    ],
+    [
+      162,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2044,
+        "blocked": 1737,
+        "compact": 2044,
+        "direct": 860,
+        "group_compact": 2044,
+        "group_hand": 1755,
+        "hand": 1774,
+        "learned": 1734,
+        "order": 849,
+        "size": 1843
+      }
+    ],
+    [
+      171,
+      8,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      171,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      171,
+      139,
+      {
+        "assigned": 2048,
+        "available": 2045,
+        "blocked": 1719,
+        "compact": 2045,
+        "direct": 881,
+        "group_compact": 2045,
+        "group_hand": 1744,
+        "hand": 1765,
+        "learned": 1737,
+        "order": 876,
+        "size": 1837
+      }
+    ],
+    [
+      171,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      171,
+      162,
+      {
+        "assigned": 2048,
+        "available": 2031,
+        "blocked": 1736,
+        "compact": 2031,
+        "direct": 860,
+        "group_compact": 2031,
+        "group_hand": 1757,
+        "hand": 1769,
+        "learned": 1734,
+        "order": 851,
+        "size": 1848
+      }
+    ],
+    [
+      171,
+      174,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1744,
+        "compact": 2048,
+        "direct": 878,
+        "group_compact": 2048,
+        "group_hand": 1800,
+        "hand": 1817,
+        "learned": 1749,
+        "order": 866,
+        "size": 1889
+      }
+    ],
+    [
+      171,
+      187,
+      {
+        "assigned": 2048,
+        "available": 2047,
+        "blocked": 1721,
+        "compact": 2047,
+        "direct": 854,
+        "group_compact": 2047,
+        "group_hand": 1751,
+        "hand": 1766,
+        "learned": 1734,
+        "order": 847,
+        "size": 1847
+      }
+    ],
+    [
+      171,
+      191,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1739,
+        "compact": 2048,
+        "direct": 885,
+        "group_compact": 2048,
+        "group_hand": 1768,
+        "hand": 1787,
+        "learned": 1742,
+        "order": 883,
+        "size": 1861
+      }
+    ],
+    [
+      172,
+      136,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      174,
+      2,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      174,
+      8,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      174,
+      34,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      174,
+      42,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      174,
+      46,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      174,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      175,
+      8,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      175,
+      139,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1739,
+        "compact": 2048,
+        "direct": 877,
+        "group_compact": 2048,
+        "group_hand": 1759,
+        "hand": 1775,
+        "learned": 1745,
+        "order": 865,
+        "size": 1855
+      }
+    ],
+    [
+      175,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      175,
+      171,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1747,
+        "compact": 2048,
+        "direct": 868,
+        "group_compact": 2048,
+        "group_hand": 1769,
+        "hand": 1778,
+        "learned": 1747,
+        "order": 863,
+        "size": 1856
+      }
+    ],
+    [
+      175,
+      174,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      175,
+      187,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1717,
+        "compact": 2048,
+        "direct": 884,
+        "group_compact": 2048,
+        "group_hand": 1759,
+        "hand": 1767,
+        "learned": 1727,
+        "order": 878,
+        "size": 1862
+      }
+    ],
+    [
+      175,
+      191,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1747,
+        "compact": 2048,
+        "direct": 873,
+        "group_compact": 2048,
+        "group_hand": 1763,
+        "hand": 1774,
+        "learned": 1740,
+        "order": 867,
+        "size": 1846
+      }
+    ],
+    [
+      176,
+      128,
+      {
+        "assigned": 2048,
+        "available": 2023,
+        "blocked": 1714,
+        "compact": 2023,
+        "direct": 872,
+        "group_compact": 2023,
+        "group_hand": 1743,
+        "hand": 1754,
+        "learned": 1699,
+        "order": 868,
+        "size": 1836
+      }
+    ],
+    [
+      176,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2044,
+        "blocked": 1744,
+        "compact": 2044,
+        "direct": 868,
+        "group_compact": 2044,
+        "group_hand": 1752,
+        "hand": 1776,
+        "learned": 1734,
+        "order": 861,
+        "size": 1862
+      }
+    ],
+    [
+      178,
+      128,
+      {
+        "assigned": 2048,
+        "available": 1875,
+        "blocked": 1602,
+        "compact": 1875,
+        "direct": 799,
+        "group_compact": 1875,
+        "group_hand": 1614,
+        "hand": 1627,
+        "learned": 1589,
+        "order": 795,
+        "size": 1700
+      }
+    ],
+    [
+      178,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1741,
+        "compact": 2048,
+        "direct": 847,
+        "group_compact": 2048,
+        "group_hand": 1756,
+        "hand": 1770,
+        "learned": 1745,
+        "order": 841,
+        "size": 1842
+      }
+    ],
+    [
+      178,
+      250,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1732,
+        "compact": 2048,
+        "direct": 881,
+        "group_compact": 2048,
+        "group_hand": 1761,
+        "hand": 1776,
+        "learned": 1732,
+        "order": 867,
+        "size": 1842
+      }
+    ],
+    [
+      178,
+      254,
+      {
+        "assigned": 2048,
+        "available": 2010,
+        "blocked": 1704,
+        "compact": 2010,
+        "direct": 855,
+        "group_compact": 2010,
+        "group_hand": 1737,
+        "hand": 1752,
+        "learned": 1712,
+        "order": 848,
+        "size": 1829
+      }
+    ],
+    [
+      182,
+      254,
+      {
+        "assigned": 2048,
+        "available": 1874,
+        "blocked": 1575,
+        "compact": 1874,
+        "direct": 790,
+        "group_compact": 1874,
+        "group_hand": 1609,
+        "hand": 1619,
+        "learned": 1582,
+        "order": 782,
+        "size": 1695
+      }
+    ],
+    [
+      186,
+      250,
+      {
+        "assigned": 2048,
+        "available": 2046,
+        "blocked": 1727,
+        "compact": 2046,
+        "direct": 873,
+        "group_compact": 2046,
+        "group_hand": 1760,
+        "hand": 1781,
+        "learned": 1733,
+        "order": 866,
+        "size": 1848
+      }
+    ],
+    [
+      186,
+      254,
+      {
+        "assigned": 2048,
+        "available": 2044,
+        "blocked": 1729,
+        "compact": 2044,
+        "direct": 880,
+        "group_compact": 2044,
+        "group_hand": 1763,
+        "hand": 1781,
+        "learned": 1721,
+        "order": 875,
+        "size": 1854
+      }
+    ],
+    [
+      187,
+      10,
+      {
+        "assigned": 2048,
+        "available": 1621,
+        "blocked": 1364,
+        "compact": 1621,
+        "direct": 694,
+        "group_compact": 1621,
+        "group_hand": 1398,
+        "hand": 1411,
+        "learned": 1363,
+        "order": 685,
+        "size": 1474
+      }
+    ],
+    [
+      187,
+      46,
+      {
+        "assigned": 2048,
+        "available": 1685,
+        "blocked": 1427,
+        "compact": 1685,
+        "direct": 707,
+        "group_compact": 1685,
+        "group_hand": 1457,
+        "hand": 1476,
+        "learned": 1435,
+        "order": 702,
+        "size": 1536
+      }
+    ],
+    [
+      187,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      187,
+      139,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1727,
+        "compact": 2048,
+        "direct": 868,
+        "group_compact": 2048,
+        "group_hand": 1766,
+        "hand": 1784,
+        "learned": 1740,
+        "order": 859,
+        "size": 1850
+      }
+    ],
+    [
+      187,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      187,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      187,
+      171,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1728,
+        "compact": 2048,
+        "direct": 876,
+        "group_compact": 2048,
+        "group_hand": 1742,
+        "hand": 1748,
+        "learned": 1741,
+        "order": 874,
+        "size": 1851
+      }
+    ],
+    [
+      187,
+      175,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      187,
+      191,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1745,
+        "compact": 2048,
+        "direct": 888,
+        "group_compact": 2048,
+        "group_hand": 1765,
+        "hand": 1779,
+        "learned": 1750,
+        "order": 884,
+        "size": 1854
+      }
+    ],
+    [
+      189,
+      2,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1732,
+        "compact": 2048,
+        "direct": 873,
+        "group_compact": 2048,
+        "group_hand": 1746,
+        "hand": 1758,
+        "learned": 1744,
+        "order": 863,
+        "size": 1839
+      }
+    ],
+    [
+      189,
+      8,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1731,
+        "compact": 2048,
+        "direct": 849,
+        "group_compact": 2048,
+        "group_hand": 1737,
+        "hand": 1760,
+        "learned": 1727,
+        "order": 841,
+        "size": 1829
+      }
+    ],
+    [
+      189,
+      34,
+      {
+        "assigned": 2048,
+        "available": 2022,
+        "blocked": 1700,
+        "compact": 2022,
+        "direct": 865,
+        "group_compact": 2022,
+        "group_hand": 1747,
+        "hand": 1757,
+        "learned": 1707,
+        "order": 862,
+        "size": 1821
+      }
+    ],
+    [
+      189,
+      42,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      189,
+      46,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      189,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      189,
+      174,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      190,
+      250,
+      {
+        "assigned": 2048,
+        "available": 1951,
+        "blocked": 1647,
+        "compact": 1951,
+        "direct": 818,
+        "group_compact": 1951,
+        "group_hand": 1676,
+        "hand": 1694,
+        "learned": 1648,
+        "order": 810,
+        "size": 1764
+      }
+    ],
+    [
+      190,
+      254,
+      {
+        "assigned": 2048,
+        "available": 2047,
+        "blocked": 1727,
+        "compact": 2047,
+        "direct": 865,
+        "group_compact": 2047,
+        "group_hand": 1756,
+        "hand": 1777,
+        "learned": 1718,
+        "order": 858,
+        "size": 1847
+      }
+    ],
+    [
+      191,
+      139,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      191,
+      162,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      191,
+      171,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      191,
+      174,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      191,
+      175,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      191,
+      187,
+      {
+        "assigned": 2048,
+        "available": 1371,
+        "blocked": 1165,
+        "compact": 1371,
+        "direct": 574,
+        "group_compact": 1371,
+        "group_hand": 1203,
+        "hand": 1216,
+        "learned": 1173,
+        "order": 569,
+        "size": 1253
+      }
+    ],
+    [
+      200,
+      4,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      208,
+      16,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      208,
+      48,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      208,
+      64,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      208,
+      116,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      214,
+      250,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1750,
+        "compact": 2048,
+        "direct": 849,
+        "group_compact": 2048,
+        "group_hand": 1785,
+        "hand": 1801,
+        "learned": 1749,
+        "order": 843,
+        "size": 1874
+      }
+    ],
+    [
+      214,
+      254,
+      {
+        "assigned": 2048,
+        "available": 1857,
+        "blocked": 1575,
+        "compact": 1857,
+        "direct": 790,
+        "group_compact": 1857,
+        "group_hand": 1592,
+        "hand": 1598,
+        "learned": 1570,
+        "order": 785,
+        "size": 1674
+      }
+    ],
+    [
+      219,
+      4,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      219,
+      200,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      222,
+      250,
+      {
+        "assigned": 2048,
+        "available": 2028,
+        "blocked": 1726,
+        "compact": 2028,
+        "direct": 880,
+        "group_compact": 2028,
+        "group_hand": 1748,
+        "hand": 1759,
+        "learned": 1710,
+        "order": 868,
+        "size": 1831
+      }
+    ],
+    [
+      222,
+      254,
+      {
+        "assigned": 2048,
+        "available": 2042,
+        "blocked": 1732,
+        "compact": 2042,
+        "direct": 879,
+        "group_compact": 2042,
+        "group_hand": 1773,
+        "hand": 1786,
+        "learned": 1737,
+        "order": 874,
+        "size": 1863
+      }
+    ],
+    [
+      228,
+      192,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      231,
+      16,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1736,
+        "compact": 2048,
+        "direct": 867,
+        "group_compact": 2048,
+        "group_hand": 1763,
+        "hand": 1779,
+        "learned": 1728,
+        "order": 860,
+        "size": 1861
+      }
+    ],
+    [
+      231,
+      48,
+      {
+        "assigned": 2048,
+        "available": 2010,
+        "blocked": 1696,
+        "compact": 2010,
+        "direct": 854,
+        "group_compact": 2010,
+        "group_hand": 1734,
+        "hand": 1744,
+        "learned": 1701,
+        "order": 841,
+        "size": 1825
+      }
+    ],
+    [
+      231,
+      64,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1750,
+        "compact": 2048,
+        "direct": 841,
+        "group_compact": 2048,
+        "group_hand": 1782,
+        "hand": 1800,
+        "learned": 1744,
+        "order": 831,
+        "size": 1866
+      }
+    ],
+    [
+      231,
+      112,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      231,
+      116,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      231,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      231,
+      244,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      232,
+      128,
+      {
+        "assigned": 2048,
+        "available": 2011,
+        "blocked": 1716,
+        "compact": 2011,
+        "direct": 851,
+        "group_compact": 2011,
+        "group_hand": 1734,
+        "hand": 1753,
+        "learned": 1712,
+        "order": 845,
+        "size": 1815
+      }
+    ],
+    [
+      232,
+      160,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1730,
+        "compact": 2048,
+        "direct": 859,
+        "group_compact": 2048,
+        "group_hand": 1759,
+        "hand": 1774,
+        "learned": 1742,
+        "order": 851,
+        "size": 1862
+      }
+    ],
+    [
+      241,
+      64,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      241,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      241,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      241,
+      176,
+      {
+        "assigned": 2048,
+        "available": 2023,
+        "blocked": 1717,
+        "compact": 2023,
+        "direct": 865,
+        "group_compact": 2023,
+        "group_hand": 1751,
+        "hand": 1768,
+        "learned": 1718,
+        "order": 855,
+        "size": 1841
+      }
+    ],
+    [
+      241,
+      209,
+      {
+        "assigned": 2048,
+        "available": 2044,
+        "blocked": 1725,
+        "compact": 2044,
+        "direct": 881,
+        "group_compact": 2044,
+        "group_hand": 1763,
+        "hand": 1770,
+        "learned": 1737,
+        "order": 873,
+        "size": 1842
+      }
+    ],
+    [
+      241,
+      243,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1741,
+        "compact": 2048,
+        "direct": 869,
+        "group_compact": 2048,
+        "group_hand": 1772,
+        "hand": 1787,
+        "learned": 1733,
+        "order": 866,
+        "size": 1858
+      }
+    ],
+    [
+      241,
+      244,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1740,
+        "compact": 2048,
+        "direct": 862,
+        "group_compact": 2048,
+        "group_hand": 1766,
+        "hand": 1792,
+        "learned": 1730,
+        "order": 850,
+        "size": 1870
+      }
+    ],
+    [
+      241,
+      247,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1759,
+        "compact": 2048,
+        "direct": 857,
+        "group_compact": 2048,
+        "group_hand": 1759,
+        "hand": 1778,
+        "learned": 1762,
+        "order": 848,
+        "size": 1861
+      }
+    ],
+    [
+      242,
+      250,
+      {
+        "assigned": 2048,
+        "available": 2044,
+        "blocked": 1741,
+        "compact": 2044,
+        "direct": 862,
+        "group_compact": 2044,
+        "group_hand": 1765,
+        "hand": 1778,
+        "learned": 1737,
+        "order": 853,
+        "size": 1838
+      }
+    ],
+    [
+      242,
+      254,
+      {
+        "assigned": 2048,
+        "available": 2042,
+        "blocked": 1733,
+        "compact": 2042,
+        "direct": 876,
+        "group_compact": 2042,
+        "group_hand": 1753,
+        "hand": 1772,
+        "learned": 1723,
+        "order": 869,
+        "size": 1858
+      }
+    ],
+    [
+      243,
+      80,
+      {
+        "assigned": 2048,
+        "available": 1596,
+        "blocked": 1352,
+        "compact": 1596,
+        "direct": 690,
+        "group_compact": 1596,
+        "group_hand": 1387,
+        "hand": 1398,
+        "learned": 1347,
+        "order": 687,
+        "size": 1456
+      }
+    ],
+    [
+      243,
+      116,
+      {
+        "assigned": 2048,
+        "available": 1653,
+        "blocked": 1403,
+        "compact": 1653,
+        "direct": 700,
+        "group_compact": 1653,
+        "group_hand": 1435,
+        "hand": 1446,
+        "learned": 1397,
+        "order": 693,
+        "size": 1504
+      }
+    ],
+    [
+      243,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      243,
+      160,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      243,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      243,
+      209,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1741,
+        "compact": 2048,
+        "direct": 895,
+        "group_compact": 2048,
+        "group_hand": 1752,
+        "hand": 1764,
+        "learned": 1734,
+        "order": 885,
+        "size": 1831
+      }
+    ],
+    [
+      243,
+      241,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1728,
+        "compact": 2048,
+        "direct": 901,
+        "group_compact": 2048,
+        "group_hand": 1752,
+        "hand": 1766,
+        "learned": 1729,
+        "order": 893,
+        "size": 1830
+      }
+    ],
+    [
+      243,
+      245,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      243,
+      247,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1724,
+        "compact": 2048,
+        "direct": 863,
+        "group_compact": 2048,
+        "group_hand": 1751,
+        "hand": 1764,
+        "learned": 1740,
+        "order": 855,
+        "size": 1835
+      }
+    ],
+    [
+      244,
+      16,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      244,
+      48,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      244,
+      64,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      244,
+      112,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      244,
+      116,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      244,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      245,
+      64,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      245,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      245,
+      209,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1757,
+        "compact": 2048,
+        "direct": 870,
+        "group_compact": 2048,
+        "group_hand": 1808,
+        "hand": 1817,
+        "learned": 1768,
+        "order": 864,
+        "size": 1885
+      }
+    ],
+    [
+      245,
+      241,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1722,
+        "compact": 2048,
+        "direct": 878,
+        "group_compact": 2048,
+        "group_hand": 1743,
+        "hand": 1762,
+        "learned": 1728,
+        "order": 869,
+        "size": 1838
+      }
+    ],
+    [
+      245,
+      243,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1752,
+        "compact": 2048,
+        "direct": 877,
+        "group_compact": 2048,
+        "group_hand": 1780,
+        "hand": 1787,
+        "learned": 1739,
+        "order": 872,
+        "size": 1857
+      }
+    ],
+    [
+      245,
+      244,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      245,
+      247,
+      {
+        "assigned": 2048,
+        "available": 2048,
+        "blocked": 1751,
+        "compact": 2048,
+        "direct": 873,
+        "group_compact": 2048,
+        "group_hand": 1771,
+        "hand": 1782,
+        "learned": 1726,
+        "order": 867,
+        "size": 1858
+      }
+    ],
+    [
+      246,
+      250,
+      {
+        "assigned": 2048,
+        "available": 1943,
+        "blocked": 1655,
+        "compact": 1943,
+        "direct": 843,
+        "group_compact": 1943,
+        "group_hand": 1700,
+        "hand": 1709,
+        "learned": 1656,
+        "order": 835,
+        "size": 1773
+      }
+    ],
+    [
+      246,
+      254,
+      {
+        "assigned": 2048,
+        "available": 2047,
+        "blocked": 1723,
+        "compact": 2047,
+        "direct": 875,
+        "group_compact": 2047,
+        "group_hand": 1777,
+        "hand": 1785,
+        "learned": 1729,
+        "order": 868,
+        "size": 1848
+      }
+    ],
+    [
+      247,
+      176,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      247,
+      209,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      247,
+      241,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      247,
+      243,
+      {
+        "assigned": 2048,
+        "available": 1389,
+        "blocked": 1181,
+        "compact": 1389,
+        "direct": 607,
+        "group_compact": 1389,
+        "group_hand": 1204,
+        "hand": 1212,
+        "learned": 1173,
+        "order": 600,
+        "size": 1270
+      }
+    ],
+    [
+      247,
+      244,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      247,
+      245,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ],
+    [
+      251,
+      128,
+      {
+        "assigned": 2048,
+        "available": 0
+      }
+    ]
+  ],
+  "screened": 21003219,
+  "totals": {
+    "held": {
+      "blocked": {
+        "both": {
+          "compact": 26817,
+          "direct": 332957,
+          "groups": 458568,
+          "hand": 98794,
+          "hits": 133438,
+          "screened": 236790,
+          "visits": 841355
+        },
+        "first": {
+          "compact": 11428,
+          "direct": 174626,
+          "groups": 229368,
+          "hand": 43314,
+          "hits": 66714,
+          "screened": 112193,
+          "visits": 420854
+        }
+      },
+      "compact": {
+        "both": {
+          "compact": 824117,
+          "groups": 824117,
+          "hits": 133438,
+          "screened": 680291,
+          "visits": 824117
+        },
+        "first": {
+          "compact": 412408,
+          "groups": 412408,
+          "hits": 66714,
+          "screened": 340557,
+          "visits": 412408
+        }
+      },
+      "direct": {
+        "both": {
+          "direct": 824117,
+          "groups": 824117,
+          "hits": 133438,
+          "screened": 0,
+          "visits": 824117
+        },
+        "first": {
+          "direct": 412408,
+          "groups": 412408,
+          "hits": 66714,
+          "screened": 0,
+          "visits": 412408
+        }
+      },
+      "group_compact": {
+        "both": {
+          "compact": 458568,
+          "groups": 458568,
+          "hits": 133438,
+          "screened": 696300,
+          "visits": 841355
+        },
+        "first": {
+          "compact": 229368,
+          "groups": 229368,
+          "hits": 66714,
+          "screened": 348387,
+          "visits": 420854
+        }
+      },
+      "group_hand": {
+        "both": {
+          "groups": 458568,
+          "hand": 458568,
+          "hits": 133438,
+          "screened": 470339,
+          "visits": 841355
+        },
+        "first": {
+          "groups": 229368,
+          "hand": 229368,
+          "hits": 66714,
+          "screened": 235249,
+          "visits": 420854
+        }
+      },
+      "hand": {
+        "both": {
+          "groups": 824117,
+          "hand": 824117,
+          "hits": 133438,
+          "screened": 474165,
+          "visits": 824117
+        },
+        "first": {
+          "groups": 412408,
+          "hand": 412408,
+          "hits": 66714,
+          "screened": 237317,
+          "visits": 412408
+        }
+      },
+      "learned": {
+        "both": {
+          "both": 18936,
+          "compact": 7568,
+          "direct": 127082,
+          "ends": 265478,
+          "groups": 458568,
+          "hand": 38754,
+          "hits": 133438,
+          "screened": 344012,
+          "visits": 841355,
+          "windows": 750
+        },
+        "first": {
+          "both": 8081,
+          "compact": 3330,
+          "direct": 70669,
+          "ends": 129607,
+          "groups": 229368,
+          "hand": 17326,
+          "hits": 66714,
+          "screened": 166709,
+          "visits": 420854,
+          "windows": 355
+        }
+      },
+      "order": {
+        "both": {
+          "direct": 458568,
+          "groups": 458568,
+          "hits": 133438,
+          "screened": 0,
+          "visits": 841355
+        },
+        "first": {
+          "direct": 229368,
+          "groups": 229368,
+          "hits": 66714,
+          "screened": 0,
+          "visits": 420854
+        }
+      },
+      "size": {
+        "both": {
+          "compact": 84521,
+          "direct": 262631,
+          "groups": 458568,
+          "hand": 111416,
+          "hits": 133438,
+          "screened": 447538,
+          "visits": 841355
+        },
+        "first": {
+          "compact": 42267,
+          "direct": 131331,
+          "groups": 229368,
+          "hand": 55770,
+          "hits": 66714,
+          "screened": 223982,
+          "visits": 420854
+        }
+      }
+    },
+    "transfer": {
+      "blocked": {
+        "both": {
+          "compact": 368266,
+          "direct": 813195,
+          "groups": 1815180,
+          "hand": 633719,
+          "hits": 218764,
+          "screened": 2097729,
+          "visits": 3572665
+        },
+        "first": {
+          "compact": 165627,
+          "direct": 436389,
+          "groups": 907087,
+          "hand": 305071,
+          "hits": 109388,
+          "screened": 1015567,
+          "visits": 1785693
+        }
+      },
+      "compact": {
+        "both": {
+          "compact": 3534616,
+          "groups": 3534616,
+          "hits": 218764,
+          "screened": 3252808,
+          "visits": 3534616
+        },
+        "first": {
+          "compact": 1766868,
+          "groups": 1766868,
+          "hits": 109388,
+          "screened": 1626010,
+          "visits": 1766868
+        }
+      },
+      "direct": {
+        "both": {
+          "direct": 3534616,
+          "groups": 3534616,
+          "hits": 218764,
+          "screened": 0,
+          "visits": 3534616
+        },
+        "first": {
+          "direct": 1766868,
+          "groups": 1766868,
+          "hits": 109388,
+          "screened": 0,
+          "visits": 1766868
+        }
+      },
+      "group_compact": {
+        "both": {
+          "compact": 1815180,
+          "groups": 1815180,
+          "hits": 218764,
+          "screened": 3290920,
+          "visits": 3572665
+        },
+        "first": {
+          "compact": 907087,
+          "groups": 907087,
+          "hits": 109388,
+          "screened": 1644873,
+          "visits": 1785693
+        }
+      },
+      "group_hand": {
+        "both": {
+          "groups": 1815180,
+          "hand": 1815180,
+          "hits": 218764,
+          "screened": 2234135,
+          "visits": 3572665
+        },
+        "first": {
+          "groups": 907087,
+          "hand": 907087,
+          "hits": 109388,
+          "screened": 1116246,
+          "visits": 1785693
+        }
+      },
+      "hand": {
+        "both": {
+          "groups": 3534616,
+          "hand": 3534616,
+          "hits": 218764,
+          "screened": 2221817,
+          "visits": 3534616
+        },
+        "first": {
+          "groups": 1766868,
+          "hand": 1766868,
+          "hits": 109388,
+          "screened": 1110221,
+          "visits": 1766868
+        }
+      },
+      "learned": {
+        "both": {
+          "both": 200502,
+          "compact": 147609,
+          "direct": 188009,
+          "ends": 1024456,
+          "groups": 1815180,
+          "hand": 249196,
+          "hits": 218764,
+          "screened": 2308572,
+          "visits": 3572665,
+          "windows": 5408
+        },
+        "first": {
+          "both": 90323,
+          "compact": 66066,
+          "direct": 102342,
+          "ends": 522739,
+          "groups": 907087,
+          "hand": 123078,
+          "hits": 109388,
+          "screened": 1135519,
+          "visits": 1785693,
+          "windows": 2539
+        }
+      },
+      "order": {
+        "both": {
+          "direct": 1815180,
+          "groups": 1815180,
+          "hits": 218764,
+          "screened": 0,
+          "visits": 3572665
+        },
+        "first": {
+          "direct": 907087,
+          "groups": 907087,
+          "hits": 109388,
+          "screened": 0,
+          "visits": 1785693
+        }
+      },
+      "size": {
+        "both": {
+          "compact": 661875,
+          "direct": 1153305,
+          "groups": 1815180,
+          "hits": 218764,
+          "screened": 2247803,
+          "visits": 3572665
+        },
+        "first": {
+          "compact": 330907,
+          "direct": 576180,
+          "groups": 907087,
+          "hits": 109388,
+          "screened": 1123701,
+          "visits": 1785693
+        }
+      }
+    }
+  },
+  "visits": 39560319
+}

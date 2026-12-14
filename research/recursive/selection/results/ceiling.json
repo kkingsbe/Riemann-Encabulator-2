@@ -1,0 +1,722 @@
+{
+  "cells": {
+    "held_cold_time": {
+      "available": 66714,
+      "best": "direct",
+      "blocked": [],
+      "effects": {
+        "blocked": {
+          "effect": 0.3634278264667969,
+          "interval": [
+            0.35543341516927607,
+            0.3716793696356129
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "compact": {
+          "effect": 0.2863841512568359,
+          "interval": [
+            0.28061677150401726,
+            0.2926184206143848
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "direct": {
+          "effect": 0.1522887702626953,
+          "interval": [
+            0.1454077310907692,
+            0.15919253014595425
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1023
+        },
+        "group_compact": {
+          "effect": 0.28294394503515624,
+          "interval": [
+            0.2774569448286125,
+            0.2889093291288738
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_hand": {
+          "effect": 0.19362490306933594,
+          "interval": [
+            0.1872953063176815,
+            0.20060011175687786
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "hand": {
+          "effect": 0.190023070328125,
+          "interval": [
+            0.18390702621214025,
+            0.19637712259601695
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "order": {
+          "effect": 0.1604235405126953,
+          "interval": [
+            0.15367128232331848,
+            0.16732806227706232
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1023
+        },
+        "size": {
+          "effect": 0.18825267040820312,
+          "interval": [
+            0.1813087999692707,
+            0.1956926254434179
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        }
+      },
+      "solved": 49498
+    },
+    "held_cold_work": {
+      "available": 66714,
+      "best": "hand",
+      "blocked": [],
+      "effects": {
+        "blocked": {
+          "effect": 0.18375678773828125,
+          "interval": [
+            0.17592971436869048,
+            0.19196544653075612
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1023
+        },
+        "compact": {
+          "effect": 0.10453897511914062,
+          "interval": [
+            0.09846161875526925,
+            0.11126407854976432
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1011
+        },
+        "direct": {
+          "effect": 0.14353739053027345,
+          "interval": [
+            0.13796532246073914,
+            0.1496108784448068
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_compact": {
+          "effect": 0.09949391412792968,
+          "interval": [
+            0.09349695725751496,
+            0.10628987152109891
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1007
+        },
+        "group_hand": {
+          "effect": 0.05970010659765625,
+          "interval": [
+            0.053682362201668166,
+            0.06634206975026935
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 812
+        },
+        "hand": {
+          "effect": 0.05553801164941406,
+          "interval": [
+            0.0498492930700386,
+            0.06207538947236113
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 804
+        },
+        "order": {
+          "effect": 0.147988351140625,
+          "interval": [
+            0.14238599952609712,
+            0.15403092408831606
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "size": {
+          "effect": 0.06242040800097656,
+          "interval": [
+            0.056634890874113844,
+            0.06911899748784085
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 881
+        }
+      },
+      "solved": 61131
+    },
+    "held_joint_time": {
+      "available": 133438,
+      "best": "hand",
+      "blocked": [],
+      "effects": {
+        "blocked": {
+          "effect": 0.3097735849970703,
+          "interval": [
+            0.30236876492417336,
+            0.3175081619791297
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "compact": {
+          "effect": 0.19320965990039063,
+          "interval": [
+            0.18541137345196304,
+            0.20170552683215123
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "direct": {
+          "effect": 0.0862762186796875,
+          "interval": [
+            0.07920753928220177,
+            0.09350526365163946
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 906
+        },
+        "group_compact": {
+          "effect": 0.1908250385048828,
+          "interval": [
+            0.1830056183798481,
+            0.1988113994989619
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_hand": {
+          "effect": 0.061835929270507815,
+          "interval": [
+            0.054785768568538666,
+            0.0692270923915769
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 733
+        },
+        "hand": {
+          "effect": 0.05333585518457031,
+          "interval": [
+            0.046247776131439586,
+            0.0608075099859509
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 676
+        },
+        "order": {
+          "effect": 0.09702723367089844,
+          "interval": [
+            0.08983229858552245,
+            0.10438174195488441
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 947
+        },
+        "size": {
+          "effect": 0.07404156196191407,
+          "interval": [
+            0.06574605388305435,
+            0.08259999980575851
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 807
+        }
+      },
+      "solved": 122873
+    },
+    "held_joint_work": {
+      "available": 133438,
+      "best": "hand",
+      "blocked": [
+        "hand",
+        "compact",
+        "size",
+        "group_hand",
+        "group_compact"
+      ],
+      "effects": {
+        "blocked": {
+          "effect": 0.08378514075488282,
+          "interval": [
+            0.0763225221674511,
+            0.09150058626345292
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 809
+        },
+        "compact": {
+          "effect": 0.007741210759765625,
+          "interval": [
+            0.004550891008023453,
+            0.01136264725035326
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 110
+        },
+        "direct": {
+          "effect": 0.10422138508984374,
+          "interval": [
+            0.0984525689836235,
+            0.10984504918100726
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1020
+        },
+        "group_compact": {
+          "effect": 0.00703909589453125,
+          "interval": [
+            0.004057477268538284,
+            0.01047494480542035
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 100
+        },
+        "group_hand": {
+          "effect": 0.005703087559570313,
+          "interval": [
+            0.0033084007525321962,
+            0.008656348610889148
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 102
+        },
+        "hand": {
+          "effect": 0.004152077239257813,
+          "interval": [
+            0.002106930931548691,
+            0.006673308448128953
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 68
+        },
+        "order": {
+          "effect": 0.10951874039746094,
+          "interval": [
+            0.1038100100072773,
+            0.11545016374588304
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1022
+        },
+        "size": {
+          "effect": 0.006287262828125,
+          "interval": [
+            0.0038738292529228208,
+            0.009226199461269421
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 122
+        }
+      },
+      "solved": 132904
+    },
+    "transfer_cold_time": {
+      "available": 109388,
+      "best": "group_compact",
+      "blocked": [],
+      "effects": {
+        "blocked": {
+          "effect": 0.2663937832470703,
+          "interval": [
+            0.2638754986723011,
+            0.2688526056294423
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "compact": {
+          "effect": 0.1587225731542969,
+          "interval": [
+            0.15636635640026625,
+            0.16110684660314678
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "direct": {
+          "effect": 0.2873961103876953,
+          "interval": [
+            0.28502662011665536,
+            0.28968064977765584
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_compact": {
+          "effect": 0.15612948805664062,
+          "interval": [
+            0.15365119774740563,
+            0.15859037524491085
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_hand": {
+          "effect": 0.20521525930566406,
+          "interval": [
+            0.2026992911551655,
+            0.20788964290407527
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "hand": {
+          "effect": 0.2031790226171875,
+          "interval": [
+            0.20079474916675147,
+            0.20567524524565325
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "order": {
+          "effect": 0.28878823139453125,
+          "interval": [
+            0.2864029255362511,
+            0.29116991084201627
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "size": {
+          "effect": 0.18443733379003907,
+          "interval": [
+            0.18195355194362411,
+            0.1870361360596081
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        }
+      },
+      "solved": 71817
+    },
+    "transfer_cold_work": {
+      "available": 109388,
+      "best": "group_compact",
+      "blocked": [
+        "compact",
+        "group_compact"
+      ],
+      "effects": {
+        "blocked": {
+          "effect": 0.13439162234277344,
+          "interval": [
+            0.1299765517954296,
+            0.1389669215341858
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "compact": {
+          "effect": 0.013954454735351562,
+          "interval": [
+            0.012986203389281463,
+            0.014965823503878803
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 896
+        },
+        "direct": {
+          "effect": 0.26948969413867185,
+          "interval": [
+            0.26721684068557167,
+            0.27196720364988247
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_compact": {
+          "effect": 0.008876329712890626,
+          "interval": [
+            0.008009625621138002,
+            0.009820428335252008
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 714
+        },
+        "group_hand": {
+          "effect": 0.12492935504492188,
+          "interval": [
+            0.12315413940865211,
+            0.12679599355826912
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "hand": {
+          "effect": 0.12349567817285156,
+          "interval": [
+            0.12174461524478379,
+            0.1253618134580781
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "order": {
+          "effect": 0.2709192154189453,
+          "interval": [
+            0.26864948514760817,
+            0.27329673928432774
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "size": {
+          "effect": 0.10372755984277343,
+          "interval": [
+            0.10204792266151047,
+            0.10546540119113328
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        }
+      },
+      "solved": 107252
+    },
+    "transfer_joint_time": {
+      "available": 218764,
+      "best": "group_compact",
+      "blocked": [],
+      "effects": {
+        "blocked": {
+          "effect": 0.24336768615429688,
+          "interval": [
+            0.24121220850825692,
+            0.24545028930474094
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "compact": {
+          "effect": 0.03465342418457031,
+          "interval": [
+            0.031942143529129795,
+            0.037429632607616524
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1009
+        },
+        "direct": {
+          "effect": 0.27626745347753906,
+          "interval": [
+            0.27502246532667163,
+            0.2775623086439072
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_compact": {
+          "effect": 0.03149725730371094,
+          "interval": [
+            0.028745982387488555,
+            0.03450956627742708
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 987
+        },
+        "group_hand": {
+          "effect": 0.14633269614160158,
+          "interval": [
+            0.14422970548612976,
+            0.1486021747931168
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "hand": {
+          "effect": 0.14291680516308594,
+          "interval": [
+            0.14084070000055884,
+            0.14506524266364249
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "order": {
+          "effect": 0.27823927862109377,
+          "interval": [
+            0.2769780585435131,
+            0.2795685496463978
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "size": {
+          "effect": 0.12009433176074219,
+          "interval": [
+            0.11809562113626328,
+            0.12221822616075134
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        }
+      },
+      "solved": 203605
+    },
+    "transfer_joint_work": {
+      "available": 218764,
+      "best": "compact",
+      "blocked": [
+        "compact",
+        "group_compact"
+      ],
+      "effects": {
+        "blocked": {
+          "effect": 0.06941281580761718,
+          "interval": [
+            0.06380991589558602,
+            0.07541505527889872
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 882
+        },
+        "compact": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 0
+        },
+        "direct": {
+          "effect": 0.2613115027109375,
+          "interval": [
+            0.26037051429645536,
+            0.2622448219672737
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "group_compact": {
+          "effect": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "passed": false,
+          "wins": 0
+        },
+        "group_hand": {
+          "effect": 0.06264752330761719,
+          "interval": [
+            0.061440703235660935,
+            0.06380044656877293
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "hand": {
+          "effect": 0.059437333805664065,
+          "interval": [
+            0.058294925315425114,
+            0.06056388777904587
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "order": {
+          "effect": 0.26296750336621094,
+          "interval": [
+            0.2619810681062954,
+            0.26396068820026053
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        },
+        "size": {
+          "effect": 0.0432097739140625,
+          "interval": [
+            0.04214555373064842,
+            0.04427919508086094
+          ],
+          "losses": 0,
+          "passed": true,
+          "wins": 1024
+        }
+      },
+      "solved": 218764
+    }
+  },
+  "comparisons": 64,
+  "impossible": 9
+}

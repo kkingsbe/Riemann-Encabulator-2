@@ -1,0 +1,12 @@
+{
+  "held": {
+    "encountered": 171,
+    "offered": 644,
+    "runs_with_opportunity": 25
+  },
+  "transfer": {
+    "encountered": 423,
+    "offered": 1482,
+    "runs_with_opportunity": 43
+  }
+}
