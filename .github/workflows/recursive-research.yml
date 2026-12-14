@@ -210,3 +210,9 @@ jobs:
           python -m research.recursive.persistent.observables.audit
           python -m research.recursive.persistent.observables.reenter
           python -m research.recursive.persistent.observables.stress
+      - name: Closed Loop 7E causal discovery and independent proof audit
+        run: |
+          python -m unittest -v research.recursive.persistent.envelopes.test_envelopes
+          python -m research.recursive.persistent.envelopes.study replay --workers 2
+          python -m research.recursive.persistent.envelopes.audit --workers 2
+          python -m research.recursive.persistent.envelopes.stress --workers 2

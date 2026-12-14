@@ -12,8 +12,8 @@ Work on one blocker at a time in the order below. The numbers follow the origina
 | Order | Blocker | Evidence entering Closed Loop 7 | Status |
 | --- | --- | --- | --- |
 | 1 | Researcher-defined mathematical language | [Loop 4](persistent/reductions/README.md) synthesized 16 operations inside a supplied formula template. | **Cleared under the stated bounded exit test.** [Loop 7D](persistent/observables/README.md) demonstrated repeated useful language extension. |
-| 2 | Discoveries seldom improve discovery itself | [Loop 3](loop3/README.md) reused earlier strategies. Both tested withdrawals failed to hurt the final score. | Next. The procedure for inventing coordinates remains supplied. |
-| 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | Open |
+| 2 | Discoveries seldom improve discovery itself | [Loop 3](loop3/README.md) reused earlier strategies. Both tested withdrawals failed to hurt the final score. | **Cleared under the stated bounded exit test.** [Loop 7E](persistent/envelopes/README.md) measured two successive improvements to proposal generation. |
+| 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | Next. Loop 7E reused necessary conditions under stronger restrictions. |
 | 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | Open |
 | 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | Open |
 | 6 | Narrow mathematical environments | The main test beds have been cellular automata and polynomial first integrals. Both have reached ceilings on earlier tasks. | Open |
@@ -50,9 +50,22 @@ This clears the ability to invent and use useful mathematical language within th
 
 ### 2. Discoveries seldom improve discovery itself
 
-**Build next.** Make proposal generation, search order or proof construction something the engine can describe and improve. Evaluate the cost and quality of the new discoveries produced by each version.
+**Build.** Make proposal generation, search order or proof construction something the engine can describe and improve. Evaluate the cost and quality of the new discoveries produced by each version.
 
 **Exit test.** With the interpreter and budget fixed, establish A → B → C. Removing A must materially impair discovery of B. Removing B must impair discovery of C. Regenerate descendants from the same seeds after each withdrawal, allow rediscovery and verify restoration. Compare against the strongest fixed search, a flat search and a direct implementation. A long dependency chain alone is insufficient.
+
+**Exit audit, 14 December 2026.** [Loop 7E](persistent/envelopes/README.md) passed its [frozen test](persistent/envelopes/PROTOCOL.md) on two families of integer sets avoiding patterns. Every table of verified conditional bounds is executable as a new move generator for discovering more such tables. The same interpreter ran throughout. The [example](persistent/envelopes/THEOREM.md) shows how one proposed move changed.
+
+| Requirement | Assessment evidence |
+| --- | --- |
+| A improves discovery of B | With a 230,000-unit budget, 56 of 64 runs completed B. The cheapest route after withdrawing A completed three. Mean paired saving was 30.88%. |
+| B improves discovery of C | With 560,000 units, 58 completed C. Removing B left 35. Mean paired saving was 21.30%. |
+| Rebuild, permit rediscovery and restore | [All 128 interventions](persistent/envelopes/results/audit.json) reproduced the original descendants after restoration and again after full rediscovery. Partial recovery and immediate continuation competed on every theory. |
+| Isolate the change to search | [Disabling only proposal changes](persistent/envelopes/results/stress.json) while retaining proofs for checking cost more in every assessment run at both links. |
+| Compare fixed, flat and direct | [All arms](persistent/envelopes/results/assessment/summary.json) proved the same answers. Full saved 10.92% and 17.07% at B and C against the best fixed or reduced policy, including a free progression program. Across training and use it saved 40.49% against flat and 4.36% against a direct implementation that also uses the discoveries. |
+| Give C to a fresh solver | C saved 7.62% relative to B on new restricted questions. One theory favored B. At longer horizons the saving fell to 5.39%, with nine non-wins. |
+
+This establishes bounded causal improvement of a supplied kind of proof search. The horizons, rule format and decomposition are human choices. Both workloads preserve the old restrictions. Learning C also costs more than a single fresh batch saves. The next two blockers remain consequential.
 
 ### 3. Limited generalization
 
@@ -82,4 +95,4 @@ This clears the ability to invent and use useful mathematical language within th
 
 A credible bounded result needs two causal improvements in succession, independent verification, matched compute, fresh transfer and reproducible removal and restoration. Then run longer without human edits and measure whether improvement continues, plateaus or reverses. No finite run establishes indefinite progress.
 
-Keep Study 9 and the reserved assessment templates on hold until the discovery test has credible room to succeed. The earlier solver studies remain controls. Updates to this document should link to the protocol, proof or audit, strongest counterexample and remaining limitation for each attempted milestone.
+Keep the reserved assessment templates sealed. Loop 7E supplies the bounded discovery test. The wider Study 9 experiment still calls for independent cross-structure replication and a conventional optimizer. The earlier solver studies remain controls. Updates to this document should link to the protocol, proof or audit, strongest counterexample and remaining limitation for each attempted milestone.

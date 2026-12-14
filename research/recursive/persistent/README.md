@@ -1,6 +1,8 @@
 # Persistent recursive engine
 
-Start with [observable discovery](observables/README.md) for a system that infers new coordinates and their operators, verifies exact polynomial identities, persists its discoveries and reuses the resulting language on new equations. [The example](observables/THEOREM.md) includes the final scalar system re-entering the same search. [Loop 7C](insertion/README.md) records the preceding feasibility screen on program insertions.
+Start with [Closed Loop 7E](envelopes/README.md) for verified proposal rules that improve discovery of further rules in the same proof search. Its [example](envelopes/THEOREM.md) links the saved checkpoints, intervention costs and transfer argument.
+
+[Observable discovery](observables/README.md) infers new coordinates and their operators, verifies exact polynomial identities, persists its discoveries and reuses the resulting language on new equations. [The example](observables/THEOREM.md) includes the final scalar system re-entering the same search. [Loop 7C](insertion/README.md) records the preceding feasibility screen on program insertions.
 
 The [downstream credit experiment](credit/README.md) adds matched descendants, an option to abstain and a selector that learns from paired outcomes. It reuses the instruction language, deployment format and replay journal. A separate journal preserves the original Loop 7 experiment. [The comparison](credit/PROTOCOL.md) specifies what earns credit and when to open assessment.
 

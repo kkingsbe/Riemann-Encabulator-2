@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-14 December 2026, updated after Closed Loop 7D
+14 December 2026, updated after Closed Loop 7E
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -14,7 +14,7 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 ## Current decision
 
-See the [six blockers and their exit tests](BLOCKERS.md). Blocker 1 passed its bounded exit test in Closed Loop 7D. A language extension helped the solver prove new invariants in structured polynomial systems. The next question is whether a discovery can improve the procedure that invents such extensions.
+See the [six blockers and their exit tests](BLOCKERS.md). Blockers 1 and 2 have passed their bounded tests in different environments. Loop 7D learned useful mathematical representations. Loop 7E showed two causal improvements to proof search. We still need to show that a learned procedure helps beyond the structure that produced it.
 
 [Study 7](scaling/README.md) established the benchmark without meeting its scaling criterion. [Study 8](library/README.md) completed the library and intervention. Growth helped the original bank, but removing the selected tool improved the useful-run rate. Two gate substitutions could reach none of the 28 transfer pairs even after relaxing intermediate verification. The [general proof from run 0](library/THEOREM.md) is a separate mathematical result.
 
@@ -62,9 +62,9 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 7D](persistent/observables/README.md) gave the engine polynomial maps and differential equations. It inferred new coordinates from the equations, derived action laws in those coordinates and repeated the process. On fresh assessment it proved 72 of 72 invariants against one for three direct searches combined. Removing either learned level stopped all 24 coupled solves under the original cap. A specialist supplied with the latent structure matched the full coverage more cheaply. [The proof](persistent/observables/THEOREM.md) gives an example of reuse in the same interpreter.
 
-**Hold Study 9.** We still need two successive improvements caused by learned methods under matched compute.
+[Closed Loop 7E](persistent/envelopes/README.md) learned conditional move rules that improve discovery of the next such rules. In 64 paired assessment runs, removing A reduced on-budget discoveries of B from 56 to three. Removing B reduced discoveries of C from 58 to 35. C saved 7.62% over B on fresh questions. The effect weakened at longer horizons. The full Study 9 comparison with a conventional optimizer and independent cross-structure replication remains open.
 
-**Next priority is blocker 2.** The current seed proposal and residual selection methods are still fixed. Find a workload where different invention procedures have measurable headroom. Make their outputs available to the same procedure search. Require two successive gains in discovery after accounting for costs, causal withdrawals and restoration. The [blocker register](BLOCKERS.md) records the exit criteria.
+**Next priority is blocker 3.** Separate theorems from the conditions under which they were learned. Test a frozen method on new structures where some old restrictions have been removed or replaced. Require it to prove applicability or abstain, and test another family independently. Preserve the reserved polynomial bank. The [blocker register](BLOCKERS.md) records the exit criteria.
 
 **Later, test transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
 
