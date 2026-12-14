@@ -151,3 +151,10 @@ jobs:
           python -m research.recursive.operations.cascade library
           python -m research.recursive.operations.cascade census
           python -m research.recursive.operations.cover
+      - name: Closed-loop feasibility, polynomial identities and selector bounds
+        run: |
+          python -m unittest -v research.recursive.loop.test_gate research.recursive.integrals.test_integrals
+          python -m research.recursive.loop_review.check
+          python -m research.recursive.integrals.run replay
+          python -m research.recursive.integrals.audit
+          python -m research.recursive.integrals.bound

@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8H-C
+13 December 2026, updated after the first closed-loop feasibility pilot
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -38,7 +38,17 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8H-C](operations/README.md) compiled earlier proof obligations into checks on four-map chains. Partial composition reaches 36 → 200 and 72 → 200, two family relations beyond strict composition at every depth on the 7,025-map bank. Direct construction also reaches both. The empirical search selected the same program. Withdrawing its proof activated a fixed order that solved 384 transfer assignments against 338 for the learned program. Restoration reproduced the original trace. Only three of 217 transfer tasks had solutions. A [separate census and proof](operations/THEOREM.md) found 398 distinct target statements and a minimum library of 30 saved three-map results for reconstructing them with one ordinary join.
 
-**Hold Study 9.** A verified result now enables a new family relation through reuse. We still need a discovered method whose use measurably improves the next discovery.
+The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit its own results as inputs to the next search. An [independent review](loop_review/README.md) found that only 14 source families could supply the 16 disjoint slots required by the two later development and calibration stages at the pilot widths. The best fixed order saves just 0.27% over greedy at five leaves.
+
+[Closed loop 1](integrals/README.md) moved the feasibility test to polynomial first integrals. A registry can now combine earlier term selectors in the same language. On 200 public systems, 170 had verified solutions. A fixed rule solved all 170 within budget. None of 446 possible chains cleared both links. A [finite proof](integrals/THEOREM.md) shows that even unrestricted expression depth gives at most 0.00% savings on development group two and 3.73% on group three, below the required 5%. The experiment stopped before fitting. Four assessment templates remain reserved.
+
+**Hold Study 9.** We have reusable results and a common language. We still need a discovered method whose use measurably improves the next discovery.
+
+**Next priority is a second closed-loop feasibility test.** Let operations inspect the coefficient equations of each field. For example, a two-term row fixes the ratio of two unknowns. A chain of such equalities can expose a contradiction or replace several unknowns with one. Test the cost of obtaining and composing those deductions against sparse elimination, forced-zero removal, the fixed term selector and a conventional implementation of the same ratio rule. Include public problems with genuinely three-variable integrals. Screen for additional conserved quantities introduced by the generator.
+
+Before fitting, require room for a useful successor on both development and calibration at each link. Include synthesis, verification and all expanded calls. Only then run three rounds from one frozen interpreter, rebuild downstream searches after withdrawing each parent, restore them and check the final method in a fresh solver. Keep the original assessment reserve sealed until that decision.
+
+### Deferred studies
 
 **Study 8I should test whether a solver can use earlier proofs to replace expensive steps in compact screening.** Let it synthesize a cheaper order of checks from development traces, reuse intermediate word sets and stop building tables once a failure is proved. Compare with compact, the fixed bounded path rule, the smaller 8H rule and the strongest fixed ordering on development data. Remove and restore the earlier proof information to isolate its contribution.
 
@@ -139,4 +149,4 @@ Claim bounded recursive mathematical self-improvement only if two successive mac
 
 **During evaluation**, keep the verifier, scoring rule, budget enforcement and hidden tests outside the editable system. Resample whole paired runs. Report exact successes, elapsed time, CPU cost and failed comparisons. Preserve seeds, source hashes, checkpoints and witnesses in a replayable archive.
 
-**Beyond Study 9**, test longer chains and a second mathematical domain, such as polynomial first integrals. Measure whether each additional cycle produces more verified capability per unit of compute. Reserve claims of acceleration for a replicated increase in that rate.
+**Beyond Study 9**, test longer chains and transfer between mathematical domains. Measure whether each additional cycle produces more verified capability per unit of compute. Reserve claims of acceleration for a replicated increase in that rate.

@@ -1,0 +1,208 @@
+{
+  "counts": {
+    "constructed": 160,
+    "extra_solves": 47720,
+    "face_without_fallback": 162,
+    "full_no": 90,
+    "full_yes": 510,
+    "known": 50,
+    "perturbed_quadratics": 10,
+    "quadratics": 50,
+    "restricted_no": 57722,
+    "restricted_yes": 25878
+  },
+  "panels": {
+    "check2": {
+      "best_mask": "18014981987243007",
+      "best_solves": 34,
+      "best_work": 152536,
+      "degree": 5,
+      "fixed": {
+        "sensitivity": [
+          16,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 168863
+      },
+      "masks": 334,
+      "maximum_nodes": 13,
+      "table": "571578ba50970f4ec5e5bb5ae88f5eebd0daec31d81742c38a687fb9fccd2a91",
+      "useful": 2
+    },
+    "check3": {
+      "best_mask": "4835705638345296975762431",
+      "best_solves": 34,
+      "best_work": 354606,
+      "degree": 6,
+      "fixed": {
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 396394
+      },
+      "masks": 662,
+      "maximum_nodes": 17,
+      "table": "1d536f79b1eebc364f697a6479caba318f795128f6e1d76316ebc9aaebbf3d67",
+      "useful": 3
+    },
+    "dev1": {
+      "best_mask": "8598847999",
+      "best_solves": 26,
+      "best_work": 68459,
+      "degree": 4,
+      "fixed": {
+        "sensitivity": [
+          8,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 70033
+      },
+      "masks": 98,
+      "maximum_nodes": 11,
+      "table": "747a2e40fb9fb776c33c3d7d34651fff83474295d3dbc7e9602cb73e7e994e18",
+      "useful": 0
+    },
+    "dev2": {
+      "best_mask": "34676397079248895",
+      "best_solves": 34,
+      "best_work": 179085,
+      "degree": 5,
+      "fixed": {
+        "sensitivity": [
+          16,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 179085
+      },
+      "masks": 334,
+      "maximum_nodes": 13,
+      "table": "571578ba50970f4ec5e5bb5ae88f5eebd0daec31d81742c38a687fb9fccd2a91",
+      "useful": 0
+    },
+    "dev3": {
+      "best_mask": "9308236246937096123056639",
+      "best_solves": 34,
+      "best_work": 229798,
+      "degree": 6,
+      "fixed": {
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 238697
+      },
+      "masks": 662,
+      "maximum_nodes": 17,
+      "table": "1d536f79b1eebc364f697a6479caba318f795128f6e1d76316ebc9aaebbf3d67",
+      "useful": 0
+    }
+  },
+  "shared": {
+    "2": 0,
+    "3": 0
+  },
+  "shared_without": {
+    "2": 0,
+    "3": 0
+  },
+  "source": "244ae1a2ec10992d51849e1e7afe5ff646bbacf799302d7c17fdc389f1e3edfa",
+  "summary": "24fbddd464c442b4e412d29ddb075685663c49bfc0e40191851275ae2e38a541",
+  "without_quadratic_templates": {
+    "check2": {
+      "best_mask": "18014981987243007",
+      "best_solves": 24,
+      "best_work": 129072,
+      "degree": 5,
+      "fixed": {
+        "sensitivity": [
+          16,
+          24,
+          24
+        ],
+        "solves": 24,
+        "work": 135786
+      },
+      "masks": 334,
+      "useful": 0
+    },
+    "check3": {
+      "best_mask": "9308236264952053625765887",
+      "best_solves": 24,
+      "best_work": 330566,
+      "degree": 6,
+      "fixed": {
+        "sensitivity": [
+          24,
+          24,
+          24
+        ],
+        "solves": 24,
+        "work": 349936
+      },
+      "masks": 662,
+      "useful": 1
+    },
+    "dev1": {
+      "best_mask": "16542318591",
+      "best_solves": 24,
+      "best_work": 52280,
+      "degree": 4,
+      "fixed": {
+        "sensitivity": [
+          8,
+          24,
+          24
+        ],
+        "solves": 24,
+        "work": 52280
+      },
+      "masks": 98,
+      "useful": 0
+    },
+    "dev2": {
+      "best_mask": "34676397079248895",
+      "best_solves": 24,
+      "best_work": 142704,
+      "degree": 5,
+      "fixed": {
+        "sensitivity": [
+          16,
+          24,
+          24
+        ],
+        "solves": 24,
+        "work": 142704
+      },
+      "masks": 334,
+      "useful": 0
+    },
+    "dev3": {
+      "best_mask": "9308236260466895940726271",
+      "best_solves": 24,
+      "best_work": 188072,
+      "degree": 6,
+      "fixed": {
+        "sensitivity": [
+          24,
+          24,
+          24
+        ],
+        "solves": 24,
+        "work": 192464
+      },
+      "masks": 662,
+      "useful": 0
+    }
+  }
+}

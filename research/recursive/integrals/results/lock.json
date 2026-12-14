@@ -1,0 +1,23 @@
+{
+  "distinct": 380,
+  "expressions": 5586,
+  "layout": "74ee7c0b8254639ba35b53e307396dcd671a7e1ce75da75e45e958b498046372",
+  "limits": {
+    "effect_percent": 5,
+    "positive": 30,
+    "probability_points": 5,
+    "sweeps": 100,
+    "templates": 4
+  },
+  "registry": "be437604146d01b7b3d23df948972538a438ba344898787f942a1fac4e99b248",
+  "sources": {
+    "PROTOCOL.md": "e5d34314d348fd29b9ede655d6127db40b7e6eb254a50b5990addc4e9a7a413b",
+    "__init__.py": "771a58ae61f1696a6297871a9ec9b0d45b4ab3263db083b118aea7f6d95e6eb3",
+    "fields.py": "6c3d8d294de2eb4b2669849bdf7f6a7885d8fba2cce195e1b6ac6e7e8e1e9411",
+    "gate.py": "c2563152af7ec9dde655be66666158eeab45c8ccfd65d2970211f01b04f64323",
+    "language.py": "dbfbd3bffe8ab1bd1df69fa2a0d8bf7549efd8f02b01aadfbaa58340a6344f84",
+    "panel.py": "d69894c44a94f6258b5b9be0ac9e78f83acdb5462e3bc6667ecc3b400d37056a",
+    "run.py": "0c03876cb0b514c4ba5d287a7a333e26182bbe8551dda94195836f8762f207e3",
+    "solver.py": "88847b66d8bb576576ef34a6e97646c08113298cbf82d56f8bdb2caf086a8a33"
+  }
+}

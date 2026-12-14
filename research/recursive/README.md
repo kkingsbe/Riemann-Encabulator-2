@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Closed loop 1 · Polynomial first integrals](integrals/README.md)** tested whether three generations of methods could improve on a fixed solver. The public pilot found 170 solvable systems among 200 and a fixed method that solved every available case within budget. None of the 446 candidate chains met the improvement criteria. An [unlimited-depth calculation](integrals/THEOREM.md) shows why longer combinations of the same six term selectors cannot fix the two failed links. The pilot stopped before training and the assessment families remain reserved.
+
 **[Study 8H-C · Compiling a verified operation](operations/README.md)** reached two family relations beyond strict composition at any depth on the same bank. A [complete target census](operations/THEOREM.md) found 398 distinct maps and proved that 30 saved results suffice to reconstruct them in one more join each. The empirical search picked the same checks as the certified search. A fixed order solved all 384 attainable transfer assignments, ahead of the learned program's 338.
 
 **[Study 8H-B · Which intermediate checks can wait?](conjectures/README.md)** used counterexamples and a graph proof to refine conjectures about a three-map construction. The selected checks retained all 1,754 valid held-out paths, including 390 blocked by strict admission. The empirical selector chose the same program and a fixed ordering solved 47 more budgeted tasks overall. A [general proof](conjectures/THEOREM.md) explains why deferring these checks can recover a width without discovering a new pair of symmetry families.

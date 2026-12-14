@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "constructed": 160,
+    "full_no": 90,
+    "full_yes": 510,
+    "known": 50,
+    "restricted_no": 25272,
+    "restricted_yes": 10608
+  },
+  "fields": 200,
+  "modular_nullities": {
+    "0": 30,
+    "1": 120,
+    "2": 6,
+    "3": 28,
+    "4": 16
+  },
+  "prime": 1000003,
+  "source": "63a8e7a4d80b41dc6988aa458f10e08370a723e69526fd40421f246c87cc0160",
+  "summary": "24fbddd464c442b4e412d29ddb075685663c49bfc0e40191851275ae2e38a541"
+}

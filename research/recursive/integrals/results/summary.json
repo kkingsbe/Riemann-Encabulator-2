@@ -1,0 +1,770 @@
+{
+  "chains": {
+    "A_to_B": 146,
+    "A_to_B_to_C": 446,
+    "both": 0,
+    "qualified": 0,
+    "useful_B": 0,
+    "useful_C": 0
+  },
+  "draw": {
+    "lock": "fda94faeaaed8742312df28ae81c9e0b9a52dc59a3c04ea9d2ba53d9752baaab",
+    "public_seed": "a2f65529a115773919b2785529a9df27"
+  },
+  "economy": {
+    "benchmark_at_cap": 39639400,
+    "cheapest": {
+      "break_even": 156.42748838346785,
+      "costs": {
+        "full": 783228,
+        "registration": 9981,
+        "restricted": 3159859,
+        "selectors": 523800
+      },
+      "execution": 367771,
+      "keys": [
+        "e5efe5611289ddb35fb0c9a46474ed39646673c1473852ae5ee261fd44557c44",
+        "5cd426c206b1f07f9ad14b281458e74afc5f643204176948ed272bb02f7513a4",
+        "4fc2805072c0f5daf77c3b93b226489eb27bf82761d3683f554dc382dd973c9b"
+      ],
+      "load": 556,
+      "programs": [
+        "(low or axis)",
+        "(top or (low or axis))",
+        "(face and (top or (low or axis)))"
+      ],
+      "synthesis": 4476868,
+      "total": 41254524
+    },
+    "fixed_at_cap": 39639400,
+    "minimum_synthesis": 3539733,
+    "payers": 0
+  },
+  "evidence": "4d18757cd36242106807080a6fc81c986655992b0924112c962aecb8ab957561",
+  "gates": {
+    "discovery": false,
+    "linked": false,
+    "opportunity": false,
+    "payback": false,
+    "reach": true,
+    "same_lineage": false,
+    "unsaturated": true
+  },
+  "groups": {
+    "check2": {
+      "benchmark": {
+        "sensitivity": [
+          16,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 168863
+      },
+      "controls": {
+        "axis": {
+          "sensitivity": [
+            18,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 343007
+        },
+        "dense": {
+          "sensitivity": [
+            0,
+            0,
+            0
+          ],
+          "solves": 0,
+          "work": 2965949
+        },
+        "even": {
+          "sensitivity": [
+            0,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 403976
+        },
+        "face": {
+          "sensitivity": [
+            16,
+            34,
+            34
+          ],
+          "solves": 34,
+          "work": 168863
+        },
+        "low": {
+          "sensitivity": [
+            18,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 337819
+        },
+        "peel": {
+          "sensitivity": [
+            8,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 355374
+        },
+        "sparse": {
+          "sensitivity": [
+            10,
+            18,
+            18
+          ],
+          "solves": 18,
+          "work": 651585
+        },
+        "top": {
+          "sensitivity": [
+            8,
+            25,
+            26
+          ],
+          "solves": 25,
+          "work": 385960
+        },
+        "unit": {
+          "sensitivity": [
+            0,
+            8,
+            26
+          ],
+          "solves": 8,
+          "work": 436148
+        }
+      },
+      "distinct": 131,
+      "evidence_probes": 7120,
+      "execution_headroom": 0.09668784754505133,
+      "expressions": 396,
+      "families": {
+        "check2-0": 10,
+        "check2-1": 8,
+        "check2-2": 8,
+        "check2-3": 8
+      },
+      "fields": 40,
+      "greedy": {
+        "program": "face",
+        "sensitivity": [
+          16,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 168863
+      },
+      "optimum": {
+        "program": "(face and (even or axis))",
+        "sensitivity": [
+          26,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 152536
+      },
+      "oracle": {
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 112598
+      },
+      "positives": 34,
+      "reach": true,
+      "saturated": false,
+      "strongest_fixed": "face",
+      "useful": 4
+    },
+    "check3": {
+      "benchmark": {
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 396394
+      },
+      "controls": {
+        "axis": {
+          "sensitivity": [
+            26,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 1120574
+        },
+        "dense": {
+          "sensitivity": [
+            0,
+            0,
+            0
+          ],
+          "solves": 0,
+          "work": 10370542
+        },
+        "even": {
+          "sensitivity": [
+            16,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 1260098
+        },
+        "face": {
+          "sensitivity": [
+            34,
+            34,
+            34
+          ],
+          "solves": 34,
+          "work": 396394
+        },
+        "low": {
+          "sensitivity": [
+            18,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 1136738
+        },
+        "peel": {
+          "sensitivity": [
+            26,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 1138762
+        },
+        "sparse": {
+          "sensitivity": [
+            10,
+            10,
+            18
+          ],
+          "solves": 10,
+          "work": 2274938
+        },
+        "top": {
+          "sensitivity": [
+            16,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 1203442
+        },
+        "unit": {
+          "sensitivity": [
+            8,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 1271469
+        }
+      },
+      "distinct": 380,
+      "evidence_probes": 9160,
+      "execution_headroom": 0.10542036458674953,
+      "expressions": 5586,
+      "families": {
+        "check3-0": 10,
+        "check3-1": 8,
+        "check3-2": 8,
+        "check3-3": 8
+      },
+      "fields": 40,
+      "greedy": {
+        "program": "face",
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 396394
+      },
+      "optimum": {
+        "program": "((low and even) or axis)",
+        "sensitivity": [
+          26,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 354606
+      },
+      "oracle": {
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 287826
+      },
+      "positives": 34,
+      "reach": true,
+      "saturated": false,
+      "strongest_fixed": "face",
+      "useful": 3
+    },
+    "dev1": {
+      "benchmark": {
+        "sensitivity": [
+          8,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 70033
+      },
+      "controls": {
+        "axis": {
+          "sensitivity": [
+            10,
+            18,
+            34
+          ],
+          "solves": 18,
+          "work": 85126
+        },
+        "dense": {
+          "sensitivity": [
+            0,
+            0,
+            0
+          ],
+          "solves": 0,
+          "work": 895001
+        },
+        "even": {
+          "sensitivity": [
+            0,
+            8,
+            34
+          ],
+          "solves": 8,
+          "work": 126885
+        },
+        "face": {
+          "sensitivity": [
+            8,
+            34,
+            34
+          ],
+          "solves": 34,
+          "work": 70033
+        },
+        "low": {
+          "sensitivity": [
+            3,
+            18,
+            34
+          ],
+          "solves": 18,
+          "work": 87012
+        },
+        "peel": {
+          "sensitivity": [
+            0,
+            26,
+            34
+          ],
+          "solves": 26,
+          "work": 85893
+        },
+        "sparse": {
+          "sensitivity": [
+            0,
+            10,
+            25
+          ],
+          "solves": 10,
+          "work": 195848
+        },
+        "top": {
+          "sensitivity": [
+            0,
+            8,
+            26
+          ],
+          "solves": 8,
+          "work": 142030
+        },
+        "unit": {
+          "sensitivity": [
+            0,
+            16,
+            23
+          ],
+          "solves": 16,
+          "work": 153990
+        }
+      },
+      "distinct": 34,
+      "evidence_probes": 3320,
+      "execution_headroom": 0.01851984064655232,
+      "expressions": 36,
+      "families": {
+        "dev1-0": 10,
+        "dev1-1": 8,
+        "dev1-2": 8,
+        "dev1-3": 8
+      },
+      "fields": 40,
+      "greedy": {
+        "program": "face",
+        "sensitivity": [
+          8,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 70033
+      },
+      "optimum": {
+        "program": "(low or axis)",
+        "sensitivity": [
+          10,
+          26,
+          34
+        ],
+        "solves": 26,
+        "work": 68736
+      },
+      "oracle": {
+        "sensitivity": [
+          26,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 45455
+      },
+      "positives": 34,
+      "reach": true,
+      "saturated": false,
+      "strongest_fixed": "face",
+      "useful": 0
+    },
+    "dev2": {
+      "benchmark": {
+        "sensitivity": [
+          16,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 179085
+      },
+      "controls": {
+        "axis": {
+          "sensitivity": [
+            18,
+            26,
+            34
+          ],
+          "solves": 26,
+          "work": 215629
+        },
+        "dense": {
+          "sensitivity": [
+            0,
+            0,
+            0
+          ],
+          "solves": 0,
+          "work": 3299036
+        },
+        "even": {
+          "sensitivity": [
+            0,
+            25,
+            34
+          ],
+          "solves": 25,
+          "work": 292186
+        },
+        "face": {
+          "sensitivity": [
+            16,
+            34,
+            34
+          ],
+          "solves": 34,
+          "work": 179085
+        },
+        "low": {
+          "sensitivity": [
+            18,
+            26,
+            34
+          ],
+          "solves": 26,
+          "work": 210030
+        },
+        "peel": {
+          "sensitivity": [
+            8,
+            26,
+            34
+          ],
+          "solves": 26,
+          "work": 229922
+        },
+        "sparse": {
+          "sensitivity": [
+            10,
+            10,
+            11
+          ],
+          "solves": 10,
+          "work": 783405
+        },
+        "top": {
+          "sensitivity": [
+            8,
+            24,
+            27
+          ],
+          "solves": 24,
+          "work": 282033
+        },
+        "unit": {
+          "sensitivity": [
+            0,
+            8,
+            34
+          ],
+          "solves": 8,
+          "work": 313242
+        }
+      },
+      "distinct": 131,
+      "evidence_probes": 7120,
+      "execution_headroom": 0.0,
+      "expressions": 396,
+      "families": {
+        "dev2-0": 10,
+        "dev2-1": 8,
+        "dev2-2": 8,
+        "dev2-3": 8
+      },
+      "fields": 40,
+      "greedy": {
+        "program": "face",
+        "sensitivity": [
+          16,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 179085
+      },
+      "optimum": {
+        "program": "face",
+        "sensitivity": [
+          16,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 179085
+      },
+      "oracle": {
+        "sensitivity": [
+          27,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 134733
+      },
+      "positives": 34,
+      "reach": true,
+      "saturated": false,
+      "strongest_fixed": "face",
+      "useful": 0
+    },
+    "dev3": {
+      "benchmark": {
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 238697
+      },
+      "controls": {
+        "axis": {
+          "sensitivity": [
+            18,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 448705
+        },
+        "dense": {
+          "sensitivity": [
+            0,
+            0,
+            0
+          ],
+          "solves": 0,
+          "work": 8858522
+        },
+        "even": {
+          "sensitivity": [
+            16,
+            26,
+            34
+          ],
+          "solves": 26,
+          "work": 485478
+        },
+        "face": {
+          "sensitivity": [
+            34,
+            34,
+            34
+          ],
+          "solves": 34,
+          "work": 238697
+        },
+        "low": {
+          "sensitivity": [
+            18,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 465743
+        },
+        "peel": {
+          "sensitivity": [
+            26,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 467413
+        },
+        "sparse": {
+          "sensitivity": [
+            10,
+            10,
+            10
+          ],
+          "solves": 10,
+          "work": 1488563
+        },
+        "top": {
+          "sensitivity": [
+            16,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 562318
+        },
+        "unit": {
+          "sensitivity": [
+            8,
+            26,
+            26
+          ],
+          "solves": 26,
+          "work": 596580
+        }
+      },
+      "distinct": 380,
+      "evidence_probes": 9160,
+      "execution_headroom": 0.03728157454848613,
+      "expressions": 5586,
+      "families": {
+        "dev3-0": 10,
+        "dev3-1": 8,
+        "dev3-2": 8,
+        "dev3-3": 8
+      },
+      "fields": 40,
+      "greedy": {
+        "program": "face",
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 238697
+      },
+      "optimum": {
+        "program": "((even or (axis and unit)) and face)",
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 229798
+      },
+      "oracle": {
+        "sensitivity": [
+          34,
+          34,
+          34
+        ],
+        "solves": 34,
+        "work": 164879
+      },
+      "positives": 34,
+      "reach": true,
+      "saturated": false,
+      "strongest_fixed": "face",
+      "useful": 0
+    }
+  },
+  "limits": {
+    "effect_percent": 5,
+    "positive": 30,
+    "probability_points": 5,
+    "sweeps": 100,
+    "templates": 4
+  },
+  "links": {
+    "2": {
+      "maximum_gain_over_random": 0.0,
+      "new_behaviors": 97,
+      "useful_on_both": 0
+    },
+    "3": {
+      "maximum_gain_over_random": 0.0,
+      "new_behaviors": 249,
+      "useful_on_both": 0
+    }
+  },
+  "proceed": false
+}

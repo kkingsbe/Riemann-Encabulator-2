@@ -1,0 +1,362 @@
+{
+  "cap": 2048,
+  "decision": {
+    "amortization": false,
+    "break_even_sweeps": 6274.415965144838,
+    "headroom": false,
+    "limits": {
+      "completions": 30,
+      "effect": 0.05,
+      "families": 4,
+      "sweeps": 100
+    },
+    "proceed": false,
+    "reach": false,
+    "saving_per_sweep": 5576448,
+    "sound": true,
+    "synthesis": 34988954360
+  },
+  "families": [
+    2,
+    4,
+    10,
+    12,
+    34,
+    42,
+    200
+  ],
+  "panels": {
+    "3": {
+      "basis": "optimum",
+      "best_fixed": "nested",
+      "bound": 28550400,
+      "ceiling": 0.13225648327536704,
+      "codes": {
+        "0": 1923,
+        "1": 13140,
+        "2": 421
+      },
+      "completions": 1923,
+      "digest": "bc8373d72d46cff196e35447cf9c2b3fd95c228c1793bc4eaeea150f76edb6c8",
+      "evidence": 106918908,
+      "fixed": {
+        "direct": 52895232,
+        "nested": 33080832,
+        "outer": 33080832
+      },
+      "greedy": {
+        "order": [
+          "BC/E",
+          "AB/E",
+          "BC/T"
+        ],
+        "work": 32901888
+      },
+      "headroom": 0.0,
+      "leaves": 3,
+      "optimum": {
+        "cap": 5,
+        "exhaustive": true,
+        "nodes": 15,
+        "order": [
+          "BC/E",
+          "AB/E",
+          "BC/T"
+        ],
+        "work": 32901888
+      },
+      "over_conventional": 0.0,
+      "over_fixed": 0.005409295630774945,
+      "paths": 15484,
+      "population": 16508,
+      "reference": {
+        "cap": 6,
+        "exhaustive": true,
+        "nodes": 15,
+        "order": [
+          "BC/E",
+          "AB/E",
+          "BC/T"
+        ],
+        "work": 32901888
+      },
+      "rejects": {
+        "AB/E": 6974,
+        "AB/W": 0,
+        "BC/E": 7673,
+        "BC/T": 4125,
+        "BC/W": 4125
+      },
+      "relations": [
+        [
+          4,
+          200
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          34
+        ],
+        [
+          10,
+          42
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          200,
+          4
+        ]
+      ],
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "source": "measured",
+      "sources": [
+        4,
+        10,
+        12,
+        42,
+        200
+      ],
+      "target": 32901888,
+      "unsound": [],
+      "width": 10
+    },
+    "4": {
+      "basis": "optimum",
+      "best_fixed": "nested",
+      "bound": 44497920,
+      "ceiling": 0.14787434308573222,
+      "codes": {
+        "0": 12,
+        "1": 37472,
+        "2": 420
+      },
+      "completions": 12,
+      "digest": "fec637fbb6f53723f13ff2920d28f115674fadfcabf003a131362556b74ab64d",
+      "evidence": 1942918400,
+      "fixed": {
+        "direct": 659034112,
+        "nested": 53145600,
+        "outer": 123474432
+      },
+      "greedy": {
+        "order": [
+          "AB/E",
+          "BC/E",
+          "CD/E",
+          "BCD/E",
+          "BCD/T",
+          "ABC/E"
+        ],
+        "work": 52219904
+      },
+      "headroom": 0.015530629853321829,
+      "leaves": 4,
+      "optimum": {
+        "cap": 12,
+        "exhaustive": true,
+        "nodes": 236,
+        "order": [
+          "AB/E",
+          "BC/E",
+          "CD/E",
+          "BCD/E",
+          "BCD/T"
+        ],
+        "work": 51408896
+      },
+      "over_conventional": 0.015530629853321829,
+      "over_fixed": 0.03267822736030829,
+      "paths": 37904,
+      "population": 37904,
+      "reference": {
+        "cap": 6,
+        "exhaustive": true,
+        "nodes": 219,
+        "order": [
+          "AB/E",
+          "BC/E",
+          "CD/E",
+          "BCD/E",
+          "BCD/T"
+        ],
+        "work": 51408896
+      },
+      "rejects": {
+        "AB/E": 26832,
+        "AB/W": 0,
+        "ABC/E": 35388,
+        "ABC/W": 0,
+        "BC/E": 16212,
+        "BC/W": 0,
+        "BCD/E": 32028,
+        "BCD/T": 14464,
+        "BCD/W": 14464,
+        "CD/E": 16256,
+        "CD/T": 12112,
+        "CD/W": 12112
+      },
+      "relations": [
+        [
+          10,
+          34
+        ]
+      ],
+      "shape": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "source": "8H-C development",
+      "sources": [
+        10
+      ],
+      "target": 51408896,
+      "unsound": [],
+      "width": 13
+    },
+    "5": {
+      "basis": "optimum",
+      "best_fixed": "nested",
+      "bound": 76483968,
+      "ceiling": 0.26372360324215893,
+      "codes": {
+        "0": 44,
+        "1": 80044,
+        "2": 20
+      },
+      "completions": 44,
+      "digest": "8ab7cdb521bae6531ec66c9c9ef059c08977267317bf5fea1b91866c9a5357db",
+      "evidence": 32939117052,
+      "fixed": {
+        "direct": 10636008448,
+        "nested": 109171200,
+        "outer": 1392461568
+      },
+      "greedy": {
+        "order": [
+          "DE/E",
+          "CD/E",
+          "AB/E",
+          "BC/E",
+          "DE/T",
+          "BCD/E",
+          "CDE/E",
+          "ABC/E",
+          "BCDE/E",
+          "ABCD/E",
+          "BCDE/T"
+        ],
+        "work": 103879424
+      },
+      "headroom": 0.002740407956054897,
+      "leaves": 5,
+      "optimum": {
+        "cap": 21,
+        "exhaustive": true,
+        "nodes": 279489,
+        "order": [
+          "DE/E",
+          "CD/E",
+          "AB/E",
+          "BC/E",
+          "DE/T",
+          "ABC/E",
+          "BCD/E",
+          "CDE/E",
+          "BCDE/E",
+          "ABCD/E",
+          "BCDE/T"
+        ],
+        "work": 103594752
+      },
+      "over_conventional": 0.002740407956054897,
+      "over_fixed": 0.05107984523390784,
+      "paths": 80108,
+      "population": 2017304,
+      "reference": {
+        "cap": 6,
+        "exhaustive": true,
+        "nodes": 25306,
+        "order": [
+          "DE/E",
+          "CD/E",
+          "AB/E",
+          "BCD/E",
+          "ABC/E",
+          "BCDE/E"
+        ],
+        "work": 117875712
+      },
+      "rejects": {
+        "AB/E": 42438,
+        "AB/W": 0,
+        "ABC/E": 72009,
+        "ABC/W": 0,
+        "ABCD/E": 79521,
+        "ABCD/W": 137,
+        "BC/E": 51773,
+        "BC/W": 0,
+        "BCD/E": 75674,
+        "BCD/W": 0,
+        "BCDE/E": 79380,
+        "BCDE/T": 23153,
+        "BCDE/W": 23153,
+        "CD/E": 47573,
+        "CD/W": 0,
+        "CDE/E": 74707,
+        "CDE/T": 18148,
+        "CDE/W": 18148,
+        "DE/E": 52508,
+        "DE/T": 10914,
+        "DE/W": 10914
+      },
+      "relations": [
+        [
+          4,
+          200
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          200,
+          4
+        ]
+      ],
+      "shape": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source": "measured",
+      "sources": [
+        4,
+        12,
+        200
+      ],
+      "target": 103594752,
+      "unsound": [],
+      "width": 16
+    }
+  },
+  "seed": "loop-pilot",
+  "status": "pilot on already-seen families, not the lock-time gate"
+}
