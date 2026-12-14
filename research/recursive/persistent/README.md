@@ -1,5 +1,7 @@
 # Persistent recursive engine
 
+Start with [observable discovery](observables/README.md) for a system that infers new coordinates and their operators, verifies exact polynomial identities, persists its discoveries and reuses the resulting language on new equations. [The example](observables/THEOREM.md) includes the final scalar system re-entering the same search. [Loop 7C](insertion/README.md) records the preceding feasibility screen on program insertions.
+
 The [downstream credit experiment](credit/README.md) adds matched descendants, an option to abstain and a selector that learns from paired outcomes. It reuses the instruction language, deployment format and replay journal. A separate journal preserves the original Loop 7 experiment. [The comparison](credit/PROTOCOL.md) specifies what earns credit and when to open assessment.
 
 The [recursive instruction language](language/README.md) turns recurring program fragments into parameterized instructions. Solvers, definitions and the selector that chooses the next instructions can all call them. The language journal supports restart, replay, per-admission withdrawal, a frozen-selector fork and deployment. [Closed Loop 7](language/PROTOCOL.md) fixes the comparison and [the blocker register](../BLOCKERS.md) tracks what remains.

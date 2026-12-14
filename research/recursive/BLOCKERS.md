@@ -11,8 +11,8 @@ Work on one blocker at a time in the order below. The numbers follow the origina
 
 | Order | Blocker | Evidence entering Closed Loop 7 | Status |
 | --- | --- | --- | --- |
-| 1 | Researcher-defined mathematical language | [Loop 4](persistent/reductions/README.md) synthesized 16 operations inside a supplied formula template. | Active. Executable abstraction works. Utility remains open. |
-| 2 | Discoveries seldom improve discovery itself | [Loop 3](loop3/README.md) reused earlier strategies. Both tested withdrawals failed to hurt the final score. | Open |
+| 1 | Researcher-defined mathematical language | [Loop 4](persistent/reductions/README.md) synthesized 16 operations inside a supplied formula template. | **Cleared under the stated bounded exit test.** [Loop 7D](persistent/observables/README.md) demonstrated repeated useful language extension. |
+| 2 | Discoveries seldom improve discovery itself | [Loop 3](loop3/README.md) reused earlier strategies. Both tested withdrawals failed to hurt the final score. | Next. The procedure for inventing coordinates remains supplied. |
 | 3 | Limited generalization | All 20 replacement uses per order in [Loop 6](persistent/guards/README.md) stayed within the source template. | Open |
 | 4 | Discovery costs consume the gains | [Loop 6](persistent/guards/THEOREM.md) saved 22.34% by changing the supplied algorithm. Remembering the discovered replacements saved another 0.24%. | Open |
 | 5 | Researchers still choose the next problem | Humans identified the bottlenecks and designed the successive studies. | Open |
@@ -32,9 +32,21 @@ Work on one blocker at a time in the order below. The numbers follow the origina
 
 **What blocked the gain.** [Withdrawing each admission separately](persistent/credit/results/withdrawals.json) showed that the ordinary mutations displaced by the learned blocks earned 296 more hits. The [follow-up check](persistent/credit/results/edits.json) found that omitting the extra outside edit recovered 386 hits. That left a 90-hit lead over ordinary mutations, with an interval including zero. This local comparison leaves the full effect of changing the search policy unresolved.
 
-**Next action within blocker 1.** Compare a single learned insertion to the exact ordinary proposal it would displace. Test on new practice runs. Keep the ordinary proposal unless the expected gain justifies using the learned block. Charge for collecting evidence and include a fixed single-insertion control, the original span edits and the full-budget B search. Check attainable and predictable gains in later champions before any new assessment. Preserve the Loop 7B development data for replication only.
+**Third test.** [Loop 7C](persistent/insertion/README.md) compared one learned insertion with the exact ordinary edit in each slot. Among 1,024 paths on 64 fresh roots, perfect foresight for the penultimate choice reached 127 of 384 statements against 124 for ordinary search. The 2.32% efficiency headroom missed the 5% threshold. The experiment stopped before development. This bounds a local decision only.
 
 **Broader exit test.** Repeatedly extend the working language beyond one supplied family of transformations. Demonstrate that the extension changes what the next search can discover within budget. Report the primitives, search restrictions and proof rules that remain human choices.
+
+**Exit audit, 14 December 2026.** [Loop 7D](persistent/observables/README.md) passed the [frozen protocol](persistent/observables/PROTOCOL.md) in development and on fresh assessment. The scope is structured polynomial systems. The following tests address the original blocker.
+
+| Requirement | Verified evidence |
+| --- | --- |
+| Propose representations and infer their operations | From expanded equations, the [learner](persistent/observables/discover.py) generated coordinates and inferred new actions by exact elimination. The [checker](persistent/observables/checker.py) independently verified coefficient identities and coordinate independence. |
+| Publish the same type as the next input | One [worked example](persistent/observables/THEOREM.md) went from 24 variables to 12, then six, then one. Reloading the final publication on [changed equations](persistent/observables/results/example/followup.json) derived two scaling laws and a growth law. |
+| Extend beyond one supplied transformation family | The [assessment](persistent/observables/results/assessment/summary.json) covered discrete matrix updates, differential flows and mixed systems. Calibration libraries were sealed before new actions were drawn. |
+| Change what later search can prove under equal budgets | Full proved 72 of 72. Three direct searches together proved one. The same features without inferred target operations proved 38. On 24 mixed systems neither removal with rediscovery recovered a solve. Restoration reproduced the proofs. |
+| State remaining human choices and strongest counterexample | The [method and limits](persistent/observables/README.md) specify the polynomial core, candidate heuristics, synthetic structure and caps. The [specialist control](persistent/observables/results/stress.json) supplied with hidden groups solved all 72 more cheaply. Some simple systems favor direct search. |
+
+This clears the ability to invent and use useful mathematical language within the checked core. It leaves open whether the engine can improve its own invention procedure, generalize outside these workloads or sustain progress. Keep the earlier losses and the reserved templates intact.
 
 ### 2. Discoveries seldom improve discovery itself
 

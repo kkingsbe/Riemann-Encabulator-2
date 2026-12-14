@@ -4,6 +4,10 @@
 
 **[Six blockers and exit tests](BLOCKERS.md)** tracks progress toward a system that improves its own mathematical discovery process. Start here for the current decision.
 
+**[Closed Loop 7D · Discovering a mathematical representation](persistent/observables/README.md)** cleared the bounded language-extension test. The engine inferred usable operations on its own coordinates and proved 72 of 72 fresh invariants. In all 24 coupled cases it needed two successive reductions within budget. The [worked proof](persistent/observables/THEOREM.md) shows the same interpreter deriving new laws from its final publication.
+
+**[Closed Loop 7C · Optional single insertion](persistent/insertion/README.md)** reached 2.32% efficiency headroom with perfect foresight on the penultimate decision and stopped before training.
+
 **[Closed Loop 7 · Recursive abstraction discovery](persistent/language/README.md)** let learned instructions participate in both search and the selection of new instructions. Across 256 paired runs, variable-length search led with 852 held-out statements solved. A growing library solved 766 with a fixed selector and 754 with a self-edited selector. [Replaying 43,708 alternative choices](persistent/language/results/opportunity.json) shows why strong immediate probes are weak evidence of better descendants.
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.

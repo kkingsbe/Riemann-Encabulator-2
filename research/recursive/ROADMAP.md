@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-14 December 2026, updated after Closed Loop 7B
+14 December 2026, updated after Closed Loop 7D
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -14,7 +14,7 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 ## Current decision
 
-See the [six blockers and their exit tests](BLOCKERS.md). We are working on the first. The search language now accepts learned instructions both as building blocks and as parts of its own selector. Useful improvement from that extension remains unproven.
+See the [six blockers and their exit tests](BLOCKERS.md). Blocker 1 passed its bounded exit test in Closed Loop 7D. A language extension helped the solver prove new invariants in structured polynomial systems. The next question is whether a discovery can improve the procedure that invents such extensions.
 
 [Study 7](scaling/README.md) established the benchmark without meeting its scaling criterion. [Study 8](library/README.md) completed the library and intervention. Growth helped the original bank, but removing the selected tool improved the useful-run rate. Two gate substitutions could reach none of the 28 transfer pairs even after relaxing intermediate verification. The [general proof from run 0](library/THEOREM.md) is a separate mathematical result.
 
@@ -58,9 +58,13 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 7B](persistent/credit/README.md) taught the selector to value verified descendants relative to a copied span. In 192 paired development runs, the full solver scored 364 of 1,152 against 367 for both ordinary search and the fixed rule with reinvestment. The editable selector scored 344. Across 827 deployments, the named blocks beat matched copies by 195 hits. A [withdrawal analysis](persistent/credit/results/withdrawals.json) found that ordinary mutations still earned 296 more hits. The [additional outside substitution](persistent/credit/results/edits.json) accounted for 386 lost hits on these exact inputs. Assessment stayed sealed.
 
+[Closed Loop 7C](persistent/insertion/README.md) compared each learned insertion with the exact ordinary mutation it would displace. Even a perfect chooser for the penultimate generation on the fixed histories offered only 2.32% more efficiency. The screen stopped before training.
+
+[Closed Loop 7D](persistent/observables/README.md) gave the engine polynomial maps and differential equations. It inferred new coordinates from the equations, derived action laws in those coordinates and repeated the process. On fresh assessment it proved 72 of 72 invariants against one for three direct searches combined. Removing either learned level stopped all 24 coupled solves under the original cap. A specialist supplied with the latent structure matched the full coverage more cheaply. [The proof](persistent/observables/THEOREM.md) gives an example of reuse in the same interpreter.
+
 **Hold Study 9.** We still need two successive improvements caused by learned methods under matched compute.
 
-**Next priority is deciding when an instruction earns a search slot.** Use the ordinary proposal that would otherwise occupy that slot as the comparison. Keep the parent and budget fixed. Allow a single insertion without an extra edit, preserve ordinary search when the evidence is weak and check for a net benefit to future champions before assessment. The [blocker register](BLOCKERS.md) records the decision and exit criteria.
+**Next priority is blocker 2.** The current seed proposal and residual selection methods are still fixed. Find a workload where different invention procedures have measurable headroom. Make their outputs available to the same procedure search. Require two successive gains in discovery after accounting for costs, causal withdrawals and restoration. The [blocker register](BLOCKERS.md) records the exit criteria.
 
 **Later, test transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
 

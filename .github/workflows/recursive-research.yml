@@ -202,3 +202,11 @@ jobs:
           python -m research.recursive.persistent.credit.intervention
           python -m research.recursive.persistent.credit.withdrawals
           python -m research.recursive.persistent.credit.edits
+      - name: Closed Loop 7C optional insertion and 7D observable languages
+        run: |
+          python -m unittest -v research.recursive.persistent.insertion.test_insertion research.recursive.persistent.observables.test_observables
+          python -m research.recursive.persistent.insertion.study replay
+          python -m research.recursive.persistent.observables.study replay
+          python -m research.recursive.persistent.observables.audit
+          python -m research.recursive.persistent.observables.reenter
+          python -m research.recursive.persistent.observables.stress
