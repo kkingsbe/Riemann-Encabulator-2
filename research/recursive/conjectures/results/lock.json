@@ -1,0 +1,99 @@
+{
+  "inventory": {
+    "11": {
+      "pairs": 128,
+      "population": 13656,
+      "sampled": 13656,
+      "sources": [
+        1,
+        8,
+        23,
+        24,
+        29,
+        32,
+        36,
+        46,
+        50,
+        76,
+        77,
+        128,
+        130,
+        132,
+        138,
+        162,
+        178,
+        232
+      ]
+    },
+    "13": {
+      "pairs": 130,
+      "population": 27544,
+      "sampled": 27544,
+      "sources": [
+        1,
+        19,
+        23,
+        24,
+        32,
+        36,
+        46,
+        76,
+        77,
+        128,
+        130,
+        132,
+        134,
+        138,
+        146,
+        160,
+        162,
+        178,
+        232
+      ]
+    },
+    "16": {
+      "pairs": 116,
+      "population": 6181974,
+      "sampled": 14100,
+      "sources": [
+        1,
+        19,
+        23,
+        24,
+        32,
+        46,
+        76,
+        77,
+        128,
+        130,
+        132,
+        134,
+        138,
+        146,
+        160,
+        162,
+        178,
+        232
+      ]
+    }
+  },
+  "sources": {
+    "../certificates/results/counterexamples.json": "5318bc12d23be835f7f4660773dc411d34c01f8465b48cfad0b86d8c2cabf04c",
+    "../codes/results/fit.json.gz": "e2b08d052287e9822c5b2444ee3c1829af6e09c92a5987291b0c670c6b6df946",
+    "../codes/truth.py": "dfdd86df0d0eec92d65259e17286d57cbfe0409c6f6eafe1f4d233e9c48cd1ec",
+    "../depth/audit.py": "d74ef064e9b164acf57a372e4d892d13e629d744c134513844ea68fabda5ee9f",
+    "../depth/enumerate.cpp": "bc6b559c28fcd4a01ec1552da990000869a9f3be71f510229e5757a9cd60890a",
+    "../depth/results/counterexample.json": "664f7c98fb6e7a780c63323f39bb6da31e1ead53b43581b9bceddd29b390a2e0",
+    "../depth/results/graph.json.gz": "123d8c4f6ba0c170cf0357e99a6531b23686ece99a702be8561520f50b508795",
+    "../scaling/policy.py": "362d15c246e34ca37e7401e5f35a8fe9864407b276af675176b30f06c8d40c03",
+    "../selection/results/transfer.json": "cc43e38e6e4fd91076f9d9a5a477aa7b665965b18cc7d73a4a8aca714503305a",
+    "PROTOCOL.md": "d3cb696ce942219f46a7c87f3949d06fbb3f964c75e2b861f35264f2d73679ab",
+    "__init__.py": "ad19b87564613e3a19dc6cc722fb817b2ff777988019910e5d4b51d4887d779d",
+    "domain.py": "a855da6dbe9c9984d2ecd163bfeda49ead52dfae8f41ff81393bd99913fbb2ba",
+    "evidence.py": "dd5592284dcd1befcab8baa2110fd8205d586be377e410a842c91d7691af6bac",
+    "induce.py": "11bea644c34edcdce71ca460857ac5a36316a926291a8196c6eae7f3ec58a0d3",
+    "policy.py": "205f0d610b898944906d294bbba5d89dc9fa2d52d41f32222e2e2b0346f1902b",
+    "proof.py": "6fa038aa5dc22a6b9e67eb154682ec471f15bca3d10bb337f8da02ad536d6912",
+    "run.py": "c49cf4cfbd6acab0b3fad640332ff1d0f3299d65de5b5fe2b8b2d9b1607f2028"
+  }
+}

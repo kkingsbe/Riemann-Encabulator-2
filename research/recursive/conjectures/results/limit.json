@@ -1,0 +1,242 @@
+{
+  "absent_from_original": [],
+  "abstract_models": 48,
+  "added_pairs": [
+    [
+      36,
+      4
+    ],
+    [
+      116,
+      48
+    ],
+    [
+      128,
+      160
+    ],
+    [
+      160,
+      128
+    ],
+    [
+      162,
+      160
+    ],
+    [
+      176,
+      160
+    ],
+    [
+      186,
+      250
+    ],
+    [
+      190,
+      250
+    ],
+    [
+      219,
+      4
+    ],
+    [
+      242,
+      250
+    ],
+    [
+      244,
+      48
+    ],
+    [
+      246,
+      250
+    ],
+    [
+      250,
+      254
+    ],
+    [
+      254,
+      250
+    ]
+  ],
+  "blocked_examples": {
+    "11": {
+      "families": [
+        76,
+        4,
+        200,
+        4
+      ],
+      "indices": [
+        395,
+        166,
+        524
+      ],
+      "prefix": [
+        "coverage"
+      ],
+      "rules": [
+        205,
+        223,
+        200,
+        4
+      ],
+      "suffix": [
+        "classes"
+      ]
+    },
+    "11_prefix": {
+      "clause": 544,
+      "indices": [
+        101,
+        230,
+        671
+      ],
+      "rules": [
+        23,
+        132,
+        128,
+        160
+      ],
+      "support": 53727
+    },
+    "11_suffix": {
+      "clause": 8,
+      "indices": [
+        101,
+        230,
+        671
+      ],
+      "rules": [
+        23,
+        132,
+        128,
+        160
+      ],
+      "support": 56823
+    },
+    "13_prefix": {
+      "clause": 36,
+      "indices": [
+        532,
+        1209,
+        980
+      ],
+      "rules": [
+        24,
+        48,
+        112,
+        16
+      ],
+      "support": 64459
+    },
+    "13_suffix": {
+      "clause": 2560,
+      "indices": [
+        513,
+        809,
+        861
+      ],
+      "rules": [
+        23,
+        128,
+        160,
+        128
+      ],
+      "support": 62975
+    },
+    "16_prefix": {
+      "clause": 36,
+      "indices": [
+        1745,
+        2750,
+        2220
+      ],
+      "rules": [
+        46,
+        34,
+        42,
+        2
+      ],
+      "support": 64459
+    },
+    "16_suffix": {
+      "clause": 9216,
+      "indices": [
+        1495,
+        2936,
+        2292
+      ],
+      "rules": [
+        23,
+        128,
+        160,
+        128
+      ],
+      "support": 56319
+    },
+    "development": {
+      "families": [
+        72,
+        4,
+        200,
+        4
+      ],
+      "indices": [
+        396,
+        168,
+        78
+      ],
+      "prefix": [
+        "coverage"
+      ],
+      "rules": [
+        237,
+        223,
+        200,
+        4
+      ],
+      "suffix": [
+        "classes"
+      ]
+    }
+  },
+  "held": {
+    "prefix_empirical_miss": 754,
+    "same_literal_target": 354,
+    "strict_blocked": 390,
+    "suffix_empirical_miss": 676,
+    "valid": 1754
+  },
+  "necessary_original_edges": [
+    0
+  ],
+  "panels": {
+    "11": {
+      "prefix_empirical_miss": 410,
+      "same_literal_target": 112,
+      "strict_blocked": 148,
+      "suffix_empirical_miss": 344,
+      "valid": 924
+    },
+    "13": {
+      "prefix_empirical_miss": 176,
+      "same_literal_target": 158,
+      "strict_blocked": 158,
+      "suffix_empirical_miss": 270,
+      "valid": 436
+    },
+    "16": {
+      "prefix_empirical_miss": 168,
+      "same_literal_target": 84,
+      "strict_blocked": 84,
+      "suffix_empirical_miss": 62,
+      "valid": 394
+    },
+    "development": {
+      "same_literal_target": 1962,
+      "strict_blocked": 1968,
+      "valid": 2196
+    }
+  }
+}

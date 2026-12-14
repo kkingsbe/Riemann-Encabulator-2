@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8H-A2
+13 December 2026, updated after Study 8H-B
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -34,13 +34,11 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8H-A2](depth/README.md) reached six composition steps under the main budget. A separate search reached ten steps and width 34. With the 512 starting maps and the current rule, all 220 attainable directed pairs had appeared by generation two. Only six of those exceeded the single-composition baseline. A [proof of saturation](depth/THEOREM.md) shows why more depth cannot reach 237 → 4. Trying the whole three-map construction directly reached it and all six extra pairs.
 
-**Hold Study 9.** We now have evidence that an earlier proof can reduce the cost of solving later problems. We still need evidence that the solver can discover a method that improves its own ability to discover another one.
+[Study 8H-B](conjectures/README.md) used development counterexamples and abstract graph countermodels to generate 30 minimal word conditions. The certified program retained all 1,754 valid assessment paths. It recovered 390 blocked by strict composition. With equal work budgets it solved 13,498 assignments against 6,169 for direct construction. The empirical selector tied it and a fixed ordering solved 13,545. The full unproved set of word claims would have discarded 1,143 valid paths. The complete certified set discarded none. A [separate proof](conjectures/THEOREM.md) shows that any three-map gain over strict admission has the same source and target symmetry families as its first leaf.
 
-The priority for 8H-B is to discover when an intermediate result with a proved update identity is still useful. Give the solver a way to record pending obligations separately from fully verified maps. Use 237 → 4 as a development case. Require the full checks for every final solution. Compare newly proposed conditions with both strict composition and direct construction from three original maps under equal budgets. Score previously unreachable rule families and cost on held-out problems.
+**Hold Study 9.** We have a way to turn developmental patterns into safe conditions in a supplied language. We still need a discovered method whose use measurably improves the next discovery.
 
-**Study 8H-B should test autonomous conjecture and generalization.** Give the solver development examples and verified premises. Let it propose statements, seek counterexamples and refine hypotheses. The fourteen eleven-bit failures missed by the fixed 8H screen are useful development cases. Reserve fresh families before fitting. Require an independent checker to distinguish a finite catalogue result from a proof for arbitrary widths. Record failed proposals, search cost and dependence on prior results. Compare with fixed rules and an equally funded search deprived of the earlier proofs.
-
-**Study 8H-C should turn a verified discovery into a new operation.** Have the solver produce a construction or check from an accepted conjecture. Save its proof and dependencies in the library. Give it to a fresh solver and remove and restore its premises to test what the operation enables.
+**Study 8H-C should turn a verified discovery into a new operation.** Let the solver compile the accepted obligations into an operation on partial proofs, with a separate type for results that still owe checks. Save the derivation and test removal and restoration in a fresh solver. Keep the final verifier unchanged. Use the strongest 8H-B fixed order, empirical selection and direct construction as controls. Charge synthesis and execution. Distinguish new widths from new family relations and exclude every original family pair when measuring discovery. Before evaluating family expansion, establish that the construction space can reach the target. Investigate longer compositions or other constructors if needed. The three-map result alone gives no guarantee for four maps.
 
 **Study 8I should test whether a solver can use earlier proofs to replace expensive steps in compact screening.** Let it synthesize a cheaper order of checks from development traces, reuse intermediate word sets and stop building tables once a failure is proved. Compare with compact, the fixed bounded path rule, the smaller 8H rule and the strongest fixed ordering on development data. Remove and restore the earlier proof information to isolate its contribution.
 

@@ -1,0 +1,132 @@
+{
+  "11": {
+    "blocked": {
+      "classes/classes": 8,
+      "coverage+classes/classes": 8,
+      "coverage/classes": 132
+    },
+    "checked": 13656,
+    "counts": {
+      "endpoint": 12344,
+      "triple": 388,
+      "valid": 924,
+      "words": 111869952
+    },
+    "examples": {
+      "prefix": [
+        101,
+        230,
+        671,
+        544,
+        53727
+      ],
+      "strict": [
+        537,
+        107,
+        78
+      ],
+      "suffix": [
+        101,
+        230,
+        671,
+        8,
+        56823
+      ]
+    },
+    "partials": 3626
+  },
+  "13": {
+    "blocked": {
+      "classes/classes": 16,
+      "coverage+classes/classes": 12,
+      "coverage/classes": 130
+    },
+    "checked": 27544,
+    "counts": {
+      "endpoint": 26796,
+      "triple": 312,
+      "valid": 436,
+      "words": 902561792
+    },
+    "examples": {
+      "prefix": [
+        532,
+        1209,
+        980,
+        36,
+        64459
+      ],
+      "strict": [
+        715,
+        688,
+        705
+      ],
+      "suffix": [
+        513,
+        809,
+        861,
+        2560,
+        62975
+      ]
+    },
+    "partials": 3316
+  },
+  "16": {
+    "blocked": {
+      "classes/classes": 31,
+      "coverage+classes/classes": 4,
+      "coverage/classes": 49
+    },
+    "checked": 14100,
+    "counts": {
+      "endpoint": 13395,
+      "triple": 311,
+      "valid": 394,
+      "words": 3696230400
+    },
+    "examples": {
+      "prefix": [
+        1745,
+        2750,
+        2220,
+        36,
+        64459
+      ],
+      "strict": [
+        1470,
+        5891,
+        5827
+      ],
+      "suffix": [
+        1495,
+        2936,
+        2292,
+        9216,
+        56319
+      ]
+    },
+    "partials": 13785
+  },
+  "development": {
+    "blocked": {
+      "classes/classes": 1836,
+      "coverage+classes/classes": 120,
+      "coverage/classes": 12
+    },
+    "checked": 17188,
+    "counts": {
+      "endpoint": 14444,
+      "triple": 548,
+      "valid": 2196,
+      "words": 72859648
+    },
+    "examples": {
+      "strict": [
+        396,
+        168,
+        78
+      ]
+    },
+    "partials": 1526
+  }
+}

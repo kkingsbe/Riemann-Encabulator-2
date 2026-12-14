@@ -137,3 +137,9 @@ jobs:
           python -m research.recursive.depth.bounds
           python -m research.recursive.depth.descent
           python -m research.recursive.depth.counterexample
+      - name: Study 8H-B conjectures, independent proofs and held-out assessment
+        run: |
+          python -m unittest -v research.recursive.conjectures.test_conjectures
+          python -m research.recursive.conjectures.run replay
+          python -m research.recursive.conjectures.audit
+          python -m research.recursive.conjectures.limit

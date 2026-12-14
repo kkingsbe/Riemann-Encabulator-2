@@ -1,0 +1,20 @@
+{
+  "numpy": "2.3.5",
+  "panels": {
+    "11": {
+      "evidence_ns": 1831424500,
+      "score_ns": 348463200
+    },
+    "13": {
+      "evidence_ns": 6315652500,
+      "score_ns": 542681900
+    },
+    "16": {
+      "evidence_ns": 93944366900,
+      "score_ns": 395006100
+    }
+  },
+  "python": "3.12.14",
+  "summary": "2f5d9bf506e2c2c9088574790ce02363f447f1cf3e1165ac64a0e132c775358c",
+  "system": "Windows-11-10.0.26300-SP0"
+}

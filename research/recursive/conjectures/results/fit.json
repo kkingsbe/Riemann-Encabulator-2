@@ -1,0 +1,5882 @@
+{
+  "design": "f5ee3ca150e7501be9874329296bbd7e06d5e8d6bca6b242ac3b7f9fd01aeb19",
+  "development": "fafb3fdcc0ae8e32236191d9e3061f55e062bfb8d424ffa2ccfe1e4fc1f1f0f2",
+  "laws": {
+    "prefix": {
+      "atoms": [
+        "high",
+        "low"
+      ],
+      "empirical": [
+        1,
+        2,
+        256,
+        12,
+        24,
+        36,
+        40,
+        48,
+        68,
+        72,
+        80,
+        96,
+        132,
+        136,
+        144,
+        192,
+        520,
+        544,
+        576,
+        640,
+        1028,
+        1032,
+        1040,
+        1088,
+        1536,
+        2052,
+        2056,
+        2064,
+        2560,
+        3072,
+        4100,
+        4104,
+        4112,
+        4128,
+        4160,
+        4224,
+        4608,
+        5120,
+        6144,
+        8196,
+        8200,
+        8208,
+        8224,
+        8704,
+        12288,
+        16388,
+        16392,
+        16400,
+        16448,
+        16896,
+        20480,
+        32772,
+        32776,
+        32784,
+        32832,
+        33280,
+        36864,
+        532,
+        1184,
+        10304,
+        10368,
+        17440,
+        26624,
+        33824,
+        43008
+      ],
+      "history": [
+        {
+          "kind": "concrete",
+          "path": [
+            396,
+            168,
+            78
+          ],
+          "refuted": [
+            128,
+            16384,
+            32768
+          ],
+          "support": 16255
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            67,
+            79,
+            107
+          ],
+          "refuted": [
+            2048
+          ],
+          "support": 63487
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            67,
+            185,
+            69
+          ],
+          "refuted": [
+            8192
+          ],
+          "support": 57343
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            449,
+            341,
+            266
+          ],
+          "refuted": [
+            10240
+          ],
+          "support": 55295
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            449,
+            351,
+            266
+          ],
+          "refuted": [
+            8
+          ],
+          "support": 65527
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            449,
+            323,
+            346
+          ],
+          "refuted": [
+            64
+          ],
+          "support": 57279
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            271,
+            287,
+            297
+          ],
+          "refuted": [
+            4096
+          ],
+          "support": 61439
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            271,
+            431,
+            314
+          ],
+          "refuted": [
+            2112
+          ],
+          "support": 63423
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            363,
+            448,
+            324
+          ],
+          "refuted": [
+            16
+          ],
+          "support": 65519
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            375,
+            357,
+            427
+          ],
+          "refuted": [
+            4
+          ],
+          "support": 65515
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            375,
+            381,
+            427
+          ],
+          "refuted": [
+            512
+          ],
+          "support": 65019
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            74,
+            69,
+            78
+          ],
+          "refuted": [
+            1024,
+            8320,
+            24576,
+            40960
+          ],
+          "support": 7039
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            78,
+            67,
+            78
+          ],
+          "refuted": [
+            32
+          ],
+          "support": 64479
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            181,
+            69,
+            78
+          ],
+          "refuted": [
+            160,
+            2080,
+            2176,
+            16416,
+            18432,
+            32800,
+            34816
+          ],
+          "support": 14175
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            250,
+            362,
+            256
+          ],
+          "refuted": [
+            528
+          ],
+          "support": 65007
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            24
+          ],
+          "support": 65511
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36
+          ],
+          "support": 65499
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            40,
+            72,
+            96,
+            136,
+            192,
+            1032,
+            1088,
+            2056,
+            3072,
+            4104,
+            4128,
+            4160,
+            4224,
+            5120,
+            6144,
+            8200,
+            8224,
+            12288,
+            16392,
+            16448,
+            20480,
+            32776,
+            32832,
+            36864,
+            1184,
+            10304,
+            10368,
+            17440,
+            26624,
+            33824,
+            43008
+          ],
+          "support": 791
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            48,
+            1028,
+            1040
+          ],
+          "support": 64459
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            68
+          ],
+          "support": 65467
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            80
+          ],
+          "support": 65455
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            132,
+            16388,
+            32772
+          ],
+          "support": 16251
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            144,
+            16400,
+            32784
+          ],
+          "support": 16239
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            520
+          ],
+          "support": 65015
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            544
+          ],
+          "support": 64991
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            576
+          ],
+          "support": 64959
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            640,
+            16896,
+            33280
+          ],
+          "support": 15743
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1536
+          ],
+          "support": 63999
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2052
+          ],
+          "support": 63483
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2064,
+            8196,
+            8208,
+            2084,
+            3076
+          ],
+          "support": 54219
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2560
+          ],
+          "support": 62975
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4100
+          ],
+          "support": 61435
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4608
+          ],
+          "support": 60927
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8704
+          ],
+          "support": 56831
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            84
+          ],
+          "support": 65451
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            88
+          ],
+          "support": 65447
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            100
+          ],
+          "support": 65435
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            112,
+            1092,
+            1104
+          ],
+          "support": 64395
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            148,
+            16404,
+            32788
+          ],
+          "support": 16235
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            152,
+            16408,
+            32792
+          ],
+          "support": 16231
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            164,
+            16420,
+            32804
+          ],
+          "support": 16219
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            176,
+            1156,
+            1168,
+            16432,
+            17412,
+            17424,
+            32816,
+            33796,
+            33808
+          ],
+          "support": 15179
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            532
+          ],
+          "support": 65003
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            536
+          ],
+          "support": 64999
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            548
+          ],
+          "support": 64987
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            552,
+            584,
+            608,
+            648,
+            672,
+            704,
+            1544,
+            1568,
+            1600,
+            1664,
+            2568,
+            2592,
+            2624,
+            2688,
+            3584,
+            4616,
+            4640,
+            4672,
+            4736,
+            5632,
+            6656,
+            8712,
+            8736,
+            8768,
+            8832,
+            9728,
+            10752,
+            12800,
+            16904,
+            16928,
+            16960,
+            17920,
+            18944,
+            20992,
+            25088,
+            33288,
+            33312,
+            33344,
+            34304,
+            35328,
+            37376,
+            41472
+          ],
+          "support": 279
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            560,
+            1540,
+            1552
+          ],
+          "support": 63947
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            580
+          ],
+          "support": 64955
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            592
+          ],
+          "support": 64943
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            644,
+            16900,
+            33284
+          ],
+          "support": 15739
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            656,
+            16912,
+            33296
+          ],
+          "support": 15727
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1048
+          ],
+          "support": 64487
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2116
+          ],
+          "support": 63419
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2128,
+            8260,
+            8272,
+            2148,
+            3140
+          ],
+          "support": 54155
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2180,
+            18436,
+            34820
+          ],
+          "support": 14203
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2192,
+            8324,
+            8336,
+            18448,
+            24580,
+            24592,
+            34832,
+            40964,
+            40976,
+            2212,
+            3204,
+            18468,
+            19460,
+            34852,
+            35844
+          ],
+          "support": 4939
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2564
+          ],
+          "support": 62971
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2576,
+            8708,
+            8720,
+            2596,
+            3588
+          ],
+          "support": 53707
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4132
+          ],
+          "support": 61403
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4164
+          ],
+          "support": 61371
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4228,
+            20484,
+            36868
+          ],
+          "support": 12155
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4612
+          ],
+          "support": 60923
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6148
+          ],
+          "support": 59387
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8216
+          ],
+          "support": 57319
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32836
+          ],
+          "support": 32699
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32848
+          ],
+          "support": 32687
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            596
+          ],
+          "support": 64939
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            600
+          ],
+          "support": 64935
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            612
+          ],
+          "support": 64923
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            624,
+            1604,
+            1616
+          ],
+          "support": 63883
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            660,
+            16916,
+            33300
+          ],
+          "support": 15723
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            664,
+            16920,
+            33304
+          ],
+          "support": 15719
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            676,
+            16932,
+            33316
+          ],
+          "support": 15707
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            688,
+            1668,
+            1680,
+            16944,
+            17924,
+            17936,
+            33328,
+            34308,
+            34320
+          ],
+          "support": 14667
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1112
+          ],
+          "support": 64423
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1176,
+            17432,
+            33816
+          ],
+          "support": 15207
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1560
+          ],
+          "support": 63975
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2628
+          ],
+          "support": 62907
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2640,
+            8772,
+            8784,
+            2660,
+            3652
+          ],
+          "support": 53643
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2692,
+            18948,
+            35332
+          ],
+          "support": 13691
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2704,
+            8836,
+            8848,
+            18960,
+            25092,
+            25104,
+            35344,
+            41476,
+            41488,
+            2724,
+            3716,
+            18980,
+            19972,
+            35364,
+            36356
+          ],
+          "support": 4427
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4196
+          ],
+          "support": 61339
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4260,
+            20516,
+            36900
+          ],
+          "support": 12123
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4644
+          ],
+          "support": 60891
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4676
+          ],
+          "support": 60859
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4740,
+            20996,
+            37380
+          ],
+          "support": 11643
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6180
+          ],
+          "support": 59355
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6212
+          ],
+          "support": 59323
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6276,
+            22532,
+            38916
+          ],
+          "support": 10107
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6660
+          ],
+          "support": 58875
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8280
+          ],
+          "support": 57255
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8344,
+            24600,
+            40984
+          ],
+          "support": 8039
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8728
+          ],
+          "support": 56807
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9240
+          ],
+          "support": 56295
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32852
+          ],
+          "support": 32683
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32856
+          ],
+          "support": 32679
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32868
+          ],
+          "support": 32667
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32880,
+            33860,
+            33872
+          ],
+          "support": 31627
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33348
+          ],
+          "support": 32187
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33360
+          ],
+          "support": 32175
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34884
+          ],
+          "support": 30651
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34896,
+            41028,
+            41040,
+            34916,
+            35908
+          ],
+          "support": 21387
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36932
+          ],
+          "support": 28603
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1624
+          ],
+          "support": 63911
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1688,
+            17944,
+            34328
+          ],
+          "support": 14695
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4708
+          ],
+          "support": 60827
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4772,
+            21028,
+            37412
+          ],
+          "support": 11611
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6244
+          ],
+          "support": 59291
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6308,
+            22564,
+            38948
+          ],
+          "support": 10075
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6692
+          ],
+          "support": 58843
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6724
+          ],
+          "support": 58811
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6788,
+            23044,
+            39428
+          ],
+          "support": 9595
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8792
+          ],
+          "support": 56743
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8856,
+            25112,
+            41496
+          ],
+          "support": 7527
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9304
+          ],
+          "support": 56231
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9368,
+            25624,
+            42008
+          ],
+          "support": 7015
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9752
+          ],
+          "support": 55783
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33364
+          ],
+          "support": 32171
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33368
+          ],
+          "support": 32167
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33380
+          ],
+          "support": 32155
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33392,
+            34372,
+            34384
+          ],
+          "support": 31115
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33880
+          ],
+          "support": 31655
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35396
+          ],
+          "support": 30139
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35408,
+            41540,
+            41552,
+            35428,
+            36420
+          ],
+          "support": 20875
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36964
+          ],
+          "support": 28571
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37444
+          ],
+          "support": 28091
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            38980
+          ],
+          "support": 26555
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41048
+          ],
+          "support": 24487
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6756
+          ],
+          "support": 58779
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6820,
+            23076,
+            39460
+          ],
+          "support": 9563
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9816
+          ],
+          "support": 55719
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9880,
+            26136,
+            42520
+          ],
+          "support": 6503
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34392
+          ],
+          "support": 31143
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37476
+          ],
+          "support": 28059
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39012
+          ],
+          "support": 26523
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39492
+          ],
+          "support": 26043
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41560
+          ],
+          "support": 23975
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42072
+          ],
+          "support": 23463
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39524
+          ],
+          "support": 26011
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42584
+          ],
+          "support": 22951
+        }
+      ],
+      "proven": [
+        1,
+        2,
+        256,
+        12,
+        4112,
+        56,
+        196,
+        208,
+        2072,
+        5124,
+        12292,
+        16452,
+        16464
+      ],
+      "rejected": {
+        "classes": [
+          67,
+          78,
+          69
+        ],
+        "coverage": [
+          396,
+          168,
+          78
+        ]
+      }
+    },
+    "suffix": {
+      "atoms": [
+        "coverage",
+        "high",
+        "low"
+      ],
+      "empirical": [
+        1,
+        2,
+        8,
+        128,
+        256,
+        4096,
+        16384,
+        20,
+        36,
+        48,
+        68,
+        80,
+        516,
+        528,
+        576,
+        1028,
+        1040,
+        1056,
+        2052,
+        2064,
+        2080,
+        2112,
+        2560,
+        3072,
+        8196,
+        8208,
+        8224,
+        8256,
+        8704,
+        9216,
+        32772,
+        32784,
+        32800,
+        32832,
+        33280,
+        33792
+      ],
+      "history": [
+        {
+          "kind": "concrete",
+          "path": [
+            67,
+            78,
+            69
+          ],
+          "refuted": [
+            512
+          ],
+          "support": 65023
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            67,
+            78,
+            73
+          ],
+          "refuted": [
+            32
+          ],
+          "support": 65503
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            67,
+            78,
+            180
+          ],
+          "refuted": [
+            1024
+          ],
+          "support": 64511
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            449,
+            341,
+            266
+          ],
+          "refuted": [
+            2048
+          ],
+          "support": 63487
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            327,
+            266,
+            470
+          ],
+          "refuted": [
+            64
+          ],
+          "support": 65439
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            449,
+            229,
+            346
+          ],
+          "refuted": [
+            8192
+          ],
+          "support": 57343
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            449,
+            341,
+            255
+          ],
+          "refuted": [
+            16
+          ],
+          "support": 65519
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            270,
+            297,
+            471
+          ],
+          "refuted": [
+            1088
+          ],
+          "support": 64447
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            271,
+            220,
+            426
+          ],
+          "refuted": [
+            4
+          ],
+          "support": 65531
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            363,
+            448,
+            324
+          ],
+          "refuted": [
+            1536
+          ],
+          "support": 63999
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            78,
+            69,
+            116
+          ],
+          "refuted": [
+            32768
+          ],
+          "support": 32767
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            78,
+            73,
+            116
+          ],
+          "refuted": [
+            10240,
+            34816,
+            40960
+          ],
+          "support": 22527
+        },
+        {
+          "kind": "concrete",
+          "path": [
+            337,
+            333,
+            369
+          ],
+          "refuted": [
+            544
+          ],
+          "support": 64991
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8
+          ],
+          "support": 65527
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4096
+          ],
+          "support": 61439
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            20
+          ],
+          "support": 65515
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            24
+          ],
+          "support": 65511
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36
+          ],
+          "support": 65499
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            68
+          ],
+          "support": 65467
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            72
+          ],
+          "support": 65463
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            80
+          ],
+          "support": 65455
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            516
+          ],
+          "support": 65019
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            520
+          ],
+          "support": 65015
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            528
+          ],
+          "support": 65007
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            576
+          ],
+          "support": 64959
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1032
+          ],
+          "support": 64503
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1040
+          ],
+          "support": 64495
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1056
+          ],
+          "support": 64479
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2052
+          ],
+          "support": 63483
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2080
+          ],
+          "support": 63455
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2112
+          ],
+          "support": 63423
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2560
+          ],
+          "support": 62975
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4100
+          ],
+          "support": 61435
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4104
+          ],
+          "support": 61431
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4128
+          ],
+          "support": 61407
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4160
+          ],
+          "support": 61375
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4608
+          ],
+          "support": 60927
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6144
+          ],
+          "support": 59391
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8200
+          ],
+          "support": 57335
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8208
+          ],
+          "support": 57327
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8256
+          ],
+          "support": 57279
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8704
+          ],
+          "support": 56831
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9216
+          ],
+          "support": 56319
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32772
+          ],
+          "support": 32763
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32776
+          ],
+          "support": 32759
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32784
+          ],
+          "support": 32751
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32800
+          ],
+          "support": 32735
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32832
+          ],
+          "support": 32703
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33280
+          ],
+          "support": 32255
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33792
+          ],
+          "support": 31743
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36864
+          ],
+          "support": 28671
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            84
+          ],
+          "support": 65451
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            88
+          ],
+          "support": 65447
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            100
+          ],
+          "support": 65435
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            532
+          ],
+          "support": 65003
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            536
+          ],
+          "support": 64999
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            548
+          ],
+          "support": 64987
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            580
+          ],
+          "support": 64955
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            584
+          ],
+          "support": 64951
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            592
+          ],
+          "support": 64943
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            608
+          ],
+          "support": 64927
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1048
+          ],
+          "support": 64487
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1096
+          ],
+          "support": 64439
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1104
+          ],
+          "support": 64431
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1120
+          ],
+          "support": 64415
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1544
+          ],
+          "support": 63991
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1552
+          ],
+          "support": 63983
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1568
+          ],
+          "support": 63967
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1600
+          ],
+          "support": 63935
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2084
+          ],
+          "support": 63451
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2116
+          ],
+          "support": 63419
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2144
+          ],
+          "support": 63391
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2564
+          ],
+          "support": 62971
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2592
+          ],
+          "support": 62943
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2624
+          ],
+          "support": 62911
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4132
+          ],
+          "support": 61403
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4164
+          ],
+          "support": 61371
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4168
+          ],
+          "support": 61367
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4192
+          ],
+          "support": 61343
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4612
+          ],
+          "support": 60923
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4616
+          ],
+          "support": 60919
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4640
+          ],
+          "support": 60895
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4672
+          ],
+          "support": 60863
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6148
+          ],
+          "support": 59387
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6176
+          ],
+          "support": 59359
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6208
+          ],
+          "support": 59327
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6656
+          ],
+          "support": 58879
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8216
+          ],
+          "support": 57319
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8264
+          ],
+          "support": 57271
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8272
+          ],
+          "support": 57263
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8712
+          ],
+          "support": 56823
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8720
+          ],
+          "support": 56815
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8768
+          ],
+          "support": 56767
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9224
+          ],
+          "support": 56311
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9232
+          ],
+          "support": 56303
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9280
+          ],
+          "support": 56255
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9728
+          ],
+          "support": 55807
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            10304
+          ],
+          "support": 55231
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            10752
+          ],
+          "support": 54783
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32788
+          ],
+          "support": 32747
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32792
+          ],
+          "support": 32743
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32804
+          ],
+          "support": 32731
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32836
+          ],
+          "support": 32699
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32840
+          ],
+          "support": 32695
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32848
+          ],
+          "support": 32687
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32864
+          ],
+          "support": 32671
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33284
+          ],
+          "support": 32251
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33288
+          ],
+          "support": 32247
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33296
+          ],
+          "support": 32239
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33312
+          ],
+          "support": 32223
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33344
+          ],
+          "support": 32191
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33800
+          ],
+          "support": 31735
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33808
+          ],
+          "support": 31727
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33824
+          ],
+          "support": 31711
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33856
+          ],
+          "support": 31679
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34304
+          ],
+          "support": 31231
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34820
+          ],
+          "support": 30715
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34848
+          ],
+          "support": 30687
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34880
+          ],
+          "support": 30655
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35328
+          ],
+          "support": 30207
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36868
+          ],
+          "support": 28667
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36872
+          ],
+          "support": 28663
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36896
+          ],
+          "support": 28639
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36928
+          ],
+          "support": 28607
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37376
+          ],
+          "support": 28159
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            38912
+          ],
+          "support": 26623
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            40968
+          ],
+          "support": 24567
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            40976
+          ],
+          "support": 24559
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41024
+          ],
+          "support": 24511
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41472
+          ],
+          "support": 24063
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41984
+          ],
+          "support": 23551
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            596
+          ],
+          "support": 64939
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            600
+          ],
+          "support": 64935
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            612
+          ],
+          "support": 64923
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1112
+          ],
+          "support": 64423
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1560
+          ],
+          "support": 63975
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1608
+          ],
+          "support": 63927
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1616
+          ],
+          "support": 63919
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1632
+          ],
+          "support": 63903
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2148
+          ],
+          "support": 63387
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2596
+          ],
+          "support": 62939
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2628
+          ],
+          "support": 62907
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2656
+          ],
+          "support": 62879
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4196
+          ],
+          "support": 61339
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4644
+          ],
+          "support": 60891
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4676
+          ],
+          "support": 60859
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4680
+          ],
+          "support": 60855
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4704
+          ],
+          "support": 60831
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6180
+          ],
+          "support": 59355
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6212
+          ],
+          "support": 59323
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6240
+          ],
+          "support": 59295
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6660
+          ],
+          "support": 58875
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6688
+          ],
+          "support": 58847
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6720
+          ],
+          "support": 58815
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8280
+          ],
+          "support": 57255
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8728
+          ],
+          "support": 56807
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8776
+          ],
+          "support": 56759
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8784
+          ],
+          "support": 56751
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9240
+          ],
+          "support": 56295
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9288
+          ],
+          "support": 56247
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9296
+          ],
+          "support": 56239
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9736
+          ],
+          "support": 55799
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9744
+          ],
+          "support": 55791
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9792
+          ],
+          "support": 55743
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            10816
+          ],
+          "support": 54719
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32852
+          ],
+          "support": 32683
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32856
+          ],
+          "support": 32679
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            32868
+          ],
+          "support": 32667
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33300
+          ],
+          "support": 32235
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33304
+          ],
+          "support": 32231
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33316
+          ],
+          "support": 32219
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33348
+          ],
+          "support": 32187
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33352
+          ],
+          "support": 32183
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33360
+          ],
+          "support": 32175
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33376
+          ],
+          "support": 32159
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33816
+          ],
+          "support": 31719
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33864
+          ],
+          "support": 31671
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33872
+          ],
+          "support": 31663
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33888
+          ],
+          "support": 31647
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34312
+          ],
+          "support": 31223
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34320
+          ],
+          "support": 31215
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34336
+          ],
+          "support": 31199
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34368
+          ],
+          "support": 31167
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34852
+          ],
+          "support": 30683
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34884
+          ],
+          "support": 30651
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34912
+          ],
+          "support": 30623
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35332
+          ],
+          "support": 30203
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35360
+          ],
+          "support": 30175
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35392
+          ],
+          "support": 30143
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36900
+          ],
+          "support": 28635
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36932
+          ],
+          "support": 28603
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36936
+          ],
+          "support": 28599
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36960
+          ],
+          "support": 28575
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37380
+          ],
+          "support": 28155
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37384
+          ],
+          "support": 28151
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37408
+          ],
+          "support": 28127
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37440
+          ],
+          "support": 28095
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            38916
+          ],
+          "support": 26619
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            38944
+          ],
+          "support": 26591
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            38976
+          ],
+          "support": 26559
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39424
+          ],
+          "support": 26111
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            40984
+          ],
+          "support": 24551
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41032
+          ],
+          "support": 24503
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41040
+          ],
+          "support": 24495
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41480
+          ],
+          "support": 24055
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41488
+          ],
+          "support": 24047
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41536
+          ],
+          "support": 23999
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41992
+          ],
+          "support": 23543
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42000
+          ],
+          "support": 23535
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42048
+          ],
+          "support": 23487
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42496
+          ],
+          "support": 23039
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            43072
+          ],
+          "support": 22463
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            43520
+          ],
+          "support": 22015
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            1624
+          ],
+          "support": 63911
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            2660
+          ],
+          "support": 62875
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            4708
+          ],
+          "support": 60827
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6244
+          ],
+          "support": 59291
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6692
+          ],
+          "support": 58843
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6724
+          ],
+          "support": 58811
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6752
+          ],
+          "support": 58783
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            8792
+          ],
+          "support": 56743
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9304
+          ],
+          "support": 56231
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9752
+          ],
+          "support": 55783
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9800
+          ],
+          "support": 55735
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9808
+          ],
+          "support": 55727
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33364
+          ],
+          "support": 32171
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33368
+          ],
+          "support": 32167
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33380
+          ],
+          "support": 32155
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            33880
+          ],
+          "support": 31655
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34328
+          ],
+          "support": 31207
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34376
+          ],
+          "support": 31159
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34384
+          ],
+          "support": 31151
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34400
+          ],
+          "support": 31135
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34916
+          ],
+          "support": 30619
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35364
+          ],
+          "support": 30171
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35396
+          ],
+          "support": 30139
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35424
+          ],
+          "support": 30111
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            36964
+          ],
+          "support": 28571
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37412
+          ],
+          "support": 28123
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37444
+          ],
+          "support": 28091
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37448
+          ],
+          "support": 28087
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37472
+          ],
+          "support": 28063
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            38948
+          ],
+          "support": 26587
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            38980
+          ],
+          "support": 26555
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39008
+          ],
+          "support": 26527
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39428
+          ],
+          "support": 26107
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39456
+          ],
+          "support": 26079
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39488
+          ],
+          "support": 26047
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41048
+          ],
+          "support": 24487
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41496
+          ],
+          "support": 24039
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41544
+          ],
+          "support": 23991
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41552
+          ],
+          "support": 23983
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42008
+          ],
+          "support": 23527
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42056
+          ],
+          "support": 23479
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42064
+          ],
+          "support": 23471
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42504
+          ],
+          "support": 23031
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42512
+          ],
+          "support": 23023
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42560
+          ],
+          "support": 22975
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            43584
+          ],
+          "support": 21951
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            6756
+          ],
+          "support": 58779
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            9816
+          ],
+          "support": 55719
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            34392
+          ],
+          "support": 31143
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            35428
+          ],
+          "support": 30107
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            37476
+          ],
+          "support": 28059
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39012
+          ],
+          "support": 26523
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39460
+          ],
+          "support": 26075
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39492
+          ],
+          "support": 26043
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39520
+          ],
+          "support": 26015
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            41560
+          ],
+          "support": 23975
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42072
+          ],
+          "support": 23463
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42520
+          ],
+          "support": 23015
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42568
+          ],
+          "support": 22967
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42576
+          ],
+          "support": 22959
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            39524
+          ],
+          "support": 26011
+        },
+        {
+          "kind": "abstract",
+          "refuted": [
+            42584
+          ],
+          "support": 22951
+        }
+      ],
+      "proven": [
+        1,
+        2,
+        128,
+        256,
+        16384,
+        12,
+        40,
+        48,
+        1028,
+        2056,
+        2064,
+        3072,
+        4112,
+        5120,
+        8196,
+        8224,
+        12288
+      ],
+      "rejected": {
+        "classes": [
+          396,
+          168,
+          78
+        ]
+      }
+    }
+  },
+  "positives": 2196,
+  "proofs": {
+    "prefix": {
+      "rules": {
+        "high": "single affected window",
+        "low": "single affected window"
+      },
+      "unknown": [],
+      "words": {
+        "minimal": 13,
+        "models": 384,
+        "sound": 62368,
+        "witnesses": [
+          [
+            [
+              0,
+              279
+            ]
+          ],
+          [
+            [
+              1,
+              279
+            ]
+          ],
+          [
+            [
+              8,
+              279
+            ]
+          ],
+          [
+            [
+              2,
+              279
+            ],
+            [
+              3,
+              4427
+            ]
+          ],
+          [
+            [
+              4,
+              279
+            ],
+            [
+              12,
+              4427
+            ]
+          ],
+          [
+            [
+              3,
+              4427
+            ],
+            [
+              4,
+              279
+            ],
+            [
+              5,
+              6503
+            ]
+          ],
+          [
+            [
+              2,
+              279
+            ],
+            [
+              6,
+              4427
+            ],
+            [
+              7,
+              20875
+            ]
+          ],
+          [
+            [
+              4,
+              279
+            ],
+            [
+              6,
+              4427
+            ],
+            [
+              7,
+              20875
+            ]
+          ],
+          [
+            [
+              3,
+              4427
+            ],
+            [
+              4,
+              279
+            ],
+            [
+              11,
+              6503
+            ]
+          ],
+          [
+            [
+              2,
+              279
+            ],
+            [
+              10,
+              9563
+            ],
+            [
+              12,
+              4427
+            ]
+          ],
+          [
+            [
+              2,
+              279
+            ],
+            [
+              12,
+              4427
+            ],
+            [
+              13,
+              9563
+            ]
+          ],
+          [
+            [
+              2,
+              279
+            ],
+            [
+              6,
+              4427
+            ],
+            [
+              14,
+              20875
+            ]
+          ],
+          [
+            [
+              4,
+              279
+            ],
+            [
+              6,
+              4427
+            ],
+            [
+              14,
+              20875
+            ]
+          ]
+        ]
+      }
+    },
+    "suffix": {
+      "rules": {
+        "coverage": "restriction of domain",
+        "high": "substitution at the high input",
+        "low": "substitution at the low input"
+      },
+      "unknown": [],
+      "words": {
+        "minimal": 17,
+        "models": 280,
+        "sound": 65256,
+        "witnesses": [
+          [
+            [
+              0,
+              21951
+            ]
+          ],
+          [
+            [
+              1,
+              21951
+            ]
+          ],
+          [
+            [
+              7,
+              21951
+            ]
+          ],
+          [
+            [
+              8,
+              21951
+            ]
+          ],
+          [
+            [
+              14,
+              21951
+            ]
+          ],
+          [
+            [
+              2,
+              22951
+            ],
+            [
+              3,
+              26011
+            ]
+          ],
+          [
+            [
+              3,
+              26011
+            ],
+            [
+              5,
+              22951
+            ]
+          ],
+          [
+            [
+              4,
+              26011
+            ],
+            [
+              5,
+              22951
+            ]
+          ],
+          [
+            [
+              2,
+              22951
+            ],
+            [
+              10,
+              26011
+            ]
+          ],
+          [
+            [
+              3,
+              21951
+            ],
+            [
+              11,
+              22951
+            ]
+          ],
+          [
+            [
+              4,
+              21951
+            ],
+            [
+              11,
+              22951
+            ]
+          ],
+          [
+            [
+              10,
+              21951
+            ],
+            [
+              11,
+              22951
+            ]
+          ],
+          [
+            [
+              4,
+              26011
+            ],
+            [
+              12,
+              22951
+            ]
+          ],
+          [
+            [
+              10,
+              26011
+            ],
+            [
+              12,
+              22951
+            ]
+          ],
+          [
+            [
+              2,
+              21951
+            ],
+            [
+              13,
+              26011
+            ]
+          ],
+          [
+            [
+              5,
+              21951
+            ],
+            [
+              13,
+              26011
+            ]
+          ],
+          [
+            [
+              12,
+              21951
+            ],
+            [
+              13,
+              26011
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "removal": {
+    "atoms": {
+      "prefix": [
+        "high",
+        "low"
+      ],
+      "suffix": [
+        "coverage",
+        "high",
+        "low"
+      ]
+    },
+    "paths": 17147,
+    "policy": {
+      "missed": 0,
+      "permitted": true,
+      "program": [
+        "SE",
+        "PE",
+        "ST"
+      ],
+      "work": 36692992
+    },
+    "proven": {
+      "prefix": [
+        1,
+        2,
+        256,
+        12,
+        4112,
+        56,
+        196,
+        208,
+        2072,
+        5124,
+        12292,
+        16452,
+        16464
+      ],
+      "suffix": [
+        1,
+        2,
+        128,
+        256,
+        16384,
+        12,
+        40,
+        48,
+        1028,
+        2056,
+        2064,
+        3072,
+        4112,
+        5120,
+        8196,
+        8224,
+        12288
+      ]
+    }
+  },
+  "with_proofs": {
+    "best": {
+      "missed": 0,
+      "permitted": true,
+      "program": [
+        "SE",
+        "PE",
+        "ST"
+      ],
+      "work": 37042176
+    },
+    "candidates": [
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [],
+        "work": 59125248
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE"
+        ],
+        "work": 44762112
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT"
+        ],
+        "work": 56130048
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW"
+        ],
+        "work": 77376212
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE"
+        ],
+        "work": 44192768
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST"
+        ],
+        "work": 57180672
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW"
+        ],
+        "work": 66445156
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PE",
+          "PT"
+        ],
+        "work": 43641856
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW"
+        ],
+        "work": 54603990
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE"
+        ],
+        "work": 37769216
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "ST"
+        ],
+        "work": 45416960
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SW"
+        ],
+        "work": 50497934
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "PE"
+        ],
+        "work": 47143424
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "SE"
+        ],
+        "work": 46119424
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "ST"
+        ],
+        "work": 57387520
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "SW"
+        ],
+        "work": 64051644
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE"
+        ],
+        "work": 62979284
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE"
+        ],
+        "work": 64659156
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "ST"
+        ],
+        "work": 77647060
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SW"
+        ],
+        "work": 86911544
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE"
+        ],
+        "work": 37687296
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SE",
+          "PT"
+        ],
+        "work": 42109440
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW"
+        ],
+        "work": 55070592
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "ST"
+        ],
+        "work": 43330560
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "SW"
+        ],
+        "work": 48193408
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PE"
+        ],
+        "work": 49293824
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "ST",
+          "PT"
+        ],
+        "work": 57566720
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PW"
+        ],
+        "work": 72246276
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "SE"
+        ],
+        "work": 46994944
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PE"
+        ],
+        "work": 58558308
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SW",
+          "PT"
+        ],
+        "work": 66831204
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PW"
+        ],
+        "work": 81510760
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "SE"
+        ],
+        "work": 56259428
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PE",
+          "PT",
+          "SE"
+        ],
+        "work": 37563392
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PE",
+          "PT",
+          "ST"
+        ],
+        "work": 44493824
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PE",
+          "PT",
+          "SW"
+        ],
+        "work": 48536046
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW",
+          "SE"
+        ],
+        "work": 47611094
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW",
+          "ST"
+        ],
+        "work": 55258838
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW",
+          "SW"
+        ],
+        "work": 60339812
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PE",
+          "SE",
+          "PT"
+        ],
+        "work": 35764224
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE",
+          "PW"
+        ],
+        "work": 42949132
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE",
+          "ST"
+        ],
+        "work": 37124096
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE",
+          "SW"
+        ],
+        "work": 39765756
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PE",
+          "ST",
+          "PT"
+        ],
+        "work": 44739072
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "ST",
+          "PW"
+        ],
+        "work": 53209882
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "ST",
+          "SE"
+        ],
+        "work": 39228416
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PE",
+          "SW",
+          "PT"
+        ],
+        "work": 49820046
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SW",
+          "PW"
+        ],
+        "work": 58290856
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SW",
+          "SE"
+        ],
+        "work": 44309390
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "PE",
+          "SE"
+        ],
+        "work": 41064960
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "PE",
+          "ST"
+        ],
+        "work": 47995392
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "PE",
+          "SW"
+        ],
+        "work": 52037614
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "SE",
+          "PE"
+        ],
+        "work": 41528832
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "SE",
+          "ST"
+        ],
+        "work": 45808128
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "SE",
+          "SW"
+        ],
+        "work": 49094760
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "ST",
+          "PE"
+        ],
+        "work": 50832128
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "ST",
+          "SE"
+        ],
+        "work": 48737024
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "SW",
+          "PE"
+        ],
+        "work": 57496252
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "PT",
+          "SW",
+          "SE"
+        ],
+        "work": 55401148
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE",
+          "SE"
+        ],
+        "work": 55986388
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE",
+          "ST"
+        ],
+        "work": 63634132
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE",
+          "SW"
+        ],
+        "work": 68715106
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE",
+          "PE"
+        ],
+        "work": 56958164
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE",
+          "ST"
+        ],
+        "work": 63796948
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE",
+          "SW"
+        ],
+        "work": 68659796
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "ST",
+          "PE"
+        ],
+        "work": 68104404
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "ST",
+          "SE"
+        ],
+        "work": 67461332
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SW",
+          "PE"
+        ],
+        "work": 77368888
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SW",
+          "SE"
+        ],
+        "work": 76725816
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SE",
+          "PE",
+          "PT"
+        ],
+        "work": 35682304
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE",
+          "PW"
+        ],
+        "work": 42867212
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE",
+          "ST"
+        ],
+        "work": 37042176
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE",
+          "SW"
+        ],
+        "work": 39683836
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SE",
+          "PT",
+          "PE"
+        ],
+        "work": 37518848
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SE",
+          "PT",
+          "ST"
+        ],
+        "work": 41798144
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SE",
+          "PT",
+          "SW"
+        ],
+        "work": 45084776
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW",
+          "PE"
+        ],
+        "work": 47369600
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW",
+          "ST"
+        ],
+        "work": 54208384
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW",
+          "SW"
+        ],
+        "work": 59071232
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "ST",
+          "PE"
+        ],
+        "work": 38677504
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SE",
+          "ST",
+          "PT"
+        ],
+        "work": 42036224
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "ST",
+          "PW"
+        ],
+        "work": 51864560
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "SW",
+          "PE"
+        ],
+        "work": 43540352
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SE",
+          "SW",
+          "PT"
+        ],
+        "work": 46899072
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "SW",
+          "PW"
+        ],
+        "work": 56727408
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "ST",
+          "PE",
+          "PT"
+        ],
+        "work": 48615936
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PE",
+          "PW"
+        ],
+        "work": 57086746
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PE",
+          "SE"
+        ],
+        "work": 43105280
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "ST",
+          "PT",
+          "PE"
+        ],
+        "work": 51011328
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "ST",
+          "PT",
+          "SE"
+        ],
+        "work": 48916224
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PW",
+          "PE"
+        ],
+        "work": 62703620
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PW",
+          "SE"
+        ],
+        "work": 62060548
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "SE",
+          "PE"
+        ],
+        "work": 42341888
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "ST",
+          "SE",
+          "PT"
+        ],
+        "work": 45700608
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "SE",
+          "PW"
+        ],
+        "work": 55528944
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SW",
+          "PE",
+          "PT"
+        ],
+        "work": 57880420
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PE",
+          "PW"
+        ],
+        "work": 66351230
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PE",
+          "SE"
+        ],
+        "work": 52369764
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SW",
+          "PT",
+          "PE"
+        ],
+        "work": 60275812
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SW",
+          "PT",
+          "SE"
+        ],
+        "work": 58180708
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PW",
+          "PE"
+        ],
+        "work": 71968104
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PW",
+          "SE"
+        ],
+        "work": 71325032
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "SE",
+          "PE"
+        ],
+        "work": 51606372
+      },
+      {
+        "missed": 132,
+        "permitted": false,
+        "program": [
+          "SW",
+          "SE",
+          "PT"
+        ],
+        "work": 54965092
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "SE",
+          "PW"
+        ],
+        "work": 64793428
+      }
+    ],
+    "scored_rows": 1804740
+  },
+  "without_proofs": {
+    "best": {
+      "missed": 0,
+      "permitted": true,
+      "program": [
+        "SE",
+        "PE",
+        "ST"
+      ],
+      "work": 37042176
+    },
+    "candidates": [
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [],
+        "work": 59125248
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE"
+        ],
+        "work": 44762112
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT"
+        ],
+        "work": 56130048
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW"
+        ],
+        "work": 73256484
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE"
+        ],
+        "work": 44192768
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST"
+        ],
+        "work": 57180672
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW"
+        ],
+        "work": 60644112
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PT"
+        ],
+        "work": 43641856
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW"
+        ],
+        "work": 53830702
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE"
+        ],
+        "work": 37769216
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "ST"
+        ],
+        "work": 45416960
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SW"
+        ],
+        "work": 46740088
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "PE"
+        ],
+        "work": 47143424
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "SE"
+        ],
+        "work": 46119424
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "ST"
+        ],
+        "work": 57387520
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "SW"
+        ],
+        "work": 59128176
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE"
+        ],
+        "work": 62310436
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE"
+        ],
+        "work": 62806564
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "ST"
+        ],
+        "work": 73964580
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SW"
+        ],
+        "work": 76739948
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE"
+        ],
+        "work": 37687296
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PT"
+        ],
+        "work": 42109440
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW"
+        ],
+        "work": 53405056
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "ST"
+        ],
+        "work": 43330560
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "SW"
+        ],
+        "work": 47874560
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PE"
+        ],
+        "work": 49293824
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PT"
+        ],
+        "work": 57566720
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PW"
+        ],
+        "work": 69843988
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "SE"
+        ],
+        "work": 46994944
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PE"
+        ],
+        "work": 54227728
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PT"
+        ],
+        "work": 60198672
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PW"
+        ],
+        "work": 70494170
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "SE"
+        ],
+        "work": 55724816
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PT",
+          "SE"
+        ],
+        "work": 37563392
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PT",
+          "ST"
+        ],
+        "work": 44493824
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PT",
+          "SW"
+        ],
+        "work": 45134328
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW",
+          "SE"
+        ],
+        "work": 47484974
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW",
+          "ST"
+        ],
+        "work": 54489646
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "PW",
+          "SW"
+        ],
+        "work": 55682174
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE",
+          "PT"
+        ],
+        "work": 35764224
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE",
+          "PW"
+        ],
+        "work": 42730044
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE",
+          "ST"
+        ],
+        "work": 37124096
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SE",
+          "SW"
+        ],
+        "work": 39367792
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PE",
+          "ST",
+          "PT"
+        ],
+        "work": 44739072
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "ST",
+          "PW"
+        ],
+        "work": 52686722
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "ST",
+          "SE"
+        ],
+        "work": 39228416
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SW",
+          "PT"
+        ],
+        "work": 45536888
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SW",
+          "PW"
+        ],
+        "work": 52220804
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PE",
+          "SW",
+          "SE"
+        ],
+        "work": 43760504
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "PE",
+          "SE"
+        ],
+        "work": 41064960
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "PE",
+          "ST"
+        ],
+        "work": 47995392
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "PE",
+          "SW"
+        ],
+        "work": 48635896
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "SE",
+          "PE"
+        ],
+        "work": 41528832
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "SE",
+          "ST"
+        ],
+        "work": 45808128
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "SE",
+          "SW"
+        ],
+        "work": 48719520
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "ST",
+          "PE"
+        ],
+        "work": 50832128
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "ST",
+          "SE"
+        ],
+        "work": 48737024
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "SW",
+          "PE"
+        ],
+        "work": 53886832
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "PT",
+          "SW",
+          "SE"
+        ],
+        "work": 54834032
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE",
+          "SE"
+        ],
+        "work": 55964708
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE",
+          "ST"
+        ],
+        "work": 62969380
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "PE",
+          "SW"
+        ],
+        "work": 64161908
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE",
+          "PE"
+        ],
+        "work": 56637988
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE",
+          "ST"
+        ],
+        "work": 62159396
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SE",
+          "SW"
+        ],
+        "work": 66171172
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "ST",
+          "PE"
+        ],
+        "work": 66388516
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "ST",
+          "SE"
+        ],
+        "work": 65226276
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SW",
+          "PE"
+        ],
+        "work": 70586476
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "PW",
+          "SW",
+          "SE"
+        ],
+        "work": 72695916
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE",
+          "PT"
+        ],
+        "work": 35682304
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE",
+          "PW"
+        ],
+        "work": 42648124
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE",
+          "ST"
+        ],
+        "work": 37042176
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PE",
+          "SW"
+        ],
+        "work": 39285872
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PT",
+          "PE"
+        ],
+        "work": 37518848
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PT",
+          "ST"
+        ],
+        "work": 41798144
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PT",
+          "SW"
+        ],
+        "work": 44709536
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW",
+          "PE"
+        ],
+        "work": 47236480
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW",
+          "ST"
+        ],
+        "work": 52757888
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "PW",
+          "SW"
+        ],
+        "work": 56769664
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "ST",
+          "PE"
+        ],
+        "work": 38677504
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SE",
+          "ST",
+          "PT"
+        ],
+        "work": 42036224
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "ST",
+          "PW"
+        ],
+        "work": 50807728
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "SW",
+          "PE"
+        ],
+        "work": 43180544
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SE",
+          "SW",
+          "PT"
+        ],
+        "work": 46477824
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SE",
+          "SW",
+          "PW"
+        ],
+        "work": 55157008
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PE",
+          "PT"
+        ],
+        "work": 48615936
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PE",
+          "PW"
+        ],
+        "work": 56563586
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PE",
+          "SE"
+        ],
+        "work": 43105280
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PT",
+          "PE"
+        ],
+        "work": 51011328
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PT",
+          "SE"
+        ],
+        "work": 48916224
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PW",
+          "PE"
+        ],
+        "work": 62267924
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "PW",
+          "SE"
+        ],
+        "work": 61105684
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "SE",
+          "PE"
+        ],
+        "work": 42341888
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "ST",
+          "SE",
+          "PT"
+        ],
+        "work": 45700608
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "ST",
+          "SE",
+          "PW"
+        ],
+        "work": 54472112
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PE",
+          "PT"
+        ],
+        "work": 53024528
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PE",
+          "PW"
+        ],
+        "work": 59708444
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PE",
+          "SE"
+        ],
+        "work": 51248144
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PT",
+          "PE"
+        ],
+        "work": 54957328
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PT",
+          "SE"
+        ],
+        "work": 55904528
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PW",
+          "PE"
+        ],
+        "work": 64340698
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "PW",
+          "SE"
+        ],
+        "work": 66450138
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "SE",
+          "PE"
+        ],
+        "work": 51030800
+      },
+      {
+        "missed": 132,
+        "permitted": true,
+        "program": [
+          "SW",
+          "SE",
+          "PT"
+        ],
+        "work": 54328080
+      },
+      {
+        "missed": 0,
+        "permitted": true,
+        "program": [
+          "SW",
+          "SE",
+          "PW"
+        ],
+        "work": 63007264
+      }
+    ],
+    "scored_rows": 1804740
+  }
+}
