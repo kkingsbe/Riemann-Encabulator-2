@@ -6,6 +6,8 @@
 
 **[Persistent recursive engine](persistent/README.md)** saves verified methods as reusable parents. Start or continue a search, fork it with a discovery removed, verify its history or export a method to a fresh solver.
 
+**[Closed Loop 4 · Discovering algebraic operations](persistent/reductions/README.md)** learned 16 formulas for combining equations. The engine [rediscovered signed minors](persistent/reductions/THEOREM.md) by solving symbolic coefficient constraints. Fifteen formulas fired on fresh problems. Six generations enabled 786 additional variable eliminations, against 177 with the first generation alone and 830 with direct cancellation. The extension remains experimental.
+
 **[Closed Loop 3 · Persistent discovery](loop3/README.md)** ran six public generations on 480 polynomial fields. Seven of 29 learned methods combined two prior discoveries. Three [required depth three](loop3/THEOREM.md) on the observed fields. Reuse cost 0.10% more on calibration than limiting proposals to primitive parents. The controlled study remains on hold.
 
 **[Closed Loop 2 · Reusable algebraic deductions](deductions/README.md)** tested 1,708 three-stage chains on 200 new polynomial systems. The best development gain of 8.06% disappeared on calibration. No chain qualified. A [proof and cost bound](deductions/THEOREM.md) explain why the fixed rule resolved every system and why even free choice at unlimited depth could recover only about half the cost of the first search. The pilot stopped before training.

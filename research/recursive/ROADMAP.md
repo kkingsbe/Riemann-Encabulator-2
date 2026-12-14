@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Closed Loop 3
+13 December 2026, updated after Closed Loop 4
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -46,9 +46,11 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 3](loop3/README.md) exercised the [persistent engine](persistent/README.md) through six public generations. It learned 29 methods. Seven combined two prior discoveries. Removing either tested ancestor and rebuilding did not hurt performance. Allowing reuse cost 0.10% more on calibration than restricting proposals to primitive parents. Sampling saved 79.91% of discovery work relative to using all development fields. A [depth calculation](loop3/THEOREM.md) found three methods that needed three tests to reproduce their decisions. The third calibration panel offered only 1.13% additional savings over a single decision even at unlimited depth.
 
-**Hold Study 9.** The software can grow its own library across restarts. The next milestone is a method whose presence measurably improves subsequent discovery.
+[Closed Loop 4](persistent/reductions/README.md) mined actual elimination traces and synthesized 16 operations with symbolic proofs. The engine rediscovered [signed maximal minors](persistent/reductions/THEOREM.md) for small sparse blocks. Eight operations combined two learned parents. On 240 fresh fields the full library enabled 786 additional eliminations, against 177 with its first formula. Direct cancellation enabled 830. The learned library used 1.65% more execution work than direct cancellation. Withdrawing either tested parent changed the next search. Both parents were rediscovered and both rebuilt libraries recovered 786 eliminations.
 
-**Next priority is to learn operations on the mathematics itself.** Retain the engine and use the 215 public systems with residual equations as development evidence. Extract candidate reductions from repeated elimination traces, prove when they apply, and let a saved reduction produce new traces for the same extractor. Keep the checker outside the learner. A single conditional choice already leaves too little room on the third calibration panel. Check each proposed change against an exact work bound and a strong solver on new public supports before spending a training budget. Measure whether an earlier reduction changes what gets discovered under matched compute.
+**Hold Study 9.** Verified formulas already feed the next search. We still need evidence that doing so improves discovery under matched compute.
+
+**Next priority is to learn when a reduction is worth applying.** On the public traces, estimate how much work could be saved by skipping fruitless block matches, sharing common products across formulas and stopping once the residual is solved. Compare against an equally optimized direct canceller and against using no extra equations. Count the cost of choosing, proving and loading each operation. If even free selection cannot pay for discovery, change the mathematical task or operation family before fitting. Retain independently checked consequences and replayable withdrawal experiments.
 
 Before fitting, require room for a useful successor on both development and calibration at each link. Include synthesis, verification and all expanded calls. Only then run three rounds from one frozen interpreter, rebuild downstream searches after withdrawing each parent, restore them and check the final method in a fresh solver. Keep the original assessment reserve sealed until that decision.
 
