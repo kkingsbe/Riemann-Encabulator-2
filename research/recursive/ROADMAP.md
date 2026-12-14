@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-14 December 2026, updated after Closed Loop 7I
+14 December 2026, updated after Study 9
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -14,7 +14,9 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 ## Current decision
 
-The [six blockers](BLOCKERS.md) have passed their bounded tests in separate experiments. Loop 7D learned useful mathematical representations. Loop 7E showed two causal improvements to proof search. Loop 7F transferred proofs from integer sets to two new structures. Loop 7G recovered its learning costs against alternatives that retained their work. Loop 7H chose its own research questions. Loop 7I transferred a learned proof strategy between mathematical environments. The next challenge is demonstrating these capabilities together.
+[Study 9](persistent/integrated/README.md) integrated the [six bounded capabilities](BLOCKERS.md) in one repeated-product experiment. In 313 of 320 paired histories, two changes to the research representation led to successors meeting strict operation budgets. The method transferred in both directions between linear operators and graph paths. The [worked proof](persistent/integrated/THEOREM.md) shows how a new instruction changes the next hypothesis. These tasks contain deliberately repeated structure.
+
+**Next priority is learning when to continue.** On the tested workload, stopping after three cycles was cheaper than continuing to six. Try one online investigator with the option to stop, retire instructions, switch research directions and adapt to changing structure. Compare with each single recursive proposer, fixed stopping times, direct evaluation and greedy optimization. Give them the same opportunities. Charge every exploratory step and withhold future demand. Preserve the polynomial reserve. The open question is whether the system can sustain net improvement without a supplied recurring hierarchy.
 
 [Study 7](scaling/README.md) established the benchmark without meeting its scaling criterion. [Study 8](library/README.md) completed the library and intervention. Growth helped the original bank, but removing the selected tool improved the useful-run rate. Two gate substitutions could reach none of the 28 transfer pairs even after relaxing intermediate verification. The [general proof from run 0](library/THEOREM.md) is a separate mathematical result.
 
@@ -62,7 +64,7 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 7D](persistent/observables/README.md) gave the engine polynomial maps and differential equations. It inferred new coordinates from the equations, derived action laws in those coordinates and repeated the process. On fresh assessment it proved 72 of 72 invariants against one for three direct searches combined. Removing either learned level stopped all 24 coupled solves under the original cap. A specialist supplied with the latent structure matched the full coverage more cheaply. [The proof](persistent/observables/THEOREM.md) gives an example of reuse in the same interpreter.
 
-[Closed Loop 7E](persistent/envelopes/README.md) learned conditional move rules that improve discovery of the next such rules. In 64 paired assessment runs, removing A reduced on-budget discoveries of B from 56 to three. Removing B reduced discoveries of C from 58 to 35. C saved 7.62% over B on fresh questions. The effect weakened at longer horizons. The full Study 9 comparison with a conventional optimizer and independent cross-structure replication remains open.
+[Closed Loop 7E](persistent/envelopes/README.md) learned conditional move rules that improve discovery of the next such rules. In 64 paired assessment runs, removing A reduced on-budget discoveries of B from 56 to three. Removing B reduced discoveries of C from 58 to 35. C saved 7.62% over B on fresh questions. The effect weakened at longer horizons. Study 9 subsequently added a conventional optimizer and a separate replication in a new product language.
 
 [Closed Loop 7F](persistent/implications/README.md) learned explicit conditions for using earlier proofs. On fresh graphs and trees it saved 16.24% and 22.48% of work respectively. Blind reuse gave 57 wrong answers. A direct solver with a complete cache tied every time. When travel schedules changed, cheaper short-window procedures often won. This study tested the resulting rules across structures. Replicating the whole recursive chain across structures remains open.
 
@@ -72,7 +74,7 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 7I](persistent/exchange/README.md) trained one branching method on 512 graphs, froze it and transferred it to exact finite-field point counts. Against 15 fixed rules it reduced typical proof size by 9.30% on fresh graphs and 7.82% on fresh field problems. Difficulty increased and headroom remained at all six levels. Both adapters were supplied. The largest graph level cost 1.57% more in total. Practice work exceeded the 8,100 nodes saved in assessment.
 
-**Next priority is integration.** Run a persistent investigator across increasingly costly families with one library and one accounting system. Let it choose questions and improve its own proposal method. Require two successive causal gains under removal and restoration, transfer the resulting method without further fitting, then charge all discovery, verification and deployment costs. Track the first failure and preserve an independent replication family. Compare against a fixed method, cumulative learning without changing the proposer and an equally funded conventional optimizer. Keep the reserved polynomial bank sealed until the independent test is specified.
+The [Study 9 decision](persistent/integrated/results/decision.json) records both independent families. The [stress test](persistent/integrated/results/stress.json) shows where the gains stop paying for themselves.
 
 **Later, test transfer across different polynomial templates.** Measure the cost of repeated algebra in derivative verification and substitution on the Loop 6 receipts. Full derivative checks in the primary mixed run cost 301,297 units. Test whether two fields with different supports share smaller computations whose outputs can feed the same interpreter. Count each reusable product or sum once and bound what could be saved after matching, checking and storage. Keep the original exact identity and negative rank checks as the independent reference.
 
@@ -161,6 +163,8 @@ Choose the tool to investigate using development data. Replay from the checkpoin
 Score the fraction of runs that discover a verified new tool which improves a fresh solver by the agreed minimum on unseen tasks. Advance to Study 9 if the growing library beats the controls on this measure and removing the selected tool reduces it. If only the original tasks improve, retain the tool as a solver optimization and investigate why it failed to transfer.
 
 ## Study 9. Improve the discovery process itself
+
+**Completed under the [frozen protocol](persistent/integrated/PROTOCOL.md).** All twelve primary comparisons passed. The strongest same-parent competitor was greedy optimization. The advantage concerns large reductions in the cost of verified ordered products. With only a 5% improvement requirement greedy also succeeded every time. See the [results and limitations](persistent/integrated/README.md).
 
 **Third milestone.** Let the system use a verified mathematical result to change how it chooses the next experiment. For example, a discovered constraint on valid encodings could guide which conjectures to test. The revised procedure must then help the system discover a further improvement to that procedure.
 

@@ -1,6 +1,8 @@
 # Persistent recursive engine
 
-Start with [Closed Loop 7I](exchange/README.md) to apply a learned proof strategy in two mathematical environments. The [example](exchange/THEOREM.md) derives a finite-field point count with a rule trained only on graphs. The [deployment command](exchange/run.py) accepts new questions and checks proof receipts.
+Start with [Study 9](integrated/README.md) to run an investigator that extends its own working language and uses the resulting representations for further discovery. The [journal command](integrated/run.py) supports restart, deployment and verification. The [example](integrated/THEOREM.md) transfers a learned product program between linear maps and weighted graphs.
+
+[Closed Loop 7I](exchange/README.md) applies a learned proof strategy in two mathematical environments. The [example](exchange/THEOREM.md) derives a finite-field point count with a rule trained only on graphs. The [deployment command](exchange/run.py) accepts new questions and checks proof receipts.
 
 [Closed Loop 7H](agenda/README.md) runs an autonomous research journal. The engine diagnoses delays in its own proofs, generates new questions, constructs candidate laws and chooses how to spend its experiment budget. The [example](agenda/THEOREM.md) traces three successive decisions before the independent evaluation.
 

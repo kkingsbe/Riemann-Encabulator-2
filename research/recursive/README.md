@@ -1,6 +1,8 @@
 # Can a mathematical search program improve its own editor?
 
-**Research fork · 14 December 2026 · eight completed studies with separate follow-ups**
+**Research fork · 14 December 2026 · nine completed studies with separate follow-ups**
+
+**[Study 9 · Integrated recursive discovery](persistent/integrated/README.md)** passed all twelve bounded comparisons. In 313 of 320 histories the investigator twice used a verified change to its own representation to find a useful successor. Both families transferred to a different algebra and repaid discovery costs against the primary controls. The [worked proof](persistent/integrated/THEOREM.md) follows one program across the two links. Continuing past cycle three raised total cost, and the method lost on unstructured inputs.
 
 **[Six blockers and exit tests](BLOCKERS.md)** tracks progress toward a system that improves its own mathematical discovery process. Start here for the current decision.
 
@@ -60,7 +62,7 @@
 
 **[Study 8B · Choosing between constructions](routing/README.md)** tested composition and gate substitution across 1,024 paired runs. Removing the learned choice reduced six-bit solves from 80.46% to 73.00%. A fixed rule that tried matching compositions first and used spare slots for gates solved 92.21% at six bits and 81.34% at seven. A [minimum cover](routing/COVER.md) uses 22 fixed composites to cover the 28 pairs outside Study 8's gate construction.
 
-**[Study 8 · Mathematical tools](library/README.md)** built a verified library and replayed 1,024 runs with a selected tool removed and restored. Growth added 4,214 solves on the main bank. The blocked branch produced more useful runs, and growth added no solutions on the separate transfer panel. [An exhaustive check](library/reachability.py) explains the transfer limit. [A proof from the first run](library/THEOREM.md) classifies a family of encodings for all widths from five onward. Study 9 remains on hold.
+**[Study 8 · Mathematical tools](library/README.md)** built a verified library and replayed 1,024 runs with a selected tool removed and restored. Growth added 4,214 solves on the main bank. The blocked branch produced more useful runs, and growth added no solutions on the separate transfer panel. [An exhaustive check](library/reachability.py) explains the transfer limit. [A proof from the first run](library/THEOREM.md) classifies a family of encodings for all widths from five onward. Study 9 later used ordered products in a separate environment.
 
 **[Study 7 · Search difficulty](scaling/README.md)** crossed three problem widths and three search budgets in 1,024 new paired runs. The updated editor beat diversity sampling by 0.273 percentage points at six bits and 512 attempts. No budget passed both scaling checks. At that longest budget, editing improved random starters and hurt hand-tuned starters relative to leaving them alone. [Protocol](scaling/PROTOCOL.md) and [results](scaling/results/summary.json).
 

@@ -134,10 +134,17 @@ The engine chose what to investigate inside a supplied mathematical field. The r
 | Transfer a learned research decision | One [method](persistent/exchange/results/training/method.json) trained on 512 graphs reduced typical proof size by 9.30% on new graphs and 7.82% on point counts over the field of seven elements. [Removal and restoration](persistent/exchange/results/audit.json) reproduced all 6,144 paired proofs. Every target instance rules out simple color renaming. |
 | Limits and strongest counterexample | The [largest reversal](persistent/exchange/THEOREM.md) cost 4,169 extra nodes. Total work rose 1.57% at the last graph level. Training charged 12,151,109 nodes for an assessment saving of 8,100. Both fields use a human-supplied binary constraint interface. |
 
-## What would change the overall verdict?
+## Integrated test and remaining limits
 
-All six bounded tests have passed in separate experiments. We have yet to demonstrate the six capabilities together in a single continuing research process. The next decision concerns integration under a common cost ledger.
+**14 December 2026.** [Study 9](persistent/integrated/README.md) passed the [bounded test](persistent/integrated/PROTOCOL.md) for two successive discovery gains, matched opportunity, independent checking, transfer and total cost. It brings the six capabilities into one product language. Each run starts with six primitive symbols and automatically learns how to group them. Earlier demonstrations used separate engines.
 
-A credible bounded result needs two causal improvements in succession, independent verification, matched compute, fresh transfer and reproducible removal and restoration. Then run longer without human edits and measure whether improvement continues, plateaus or reverses. No finite run establishes indefinite progress.
+| Capability | Integrated evidence and limit |
+| --- | --- |
+| Extend the language | [New instructions](persistent/integrated/THEOREM.md) consume primitives or earlier verified operations. The researcher chose the associative law, grammar and arity. |
+| Improve the next discovery twice | The full chain met all budgets in 313 of 320 runs. Both withdrawals and both observation-only interventions missed every strict successor target. Greedy reached the weaker 5%-only goal as often as the learner. |
+| Generalize and transfer | The same frozen methods improved new graph and matrix deployments in both directions. The two algebras shared an ordering law. Unstructured letters lost. |
+| Repay discovery | Research plus four deployments saved 42.46% and 43.47% against greedy. [Induction alone](persistent/integrated/results/stress.json) was cheaper than trying both recursive proposals. |
+| Choose research questions | The [investigator](persistent/integrated/engine.py) selected and tested its own hypotheses in six cycles without edits. Humans supplied practice distributions, allowed actions and horizons. |
+| Work across environments | The [audit](persistent/integrated/results/audit.json) checked 16,625 distinct certificates against raw products. The study independently repeated the comparison on a different generator. Both contain planted hierarchies. |
 
-Keep the reserved assessment templates sealed. Loop 7E supplies the bounded discovery test. The wider Study 9 experiment still calls for independent cross-structure replication and a conventional optimizer. The earlier solver studies remain controls. Updates to this document should link to the protocol, proof or audit, strongest counterexample and remaining limitation for each attempted milestone.
+**Still open.** Total cost rose after cycle three. The system needs to recognize when to stop, discard a tool, change its proposal strategy or leave an exhausted family. Compare against simpler recursive methods, allow changing structure, and charge all exploratory work. Keep the reserved assessment templates sealed. No finite run establishes indefinite progress.

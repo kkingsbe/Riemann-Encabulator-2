@@ -241,3 +241,27 @@ jobs:
           python -m research.recursive.persistent.exchange.study replay --workers 2
           python -m research.recursive.persistent.exchange.audit
           python -m research.recursive.persistent.exchange.run verify research/recursive/persistent/exchange/example.json
+  integrated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.14'
+      - run: 'python -m pip install --only-binary=:all: numpy==2.3.5'
+      - name: Study 9 integrated discovery, independent audit and replication
+        run: |
+          python -m unittest -v research.recursive.persistent.integrated.test_integrated
+          python -m research.recursive.persistent.integrated.study replay --workers 3
+          python -m research.recursive.persistent.integrated.audit --workers 3
+          python -m research.recursive.persistent.integrated.replicate --workers 3
+          python -m research.recursive.persistent.integrated.stress --workers 3
+          python -m research.recursive.persistent.integrated.run verify research/recursive/persistent/integrated/example.json
