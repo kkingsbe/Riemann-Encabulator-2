@@ -1,0 +1,27 @@
+{
+  "bank": {
+    "domain": {
+      "laws": "883636e9a39a76c0a696bb8f699eab6a844cc121430894a4d6405eda43f6977c",
+      "panels": {
+        "eleven": {
+          "digest": "3bea9659857983846a5b60e5270e559685608c16b73e27f0142b210399890dd8",
+          "families": 20,
+          "joins": 95522,
+          "statements": 192
+        },
+        "ten": {
+          "digest": "dab05650bef9619e478fdaf4a9791ca6ba162799ef668150bbda758256434130",
+          "families": 25,
+          "joins": 42174,
+          "statements": 235
+        }
+      }
+    },
+    "nodes": 6513,
+    "projection": "64e5d4089ccf4e9127906dc8ddbc45c9e87ed14f3ef9feaf67c96ba9570953a8",
+    "root": "148f946cc8e6c5ef532b3419db5f7e49bc152cbd57a7bcb4ac4b8ab7acb2f50e"
+  },
+  "build_ns": 4289558000,
+  "cpu_ns": 4187500000,
+  "design": "8f788b00eaabd5272ebaa61386191d3b043edb1ed8489b76997e97599a499348"
+}

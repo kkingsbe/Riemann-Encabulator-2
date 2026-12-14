@@ -1,0 +1,26 @@
+{
+  "eleven": {
+    "counts": {
+      "compact": 56190,
+      "direct_failure": 14,
+      "joins": 95522,
+      "paths": 7300,
+      "solvable": 97,
+      "statements": 192,
+      "valid": 32018
+    },
+    "digest": "f404b15f1d02cd3c6e4df822a6e93ae14c70ccaae1cbdabf6cfc9d11d4fe0691"
+  },
+  "ten": {
+    "counts": {
+      "compact": 27474,
+      "direct_failure": 0,
+      "joins": 42174,
+      "paths": 2182,
+      "solvable": 110,
+      "statements": 235,
+      "valid": 12518
+    },
+    "digest": "074020e009ccf6df77d43f36a68b49110bc052df0023304b4be5008c2e9c8cd1"
+  }
+}

@@ -4,6 +4,8 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Study 8H-A · Reusing verified proofs](certificates/README.md)** saved 23.93% of search time at ten bits and 30.57% at eleven bits with identical decisions. All twelve comparisons passed, including the controls for caching final answers. Charging the library build once left 13.50% savings against direct verification over the full workload. A [reloaded proof](certificates/THEOREM.md) became a premise in a twelve-bit result. Researchers supplied the inference rule. Discovering a useful rule is the next challenge.
+
 **[Study 8H · Learning from failures that escape a proof](residual/README.md)** learned additional checks from recorded 8G failures. Over twelve sweeps they saved 3.96% of compact's work on held problems and 1.97% on a single-family transfer panel. A fixed rule for short witness lists used less work on both. A [finite proof](residual/THEOREM.md) gives the least complete limits for the ten-bit catalogue and a lower bound on the cost of extending compact.
 
 **[Study 8G · When to compute a proof](selection/README.md)** compared direct checks, existing tests and newly derived proofs on groups of candidates sharing a map. The chooser passed 9 of 64 comparisons. Across two ten-bit sweeps the compact 8E rule solved all available cases within the work budget. A [proof of the scoring limit](selection/BOUND.md) also identifies 423 opportunities to apply a stronger learned check that the chooser missed.

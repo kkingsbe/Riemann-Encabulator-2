@@ -1,0 +1,401 @@
+{
+  "alpha": 0.0020833333333333333,
+  "build_ns": 4289558000,
+  "combined_lifetime": {
+    "break_even_runs": 154.26223365410272,
+    "charged_ns": 24192771100,
+    "reference_ns": 27021785300,
+    "saving": 0.10469383012972133
+  },
+  "eleven": {
+    "combined": {
+      "admitted": 244144,
+      "built": 253039,
+      "cache_hits": 2519528,
+      "cold_ns": 2090120400,
+      "cold_work": 2141101494,
+      "entries": 2270014,
+      "full": 0,
+      "inherited": 252655,
+      "load_ns": 141750300,
+      "load_work": 13338624,
+      "ns": 11568550700,
+      "proof": 756527117,
+      "uses": 253039,
+      "warm_ns": 9478430300,
+      "warm_work": 9177633066,
+      "work": 11318734560
+    },
+    "combined_vs_direct": {
+      "ns": 0.3370405508715293,
+      "work": 0.5771895726900377
+    },
+    "combined_vs_memo": {
+      "ns": {
+        "interval": [
+          0.2864895489805926,
+          0.31546001322386924
+        ],
+        "passed": true,
+        "saving": 0.3006602733123862,
+        "wins": 255
+      },
+      "work": {
+        "interval": [
+          0.5299836262319054,
+          0.5305881301319774
+        ],
+        "passed": true,
+        "saving": 0.5302816465603504,
+        "wins": 256
+      }
+    },
+    "direct": {
+      "admitted": 0,
+      "built": 290467,
+      "cache_hits": 0,
+      "cold_ns": 3264954600,
+      "cold_work": 4282212699,
+      "entries": 0,
+      "full": 290030,
+      "inherited": 0,
+      "load_ns": 0,
+      "load_work": 0,
+      "ns": 17449861700,
+      "proof": 0,
+      "uses": 0,
+      "warm_ns": 14184907100,
+      "warm_work": 22488022444,
+      "work": 26770235143
+    },
+    "fresh": {
+      "admitted": 580934,
+      "built": 290467,
+      "cache_hits": 0,
+      "cold_ns": 2010712700,
+      "cold_work": 2149213333,
+      "entries": 0,
+      "full": 0,
+      "inherited": 290030,
+      "load_ns": 141141000,
+      "load_work": 13338624,
+      "ns": 12629285600,
+      "proof": 1793633725,
+      "uses": 290467,
+      "warm_ns": 10618572900,
+      "warm_work": 11041455391,
+      "work": 13190668724
+    },
+    "hits": 290030,
+    "memo": {
+      "admitted": 0,
+      "built": 253039,
+      "cache_hits": 2519528,
+      "cold_ns": 3369406000,
+      "cold_work": 4283010783,
+      "entries": 2270014,
+      "full": 252655,
+      "inherited": 0,
+      "load_ns": 0,
+      "load_work": 0,
+      "ns": 16542104300,
+      "proof": 0,
+      "uses": 0,
+      "warm_ns": 13172698300,
+      "warm_work": 19813843166,
+      "work": 24096853949
+    },
+    "memo_vs_direct": {
+      "ns": 0.05202089366702545,
+      "work": 0.0998639414155108
+    },
+    "n": 589824,
+    "offers": 8497152,
+    "removed": {
+      "admitted": 244144,
+      "built": 290467,
+      "cache_hits": 0,
+      "cold_ns": 3430719500,
+      "cold_work": 4436008475,
+      "entries": 0,
+      "full": 290030,
+      "inherited": 0,
+      "load_ns": 141779500,
+      "load_work": 13338624,
+      "ns": 17987269300,
+      "proof": 757238249,
+      "uses": 290467,
+      "warm_ns": 14556549800,
+      "warm_work": 23106470869,
+      "work": 27542479344
+    },
+    "reuse": {
+      "admitted": 244144,
+      "built": 290467,
+      "cache_hits": 0,
+      "cold_ns": 2015552700,
+      "cold_work": 2140303410,
+      "entries": 0,
+      "full": 0,
+      "inherited": 290030,
+      "load_ns": 145295700,
+      "load_work": 13338624,
+      "ns": 12115918100,
+      "proof": 757238249,
+      "uses": 290467,
+      "warm_ns": 10100365400,
+      "warm_work": 10015637166,
+      "work": 12155940576
+    },
+    "reuse_vs_direct": {
+      "ns": {
+        "interval": [
+          0.2883056835583763,
+          0.3234921191311593
+        ],
+        "passed": true,
+        "saving": 0.3056725429520166,
+        "wins": 252
+      },
+      "work": {
+        "interval": [
+          0.5456650512594237,
+          0.5461850911755745
+        ],
+        "passed": true,
+        "saving": 0.5459158086932759,
+        "wins": 256
+      }
+    },
+    "reuse_vs_fresh": {
+      "ns": 0.040648973842194236,
+      "work": 0.07844394925310683
+    },
+    "reuse_vs_memo": {
+      "ns": 0.2675709280831944,
+      "work": 0.4955382722687556
+    },
+    "reuse_vs_removed": {
+      "ns": {
+        "interval": [
+          0.3093302765104641,
+          0.33931695977625875
+        ],
+        "passed": true,
+        "saving": 0.32641703985607196,
+        "wins": 254
+      },
+      "work": {
+        "interval": [
+          0.5584110119203728,
+          0.5589006454040417
+        ],
+        "passed": true,
+        "saving": 0.5586475558654411,
+        "wins": 256
+      }
+    },
+    "visits": 4789542
+  },
+  "passed": 12,
+  "performance": true,
+  "required": 12,
+  "reuse_lifetime": {
+    "break_even_runs": 131.5721879801291,
+    "charged_ns": 25983119000,
+    "reference_ns": 30039753800,
+    "saving": 0.13504221196380106
+  },
+  "runs": 256,
+  "sweeps": 12,
+  "ten": {
+    "combined": {
+      "admitted": 233199,
+      "built": 242512,
+      "cache_hits": 3410403,
+      "cold_ns": 1757943000,
+      "cold_work": 1598895284,
+      "entries": 1892706,
+      "full": 0,
+      "inherited": 242512,
+      "load_ns": 144687700,
+      "load_work": 13338624,
+      "ns": 8334662400,
+      "proof": 580646649,
+      "uses": 242512,
+      "warm_ns": 6576719400,
+      "warm_work": 5735392613,
+      "work": 7334287897
+    },
+    "combined_vs_direct": {
+      "ns": 0.3379877814838461,
+      "work": 0.5484029660405956
+    },
+    "combined_vs_memo": {
+      "ns": {
+        "interval": [
+          0.19002592860372544,
+          0.2184221334437796
+        ],
+        "passed": true,
+        "saving": 0.20468357767760292,
+        "wins": 253
+      },
+      "work": {
+        "interval": [
+          0.4442720092092621,
+          0.44500042736572465
+        ],
+        "passed": true,
+        "saving": 0.4446398590513915,
+        "wins": 256
+      }
+    },
+    "direct": {
+      "admitted": 0,
+      "built": 328285,
+      "cache_hits": 0,
+      "cold_ns": 2193558900,
+      "cold_work": 2635336413,
+      "entries": 0,
+      "full": 328285,
+      "inherited": 0,
+      "load_ns": 0,
+      "load_work": 0,
+      "ns": 12589892100,
+      "proof": 0,
+      "uses": 0,
+      "warm_ns": 10396333200,
+      "warm_work": 13605443188,
+      "work": 16240779601
+    },
+    "fresh": {
+      "admitted": 656570,
+      "built": 328285,
+      "cache_hits": 0,
+      "cold_ns": 1675631300,
+      "cold_work": 1606912241,
+      "entries": 0,
+      "full": 0,
+      "inherited": 328285,
+      "load_ns": 143354300,
+      "load_work": 13338624,
+      "ns": 10128640700,
+      "proof": 1480893635,
+      "uses": 328285,
+      "warm_ns": 8453009400,
+      "warm_work": 7552328390,
+      "work": 9159240631
+    },
+    "hits": 328285,
+    "memo": {
+      "admitted": 0,
+      "built": 242512,
+      "cache_hits": 3410403,
+      "cold_ns": 2232943200,
+      "cold_work": 2636219823,
+      "entries": 1892706,
+      "full": 242512,
+      "inherited": 0,
+      "load_ns": 0,
+      "load_work": 0,
+      "ns": 10479681000,
+      "proof": 0,
+      "uses": 0,
+      "warm_ns": 8246737800,
+      "warm_work": 10570143681,
+      "work": 13206363504
+    },
+    "memo_vs_direct": {
+      "ns": 0.16761153179382693,
+      "work": 0.18683931261607423
+    },
+    "n": 721920,
+    "offers": 9056256,
+    "removed": {
+      "admitted": 233199,
+      "built": 328285,
+      "cache_hits": 0,
+      "cold_ns": 2380751400,
+      "cold_work": 2763150520,
+      "entries": 0,
+      "full": 328285,
+      "inherited": 0,
+      "load_ns": 145949500,
+      "load_work": 13338624,
+      "ns": 13024928900,
+      "proof": 582276336,
+      "uses": 328285,
+      "warm_ns": 10644177500,
+      "warm_work": 14074911369,
+      "work": 16838061889
+    },
+    "reuse": {
+      "admitted": 233199,
+      "built": 328285,
+      "cache_hits": 0,
+      "cold_ns": 1647501100,
+      "cold_work": 1598011874,
+      "entries": 0,
+      "full": 0,
+      "inherited": 328285,
+      "load_ns": 143770600,
+      "load_work": 13338624,
+      "ns": 9577642900,
+      "proof": 582276336,
+      "uses": 328285,
+      "warm_ns": 7930141800,
+      "warm_work": 6664278786,
+      "work": 8262290660
+    },
+    "reuse_vs_direct": {
+      "ns": {
+        "interval": [
+          0.22351171880473994,
+          0.25820659098308946
+        ],
+        "passed": true,
+        "saving": 0.23925933408118727,
+        "wins": 256
+      },
+      "work": {
+        "interval": [
+          0.4909302546182859,
+          0.4915818072705138
+        ],
+        "passed": true,
+        "saving": 0.4912626817809126,
+        "wins": 256
+      }
+    },
+    "reuse_vs_fresh": {
+      "ns": 0.054399974914699056,
+      "work": 0.09792842083045827
+    },
+    "reuse_vs_memo": {
+      "ns": 0.08607495781598695,
+      "work": 0.37437049514065834
+    },
+    "reuse_vs_removed": {
+      "ns": {
+        "interval": [
+          0.24648359022905117,
+          0.28805955328033284
+        ],
+        "passed": true,
+        "saving": 0.2646683161548774,
+        "wins": 253
+      },
+      "work": {
+        "interval": [
+          0.5089935537451827,
+          0.5096073800657974
+        ],
+        "passed": true,
+        "saving": 0.5093086891789129,
+        "wins": 256
+      }
+    },
+    "visits": 5303109
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cpu": 207.390625,
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "registry": "430fdc7b7cbf12b8d2d81fe9e71058a69d5cf7448dbf5f979d46299383bbc611",
+  "seed": "37ddaaeae6167248b9a0e8dd931ae14d",
+  "system": "Windows-11-10.0.26300-SP0",
+  "times": "d8cc0157f92b65041cd267e77c58503ff2e8509117ab5df56a6f880a1492d87c",
+  "trials": "20d921ad6ff34570b28268248a757b8a9829d75dc1fe2d999795fc28b1dee40b",
+  "wall": 219.54835209995508
+}

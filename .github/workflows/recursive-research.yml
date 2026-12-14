@@ -105,3 +105,12 @@ jobs:
           python -m research.recursive.residual.inventory
           python -m research.recursive.residual.audit
           python -m research.recursive.residual.bound
+      - name: Study 8H-A proof library, identity reuse and independent validation
+        run: |
+          python -m unittest -v research.recursive.certificates.test_certificates
+          python -m research.recursive.certificates.run replay
+          python -m research.recursive.certificates.inventory
+          python -m research.recursive.certificates.audit
+          python -m research.recursive.certificates.publish
+          python -m research.recursive.certificates.counterexample
+          python -m research.recursive.certificates.library verify

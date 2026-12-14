@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8H
+13 December 2026, updated after Study 8H-A
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -30,9 +30,19 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8H](residual/README.md) learned which intermediate words to check after compact screening. Across 256 runs with twelve sweeps each, it passed 10 of 24 comparisons. The new checks saved 3.96% of compact's work on held problems and 1.97% on a narrow eleven-bit transfer panel. The strongest fixed rule cost less. A [post-run calculation](residual/THEOREM.md) derived the least complete ten-bit limits and showed why the transfer panel could never repay training against that rule.
 
-**Hold Study 9.** Study 8I should test whether a solver can use earlier proofs to replace expensive steps in compact screening. Let it synthesize a cheaper order of checks from development traces, reuse intermediate word sets and stop building tables once a failure is proved. Compare with compact, the fixed bounded path rule, the smaller 8H rule and the strongest fixed ordering on development data. Remove and restore the earlier proof information to isolate its contribution.
+[Study 8H-A](certificates/README.md) gave the solver a persistent proof library. Reusing the update identity saved 23.93% of search time at ten bits and 30.57% at eleven bits. All twelve comparisons passed with identical decisions. Including library construction once left a 13.50% saving against direct verification across the workload. A [second composition](certificates/THEOREM.md) used a reloaded ten-bit result to prove a twelve-bit result. The researchers supplied the rule used in both steps.
+
+**Hold Study 9.** We now have evidence that an earlier proof can reduce the cost of solving later problems. We still need evidence that the solver can discover a method that improves its own ability to discover another one.
+
+**Study 8H-B should test autonomous conjecture and generalization.** Give the solver development examples and verified premises. Let it propose statements, seek counterexamples and refine hypotheses. The fourteen eleven-bit failures missed by the fixed 8H screen are useful development cases. Reserve fresh families before fitting. Require an independent checker to distinguish a finite catalogue result from a proof for arbitrary widths. Record failed proposals, search cost and dependence on prior results. Compare with fixed rules and an equally funded search deprived of the earlier proofs.
+
+**Study 8H-C should turn a verified discovery into a new operation.** Have the solver produce a construction or check from an accepted conjecture. Save its proof and dependencies in the library. Give it to a fresh solver and remove and restore its premises to test what the operation enables.
+
+**Study 8I should test whether a solver can use earlier proofs to replace expensive steps in compact screening.** Let it synthesize a cheaper order of checks from development traces, reuse intermediate word sets and stop building tables once a failure is proved. Compare with compact, the fixed bounded path rule, the smaller 8H rule and the strongest fixed ordering on development data. Remove and restore the earlier proof information to isolate its contribution.
 
 Before fitting, measure the available savings against every fixed control. Check that the transfer generator supplies several independent source families and enough tasks to amortize learning without inspecting assessment outcomes. Freeze the generator and the cost decision. Require identical verified answers, audit all rejections and charge training, first use and repeated use. Only repeatable work and time savings over the strongest fixed method would justify attempting the next discovery cycle.
+
+**Studies 8J and 8K should test how the system chooses what to learn.** First compare a curriculum of problems the solver generates from its own failures with a fixed curriculum. Then compare competing lines of discovery under equal total budgets. Save ancestry and evaluate their descendants on the same untouched tasks. Advance to Study 9 only when a discovered method has made a further discovery measurably easier.
 
 The original milestone plans follow.
 
