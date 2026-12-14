@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Study 8H-A
+13 December 2026, updated after Study 8H-A2
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -32,7 +32,11 @@ A proof establishes that a result is correct. A controlled comparison establishe
 
 [Study 8H-A](certificates/README.md) gave the solver a persistent proof library. Reusing the update identity saved 23.93% of search time at ten bits and 30.57% at eleven bits. All twelve comparisons passed with identical decisions. Including library construction once left a 13.50% saving against direct verification across the workload. A [second composition](certificates/THEOREM.md) used a reloaded ten-bit result to prove a twelve-bit result. The researchers supplied the rule used in both steps.
 
+[Study 8H-A2](depth/README.md) reached six composition steps under the main budget. A separate search reached ten steps and width 34. With the 512 starting maps and the current rule, all 220 attainable directed pairs had appeared by generation two. Only six of those exceeded the single-composition baseline. A [proof of saturation](depth/THEOREM.md) shows why more depth cannot reach 237 → 4. Trying the whole three-map construction directly reached it and all six extra pairs.
+
 **Hold Study 9.** We now have evidence that an earlier proof can reduce the cost of solving later problems. We still need evidence that the solver can discover a method that improves its own ability to discover another one.
+
+The priority for 8H-B is to discover when an intermediate result with a proved update identity is still useful. Give the solver a way to record pending obligations separately from fully verified maps. Use 237 → 4 as a development case. Require the full checks for every final solution. Compare newly proposed conditions with both strict composition and direct construction from three original maps under equal budgets. Score previously unreachable rule families and cost on held-out problems.
 
 **Study 8H-B should test autonomous conjecture and generalization.** Give the solver development examples and verified premises. Let it propose statements, seek counterexamples and refine hypotheses. The fourteen eleven-bit failures missed by the fixed 8H screen are useful development cases. Reserve fresh families before fitting. Require an independent checker to distinguish a finite catalogue result from a proof for arbitrary widths. Record failed proposals, search cost and dependence on prior results. Compare with fixed rules and an equally funded search deprived of the earlier proofs.
 

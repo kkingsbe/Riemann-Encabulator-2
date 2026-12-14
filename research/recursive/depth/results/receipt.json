@@ -1,0 +1,26 @@
+{
+  "design": "420a0a1aa64aa257879b7fffd2868469dd6d9b94f30d5153d14b53f1f597d047",
+  "elapsed_ns": 48568420800,
+  "fixed": "3827dea69a7de2d9c41a21f93f74753d163af8111fe6fc81ecda652680a045e8",
+  "fixed_ns": {
+    "setup": 56422200,
+    "waves": [
+      172328700
+    ]
+  },
+  "graph": "f825623107cec7c83c04b4ba44dd14b4f012a46b8dd29bea2661b1859cf4cbf4",
+  "python": "3.12.14",
+  "recursive_ns": {
+    "setup": 1839100,
+    "waves": [
+      179634500,
+      1128806800,
+      6166426400,
+      9583304600,
+      22381029700,
+      7514135900
+    ]
+  },
+  "summary": "4969af58fc2a73c15976e2851f093787c7adaba9c72aafa92d981382ce7d84fd",
+  "system": "Windows-11-10.0.26300-SP0"
+}

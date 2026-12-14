@@ -1,0 +1,62 @@
+{
+  "first": {
+    "equivalent": false,
+    "missing": [
+      7
+    ],
+    "pair": [
+      237,
+      200
+    ],
+    "table": "0x30c0300030c03e0030c0300030c02e0",
+    "width": 7,
+    "words": 512
+  },
+  "last": {
+    "equivalent": true,
+    "missing": [],
+    "pair": [
+      223,
+      4
+    ],
+    "table": "0x3df00e83308f0c003df00c033d0f0c0",
+    "width": 7,
+    "words": 512
+  },
+  "leaves": [
+    [
+      4,
+      61164,
+      237,
+      223
+    ],
+    [
+      4,
+      15400,
+      223,
+      200
+    ],
+    [
+      4,
+      1652,
+      200,
+      4
+    ]
+  ],
+  "path": [
+    396,
+    168,
+    78
+  ],
+  "whole": {
+    "equivalent": false,
+    "missing": [],
+    "pair": [
+      237,
+      4
+    ],
+    "table": "0x300ff000300e0000300ff0303fc00000300ff000300e0000300fffff0fc00000300ff000300e0000300ff0303fc00000300ff000300e0030303f0fff0fc00000300ff000300e0000300ff0303fc00000300ff000300e0000300fffff0fc00000300ff000300e0000300ff0303fc00000300ff00030000030303f0fff0fc00",
+    "width": 10,
+    "words": 4096
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "duplicate": 786,
+    "endpoint": 102737,
+    "join_words": 60123040960,
+    "new": 16348,
+    "triple": 5129,
+    "update_words": 54838166784
+  },
+  "graph": "f825623107cec7c83c04b4ba44dd14b4f012a46b8dd29bea2661b1859cf4cbf4",
+  "waves": [
+    {
+      "checked": 1712,
+      "g": 1,
+      "maps": 1280,
+      "remaining": 0
+    },
+    {
+      "checked": 7712,
+      "g": 2,
+      "maps": 2954,
+      "remaining": 0
+    },
+    {
+      "checked": 25016,
+      "g": 3,
+      "maps": 5654,
+      "remaining": 0
+    },
+    {
+      "checked": 35820,
+      "g": 4,
+      "maps": 9632,
+      "remaining": 0
+    },
+    {
+      "checked": 47148,
+      "g": 5,
+      "maps": 15608,
+      "remaining": 0
+    },
+    {
+      "checked": 7592,
+      "g": 6,
+      "maps": 16860,
+      "remaining": 74920
+    }
+  ]
+}

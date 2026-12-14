@@ -1,0 +1,11 @@
+{
+  "../codes/results/fit.json.gz": "e2b08d052287e9822c5b2444ee3c1829af6e09c92a5987291b0c670c6b6df946",
+  "../codes/truth.py": "dfdd86df0d0eec92d65259e17286d57cbfe0409c6f6eafe1f4d233e9c48cd1ec",
+  "../scaling/bank.py": "85d899f0c1a61b9ba3371ea65c6e85d258fa9d9d76265a8573b46ba1b11e821b",
+  "../scaling/policy.py": "362d15c246e34ca37e7401e5f35a8fe9864407b276af675176b30f06c8d40c03",
+  "PROTOCOL.md": "a33cf8511af3a5f6feecc73fbc2acbaf0579e8fed19e6921ce8b23d9e54831b9",
+  "__init__.py": "78b530b46f6195f531081435cc231d5e854803b0f8ff54aa6b4afb5bfeb1e01e",
+  "closure.py": "b07dc7884cf29a27c40f3d07445f76152acb466badfbb3b75b125c7f6f2a7d2d",
+  "run.py": "c7a23ae5569d2b73775b14a20ef78105b7d0214b73936e2704240ea0e602d8b1",
+  "symbolic.py": "4da5182e9d3449be74f03357d450afa38bb785bfa57efe6ccfd00ec58c49ab32"
+}
