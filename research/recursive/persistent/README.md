@@ -1,0 +1,56 @@
+# Persistent recursive engine
+
+The engine grows a library of executable strategies across process restarts. A strategy is an ordered choice between two earlier strategies, or a trusted primitive. The polynomial application in [Closed Loop 3](../loop3/README.md) uses this engine. A separate four-action example in [the tests](test_engine.py) checks that two learned parents can produce an improvement unavailable to the single-split control.
+
+## Run it
+
+From the Encabulator checkout use Python 3.12. The engine and this environment use the standard library. Keep mutable runs outside the frozen study directory. Each command below finishes after a bounded amount of work.
+
+```sh
+python -m research.recursive.loop3.run start ../my-run --steps 3
+python -m research.recursive.loop3.run status ../my-run
+python -m research.recursive.loop3.run resume ../my-run --steps 5
+python -m research.recursive.loop3.run verify ../my-run
+python -m research.recursive.loop3.run export ../my-run ../method.json
+python -m research.recursive.loop3.run solve ../method.json research/recursive/loop3/results/case.json
+```
+
+The distributed workspace also includes a separate continuation in `../Encabulator-Engine`. Use `status`, `verify` or `resume` on it. To recreate the continuation in a fresh checkout, use a new destination.
+
+```sh
+python -m research.recursive.loop3.run fork research/recursive/loop3/results/journal ../continuation
+python -m research.recursive.loop3.run resume ../continuation --steps 2
+```
+
+A fork reruns the whole trajectory with identical seeds. These examples compare a search with reuse disabled and a run where one specific discovery is withdrawn before its first use. The original stays intact. A fork without a cut or alternate arm restores the unmodified trajectory.
+
+```sh
+python -m research.recursive.loop3.run fork research/recursive/loop3/results/journal ../flat --arm flat
+python -m research.recursive.loop3.run fork research/recursive/loop3/results/journal ../cut --remove 1 68e70c85ef5e6af9958456a5ff117ef637ea30e42e0e8023646c9d54447af5cd
+```
+
+A new run accepts `--seed`, `--sample` (fields per family), `--proposals`, `--keep`, `--nodes` and `--arm`. The defaults draw a seed and use 2, 300, 6, 127 and recursive respectively. The arm and budgets stay fixed for a run. Each continuation chooses its own positive step count. There is no three-generation cap or background service. Access to new problems and the cost of retaining and replaying the growing history eventually limit a run.
+
+## How an output becomes an input
+
+[Library](library.py) assigns each method a SHA-256 key over canonical JSON with exactly three fields. Both leaves and internal nodes have the same type.
+
+```json
+{"type":"polynomial-strategy-v1","rule":"peel","parents":[]}
+```
+
+An internal node replaces the rule with a Boolean feature name and stores the hashes of the true and false methods in order. Either can itself have two parents. The evaluator follows the chosen branch until a primitive returns an answer. The model cannot submit executable code. Parent-first loading, a fixed grammar and content checks prevent circular or unresolved dependencies. Export includes the minimal dependency closure. A fresh interpreter needs the matching grammar and trusted primitive implementations.
+
+[Search](search.py) samples pairs from the current library, measures them on fresh examples, checks for new behavior and retains locally useful methods. All new records become available together at the next generation. Reuse can change which candidates the engine proposes. It cannot alter the search algorithm, scores or verifier. The engine learns solver choices from verified outcomes. An individual polynomial answer is still a witness, not a callable strategy.
+
+## Persistence and trust
+
+[Engine](engine.py) writes a header followed by one hash-linked JSON file per completed generation. Each file includes the verified observation table, proposal digest, selected methods, parent scores, costs and best method. A flushed temporary file becomes visible with a no-overwrite rename on Windows or a hard link on POSIX. A competing stale writer fails without replacing a checkpoint. Interruption before publication leaves the previous generation intact. A fresh process can retry the same step.
+
+Opening a run validates the chain, source versions and selection decisions. `verify` also regenerates the underlying mathematical evidence. Keep an external copy of the printed head hash to detect removal of the entire tail or replacement of a complete journal. Hashes alone do not authenticate the writer. Existing runs are pinned to their original source versions. Preserve those versions when changing the engine.
+
+## Another domain
+
+Supply a trusted adapter with a grammar `spec` containing a type, primitive names and Boolean test names, a version digest, and `observe(index, seed)`. Each observation supplies the publicly observable features, their inspection work, verified costs of all primitive solutions, budget and whether the problem has a solution. Include a digest of the mathematical evidence. Keep labels and costs outside the deployed feature computation. The domain must verify its own primitives, check witnesses and handle deployment. See [the polynomial adapter](../loop3/domain.py) for the boundary.
+
+The generic engine can support other domains with conditional methods. New kinds of mathematical primitives, different composition semantics and automatic changes to the search procedure require further work.

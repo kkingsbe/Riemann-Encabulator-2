@@ -164,3 +164,8 @@ jobs:
           python -m research.recursive.deductions.run replay
           python -m research.recursive.deductions.audit
           python -m research.recursive.deductions.bound
+      - name: Persistent engine and Closed Loop 3 public replication
+        run: |
+          python -m unittest -v research.recursive.persistent.test_engine research.recursive.loop3.test_loop3
+          python -m research.recursive.loop3.study replay
+          python -m research.recursive.loop3.audit

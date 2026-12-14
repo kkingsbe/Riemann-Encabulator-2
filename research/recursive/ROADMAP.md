@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after Closed Loop 2
+13 December 2026, updated after Closed Loop 3
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -44,11 +44,11 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed Loop 2](deductions/README.md) composed algebraic deductions on 200 fresh public fields. Every positive case required a three-variable term and had a unique bounded answer up to scale and constants. The fixed zero and ratio rule resolved all 200 systems and reached the budget ceiling on both third panels. None of 1,708 chains delivered two improvements. A [post-pilot bound](deductions/THEOREM.md) put the most recoverable work over 100 final calibration sweeps at 2,186,900 even with free selection and arbitrary depth. Scoring the first generation alone cost 4,300,369. The pilot stopped before training and the assessment reserve remains sealed.
 
-**Hold Study 9.** We have reusable results and a common language. We still need a discovered method whose use measurably improves the next discovery.
+[Closed Loop 3](loop3/README.md) exercised the [persistent engine](persistent/README.md) through six public generations. It learned 29 methods. Seven combined two prior discoveries. Removing either tested ancestor and rebuilding did not hurt performance. Allowing reuse cost 0.10% more on calibration than restricting proposals to primitive parents. Sampling saved 79.91% of discovery work relative to using all development fields. A [depth calculation](loop3/THEOREM.md) found three methods that needed three tests to reproduce their decisions. The third calibration panel offered only 1.13% additional savings over a single decision even at unlimited depth.
 
-**Next priority for Closed Loop 3 is to test two bottlenecks before training.** First, build a fresh public bank with a meaningful share of equations that survive all forced zeros and ratios. Try denser mixed terms and coordinate changes. Group related transformations together to prevent leakage across panels. Report how often reductions suffice on the whole draw, including any cases excluded from the harder subset. Keep the uniqueness and absence certificates. Compare against zero and ratio closure, peeling, conventional sparse elimination and cheap fixed choices between them.
+**Hold Study 9.** The software can grow its own library across restarts. The next milestone is a method whose presence measurably improves subsequent discovery.
 
-Second, measure how much even a perfect chooser could save before paying to search. Use that amount to set a maximum affordable proposal budget at the same workload and payback margin. Test cheap ways to reject unpromising methods from small samples of the residual equations. Charge those samples and compare against an equal-budget random search. Stop early if the discovery cost still exceeds the available savings.
+**Next priority is to learn operations on the mathematics itself.** Retain the engine and use the 215 public systems with residual equations as development evidence. Extract candidate reductions from repeated elimination traces, prove when they apply, and let a saved reduction produce new traces for the same extractor. Keep the checker outside the learner. A single conditional choice already leaves too little room on the third calibration panel. Check each proposed change against an exact work bound and a strong solver on new public supports before spending a training budget. Measure whether an earlier reduction changes what gets discovered under matched compute.
 
 Before fitting, require room for a useful successor on both development and calibration at each link. Include synthesis, verification and all expanded calls. Only then run three rounds from one frozen interpreter, rebuild downstream searches after withdrawing each parent, restore them and check the final method in a fresh solver. Keep the original assessment reserve sealed until that decision.
 

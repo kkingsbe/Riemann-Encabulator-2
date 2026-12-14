@@ -4,6 +4,10 @@
 
 **[Roadmap for recursive mathematical self-improvement](ROADMAP.md)** sets out Studies 7–9 and the evidence needed to show that one mathematical discovery improves the next.
 
+**[Persistent recursive engine](persistent/README.md)** saves verified methods as reusable parents. Start or continue a search, fork it with a discovery removed, verify its history or export a method to a fresh solver.
+
+**[Closed Loop 3 · Persistent discovery](loop3/README.md)** ran six public generations on 480 polynomial fields. Seven of 29 learned methods combined two prior discoveries. Three [required depth three](loop3/THEOREM.md) on the observed fields. Reuse cost 0.10% more on calibration than limiting proposals to primitive parents. The controlled study remains on hold.
+
 **[Closed Loop 2 · Reusable algebraic deductions](deductions/README.md)** tested 1,708 three-stage chains on 200 new polynomial systems. The best development gain of 8.06% disappeared on calibration. No chain qualified. A [proof and cost bound](deductions/THEOREM.md) explain why the fixed rule resolved every system and why even free choice at unlimited depth could recover only about half the cost of the first search. The pilot stopped before training.
 
 **[Closed loop 1 · Polynomial first integrals](integrals/README.md)** tested whether three generations of methods could improve on a fixed solver. The public pilot found 170 solvable systems among 200 and a fixed method that solved every available case within budget. None of the 446 candidate chains met the improvement criteria. An [unlimited-depth calculation](integrals/THEOREM.md) shows why longer combinations of the same six term selectors cannot fix the two failed links. The pilot stopped before training and the assessment families remain reserved.
