@@ -1,0 +1,1428 @@
+{
+  "closure": {
+    "conflicting_components": 88,
+    "fields": 200,
+    "fields_with_conflicts": 55,
+    "waves": {
+      "3": 80,
+      "4": 41,
+      "5": 37,
+      "6": 42
+    },
+    "zero_only_complete": 30
+  },
+  "details": {
+    "check2-0-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-0-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 5,
+      "zeros_free": 0
+    },
+    "check2-0-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 5,
+      "zeros_free": 0
+    },
+    "check2-1-0": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-1": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-2": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-3": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-4": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-5": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-6": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-7": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 40
+    },
+    "check2-1-8": {
+      "contradictions": 1,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 40
+    },
+    "check2-1-9": {
+      "contradictions": 1,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 39
+    },
+    "check2-2-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check2-2-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 5,
+      "zeros_free": 0
+    },
+    "check2-2-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 5,
+      "zeros_free": 0
+    },
+    "check2-3-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check2-3-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "check2-3-9": {
+      "contradictions": 1,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "check3-0-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check3-0-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check3-0-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check3-0-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-0-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check3-0-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check3-0-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check3-0-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "check3-0-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "check3-0-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 5,
+      "zeros_free": 0
+    },
+    "check3-1-0": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-1": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-2": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-3": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-4": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-5": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-6": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-7": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 66
+    },
+    "check3-1-8": {
+      "contradictions": 2,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 65
+    },
+    "check3-1-9": {
+      "contradictions": 1,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 67
+    },
+    "check3-2-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "check3-2-8": {
+      "contradictions": 1,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "check3-2-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "check3-3-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "check3-3-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "check3-3-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "dev1-0-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 4
+    },
+    "dev1-0-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 0
+    },
+    "dev1-0-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 0
+    },
+    "dev1-1-0": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-1": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-2": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-3": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-4": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-5": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-6": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-7": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-1-8": {
+      "contradictions": 2,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 23
+    },
+    "dev1-1-9": {
+      "contradictions": 2,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 21
+    },
+    "dev1-2-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev1-2-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 0
+    },
+    "dev1-2-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 0
+    },
+    "dev1-3-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev1-3-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "dev1-3-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "dev2-0-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "dev2-0-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 5
+    },
+    "dev2-0-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "dev2-0-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "dev2-0-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "dev2-0-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "dev2-0-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "dev2-0-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 5,
+      "zeros_free": 5
+    },
+    "dev2-0-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 5,
+      "zeros_free": 0
+    },
+    "dev2-0-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 5,
+      "zeros_free": 0
+    },
+    "dev2-1-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-1": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-2": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-3": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-4": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-5": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-6": {
+      "contradictions": 2,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-7": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 4,
+      "zeros_free": 41
+    },
+    "dev2-1-8": {
+      "contradictions": 3,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 39
+    },
+    "dev2-1-9": {
+      "contradictions": 2,
+      "free": 0,
+      "waves": 4,
+      "zeros_free": 42
+    },
+    "dev2-2-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-2": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-3": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-5": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev2-2-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "dev2-2-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "dev2-3-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev2-3-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "dev2-3-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "dev3-0-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-0-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "dev3-0-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "dev3-1-0": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-1": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-2": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-3": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-4": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-5": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-6": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-7": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-8": {
+      "contradictions": 3,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 64
+    },
+    "dev3-1-9": {
+      "contradictions": 1,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 68
+    },
+    "dev3-2-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-3": {
+      "contradictions": 1,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 6,
+      "zeros_free": 5
+    },
+    "dev3-2-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "dev3-2-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 6,
+      "zeros_free": 0
+    },
+    "dev3-3-0": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-1": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-2": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-3": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-4": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-5": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-6": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-7": {
+      "contradictions": 0,
+      "free": 1,
+      "waves": 3,
+      "zeros_free": 6
+    },
+    "dev3-3-8": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    },
+    "dev3-3-9": {
+      "contradictions": 0,
+      "free": 0,
+      "waves": 3,
+      "zeros_free": 0
+    }
+  },
+  "minima": {
+    "check3-0-0": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-1": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-2": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-3": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-4": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-5": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-6": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-7": {
+      "path": "peel",
+      "visited": 3,
+      "work": 5547
+    },
+    "check3-0-8": {
+      "path": "peel",
+      "visited": 1,
+      "work": 5478
+    },
+    "check3-0-9": {
+      "path": "peel",
+      "visited": 1,
+      "work": 5435
+    },
+    "check3-1-0": {
+      "path": "S",
+      "visited": 9,
+      "work": 8948
+    },
+    "check3-1-1": {
+      "path": "S",
+      "visited": 9,
+      "work": 8948
+    },
+    "check3-1-2": {
+      "path": "S",
+      "visited": 9,
+      "work": 8948
+    },
+    "check3-1-3": {
+      "path": "S",
+      "visited": 9,
+      "work": 8948
+    },
+    "check3-1-4": {
+      "path": "S",
+      "visited": 9,
+      "work": 8936
+    },
+    "check3-1-5": {
+      "path": "S",
+      "visited": 9,
+      "work": 8948
+    },
+    "check3-1-6": {
+      "path": "S",
+      "visited": 9,
+      "work": 8942
+    },
+    "check3-1-7": {
+      "path": "S",
+      "visited": 9,
+      "work": 8948
+    },
+    "check3-1-8": {
+      "path": "S",
+      "visited": 6,
+      "work": 8874
+    },
+    "check3-1-9": {
+      "path": "S",
+      "visited": 6,
+      "work": 8989
+    },
+    "check3-2-0": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6944
+    },
+    "check3-2-1": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6886
+    },
+    "check3-2-2": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6954
+    },
+    "check3-2-3": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6982
+    },
+    "check3-2-4": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-2-5": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6994
+    },
+    "check3-2-6": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6996
+    },
+    "check3-2-7": {
+      "path": "peel",
+      "visited": 4,
+      "work": 7006
+    },
+    "check3-2-8": {
+      "path": "peel",
+      "visited": 1,
+      "work": 7111
+    },
+    "check3-2-9": {
+      "path": "peel",
+      "visited": 1,
+      "work": 7137
+    },
+    "check3-3-0": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-1": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-2": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-3": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-4": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-5": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-6": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-7": {
+      "path": "peel",
+      "visited": 4,
+      "work": 6998
+    },
+    "check3-3-8": {
+      "path": "peel",
+      "visited": 1,
+      "work": 6542
+    },
+    "check3-3-9": {
+      "path": "peel",
+      "visited": 1,
+      "work": 6224
+    }
+  },
+  "oracle": {
+    "max_return": 2186900,
+    "optimum": 283476,
+    "recovers_a": false,
+    "savings": 21869,
+    "stage_a": 4300369,
+    "visited": 178
+  },
+  "source": "7ddf7986b61d2faf4af2586bac10648f8eafd49322809c32b20b1549c7cf82ed",
+  "summary": "0b62e6eb775c19b1bef507f68ad0fcbb36fda9c895dcf8a14906f224448482b4"
+}

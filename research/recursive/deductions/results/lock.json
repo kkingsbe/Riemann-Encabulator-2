@@ -1,0 +1,36 @@
+{
+  "bank": "81b79c34e688b50bd2cad7701a99c9c274503b37f7d349c637aa74fbb1651c82",
+  "limits": {
+    "draws": 15,
+    "effect": 5,
+    "families": 4,
+    "horizon": 100,
+    "minimum": 30,
+    "probability": 5
+  },
+  "registry": "8bee94f93cf8d2be4a49fca5fabf0e440b1e7d127826df1ab0fe96dd5eca5894",
+  "sizes": [
+    6,
+    90,
+    1350,
+    20250
+  ],
+  "sources": {
+    "../integrals/__init__.py": "771a58ae61f1696a6297871a9ec9b0d45b4ab3263db083b118aea7f6d95e6eb3",
+    "../integrals/audit.py": "63a8e7a4d80b41dc6988aa458f10e08370a723e69526fd40421f246c87cc0160",
+    "../integrals/fields.py": "6c3d8d294de2eb4b2669849bdf7f6a7885d8fba2cce195e1b6ac6e7e8e1e9411",
+    "../integrals/gate.py": "c2563152af7ec9dde655be66666158eeab45c8ccfd65d2970211f01b04f64323",
+    "../integrals/language.py": "dbfbd3bffe8ab1bd1df69fa2a0d8bf7549efd8f02b01aadfbaa58340a6344f84",
+    "../integrals/panel.py": "d69894c44a94f6258b5b9be0ac9e78f83acdb5462e3bc6667ecc3b400d37056a",
+    "../integrals/run.py": "0c03876cb0b514c4ba5d287a7a333e26182bbe8551dda94195836f8762f207e3",
+    "../integrals/solver.py": "88847b66d8bb576576ef34a6e97646c08113298cbf82d56f8bdb2caf086a8a33",
+    "PROTOCOL.md": "425c717bd4765a4cc5b7771035f8e0fa9747c7a6e457b77e94c62bc478dd7960",
+    "__init__.py": "f225179f0d68e4d41c8263ed1c5b366dd071ea816cffc93b3c32dab0305ae67f",
+    "algebra.py": "d05decadbe7e31086f8ed9541863e9db44224f2ea63a88f210978dad10b6f878",
+    "bank.py": "23f815fb903eb1cfefb832dffad3ea625eadeb4ca49b369d279af3b054ce852c",
+    "gate.py": "f0f87d9238a27080c8e3f365b0de679103de255af62d62da0134dcbbc9ef1266",
+    "language.py": "6e3a072ed6ecb6ddea19f90729788d40a590f967e143cb71dd7d27474efceaae",
+    "ledger.py": "5c675b13667292219409b41030b9b69aa86f768e3772ed7ee84f2b7348b246a7",
+    "run.py": "d50ef5e6b3c43073c65c447ee01646b76cdc15b43700d2bdbf8ab4bb9cd6f977"
+  }
+}

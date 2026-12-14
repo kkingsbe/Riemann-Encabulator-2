@@ -158,3 +158,9 @@ jobs:
           python -m research.recursive.integrals.run replay
           python -m research.recursive.integrals.audit
           python -m research.recursive.integrals.bound
+      - name: Closed Loop 2 deductions, independent replay and depth bound
+        run: |
+          python -m unittest -v research.recursive.deductions.test_deductions
+          python -m research.recursive.deductions.run replay
+          python -m research.recursive.deductions.audit
+          python -m research.recursive.deductions.bound

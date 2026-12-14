@@ -2,7 +2,7 @@
 
 **Riemann Encabulator 2 research roadmap**
 
-13 December 2026, updated after the first closed-loop feasibility pilot
+13 December 2026, updated after Closed Loop 2
 
 Our goal is a system that uses its own mathematical discoveries to improve how it makes future discoveries. The system must be able to repeat this cycle without a researcher designing the next method for it.
 
@@ -42,9 +42,13 @@ The [three-round draft](loop/PROTOCOL.md) proposed one language that can admit i
 
 [Closed loop 1](integrals/README.md) moved the feasibility test to polynomial first integrals. A registry can now combine earlier term selectors in the same language. On 200 public systems, 170 had verified solutions. A fixed rule solved all 170 within budget. None of 446 possible chains cleared both links. A [finite proof](integrals/THEOREM.md) shows that even unrestricted expression depth gives at most 0.00% savings on development group two and 3.73% on group three, below the required 5%. The experiment stopped before fitting. Four assessment templates remain reserved.
 
+[Closed Loop 2](deductions/README.md) composed algebraic deductions on 200 fresh public fields. Every positive case required a three-variable term and had a unique bounded answer up to scale and constants. The fixed zero and ratio rule resolved all 200 systems and reached the budget ceiling on both third panels. None of 1,708 chains delivered two improvements. A [post-pilot bound](deductions/THEOREM.md) put the most recoverable work over 100 final calibration sweeps at 2,186,900 even with free selection and arbitrary depth. Scoring the first generation alone cost 4,300,369. The pilot stopped before training and the assessment reserve remains sealed.
+
 **Hold Study 9.** We have reusable results and a common language. We still need a discovered method whose use measurably improves the next discovery.
 
-**Next priority is a second closed-loop feasibility test.** Let operations inspect the coefficient equations of each field. For example, a two-term row fixes the ratio of two unknowns. A chain of such equalities can expose a contradiction or replace several unknowns with one. Test the cost of obtaining and composing those deductions against sparse elimination, forced-zero removal, the fixed term selector and a conventional implementation of the same ratio rule. Include public problems with genuinely three-variable integrals. Screen for additional conserved quantities introduced by the generator.
+**Next priority for Closed Loop 3 is to test two bottlenecks before training.** First, build a fresh public bank with a meaningful share of equations that survive all forced zeros and ratios. Try denser mixed terms and coordinate changes. Group related transformations together to prevent leakage across panels. Report how often reductions suffice on the whole draw, including any cases excluded from the harder subset. Keep the uniqueness and absence certificates. Compare against zero and ratio closure, peeling, conventional sparse elimination and cheap fixed choices between them.
+
+Second, measure how much even a perfect chooser could save before paying to search. Use that amount to set a maximum affordable proposal budget at the same workload and payback margin. Test cheap ways to reject unpromising methods from small samples of the residual equations. Charge those samples and compare against an equal-budget random search. Stop early if the discovery cost still exceeds the available savings.
 
 Before fitting, require room for a useful successor on both development and calibration at each link. Include synthesis, verification and all expanded calls. Only then run three rounds from one frozen interpreter, rebuild downstream searches after withdrawing each parent, restore them and check the final method in a fresh solver. Keep the original assessment reserve sealed until that decision.
 

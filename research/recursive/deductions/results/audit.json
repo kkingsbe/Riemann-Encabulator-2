@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "decisions": 23763,
+    "operations": 374412,
+    "states": 22963,
+    "sweeps": 60642
+  },
+  "fields": 200,
+  "source": "1071681a1f2c6f03057ed1a3ca20771c4d9cdd769c12e3c6503a5fa712a12cd0",
+  "summary": "0b62e6eb775c19b1bef507f68ad0fcbb36fda9c895dcf8a14906f224448482b4"
+}

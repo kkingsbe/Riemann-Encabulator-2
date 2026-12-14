@@ -1,0 +1,817 @@
+{
+  "chains": {
+    "A": 36,
+    "AB": 267,
+    "ABC": 1708,
+    "both": 0,
+    "joint": 0,
+    "payers": 0,
+    "useful_B": 0,
+    "useful_C": 0
+  },
+  "economy": {
+    "benchmark_at_cap": 30534500,
+    "cheapest": {
+      "break_even": 1023.7034956304619,
+      "cost": {
+        "guards": 6600,
+        "reductions": 2544671,
+        "registration": 22005,
+        "scoring": 4800,
+        "setup": 310131,
+        "terminal": 2031160
+      },
+      "execution": 300539,
+      "load": 552,
+      "programs": [
+        "Z>S",
+        "Z>S*D",
+        "Z>S*D*T"
+      ],
+      "total": 34973819,
+      "train": 4919367
+    },
+    "fixed_at_cap": 30534500,
+    "minimum_startup": 4919919
+  },
+  "evidence": "4771c09650840dd5b106939c2d60e6c24c25376b3909303a27e234afae7ce969",
+  "excluded": {},
+  "gates": {
+    "discovery": false,
+    "linked": false,
+    "opportunity": false,
+    "payback": false,
+    "reach": true,
+    "same_lineage": false,
+    "unsaturated": false
+  },
+  "limits": {
+    "draws": 15,
+    "effect": 5,
+    "families": 4,
+    "horizon": 100,
+    "minimum": 30,
+    "probability": 5
+  },
+  "links": {
+    "1": {
+      "eligible": 36,
+      "maximum_gain_over_uniform": 0.0,
+      "new_behaviors": 23,
+      "useful_behaviors": 0,
+      "useful_programs": 0
+    },
+    "2": {
+      "eligible": 300,
+      "maximum_gain_over_uniform": 0.0,
+      "new_behaviors": 154,
+      "useful_behaviors": 0,
+      "useful_programs": 0
+    },
+    "3": {
+      "eligible": 2238,
+      "maximum_gain_over_uniform": 0.0,
+      "new_behaviors": 754,
+      "useful_behaviors": 0,
+      "useful_programs": 0
+    }
+  },
+  "panels": {
+    "check2": {
+      "benchmark": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "work": 198510
+      },
+      "cases": 40,
+      "families": {
+        "check2-0": 8,
+        "check2-1": 8,
+        "check2-2": 8,
+        "check2-3": 8
+      },
+      "fixed": {
+        "D": {
+          "budgets": [
+            0,
+            0,
+            8
+          ],
+          "hits": 0,
+          "work": 1170686
+        },
+        "L": {
+          "budgets": [
+            0,
+            0,
+            8
+          ],
+          "hits": 0,
+          "work": 1128696
+        },
+        "R": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 976564
+        },
+        "S": {
+          "budgets": [
+            0,
+            24,
+            32
+          ],
+          "hits": 24,
+          "work": 202820
+        },
+        "T": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 1261974
+        },
+        "Z": {
+          "budgets": [
+            0,
+            24,
+            32
+          ],
+          "hits": 24,
+          "work": 220731
+        },
+        "complete": {
+          "budgets": [
+            0,
+            24,
+            32
+          ],
+          "hits": 24,
+          "work": 229241
+        },
+        "face": {
+          "budgets": [
+            0,
+            8,
+            32
+          ],
+          "hits": 8,
+          "work": 313626
+        },
+        "peel": {
+          "budgets": [
+            0,
+            24,
+            32
+          ],
+          "hits": 24,
+          "work": 198510
+        },
+        "sparse": {
+          "budgets": [
+            0,
+            0,
+            8
+          ],
+          "hits": 0,
+          "work": 1042168
+        }
+      },
+      "greedy": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "program": "S",
+        "work": 202820
+      },
+      "minimum": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "program": "Z<D*S",
+        "work": 199275
+      },
+      "oracle": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "work": 185881
+      },
+      "positive": 32,
+      "programs": 1446,
+      "qualified": 0,
+      "reach": true,
+      "saturated": false,
+      "saving": -0.0038537101405471397,
+      "strongest": "peel"
+    },
+    "check3": {
+      "benchmark": {
+        "budgets": [
+          8,
+          32,
+          32
+        ],
+        "hits": 32,
+        "work": 305345
+      },
+      "cases": 40,
+      "families": {
+        "check3-0": 8,
+        "check3-1": 8,
+        "check3-2": 8,
+        "check3-3": 8
+      },
+      "fixed": {
+        "D": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 3261980
+        },
+        "L": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 3194455
+        },
+        "R": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 1510897
+        },
+        "S": {
+          "budgets": [
+            8,
+            32,
+            32
+          ],
+          "hits": 32,
+          "work": 305345
+        },
+        "T": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 2203526
+        },
+        "Z": {
+          "budgets": [
+            8,
+            24,
+            24
+          ],
+          "hits": 24,
+          "work": 737239
+        },
+        "complete": {
+          "budgets": [
+            0,
+            32,
+            32
+          ],
+          "hits": 32,
+          "work": 349247
+        },
+        "face": {
+          "budgets": [
+            0,
+            24,
+            24
+          ],
+          "hits": 24,
+          "work": 873200
+        },
+        "peel": {
+          "budgets": [
+            9,
+            24,
+            24
+          ],
+          "hits": 24,
+          "work": 703412
+        },
+        "sparse": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 3054447
+        }
+      },
+      "greedy": {
+        "budgets": [
+          8,
+          32,
+          32
+        ],
+        "hits": 32,
+        "program": "S",
+        "work": 305345
+      },
+      "minimum": {
+        "budgets": [
+          8,
+          32,
+          32
+        ],
+        "hits": 32,
+        "program": "Z<D*S",
+        "work": 298459
+      },
+      "oracle": {
+        "budgets": [
+          9,
+          32,
+          32
+        ],
+        "hits": 32,
+        "work": 283476
+      },
+      "positive": 32,
+      "programs": 21696,
+      "qualified": 0,
+      "reach": true,
+      "saturated": true,
+      "saving": 0.02255154006124216,
+      "strongest": "S"
+    },
+    "dev1": {
+      "benchmark": {
+        "budgets": [
+          0,
+          8,
+          32
+        ],
+        "hits": 8,
+        "work": 123895
+      },
+      "cases": 40,
+      "families": {
+        "dev1-0": 8,
+        "dev1-1": 8,
+        "dev1-2": 8,
+        "dev1-3": 8
+      },
+      "fixed": {
+        "D": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 724901
+        },
+        "L": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 702131
+        },
+        "R": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 456368
+        },
+        "S": {
+          "budgets": [
+            0,
+            8,
+            32
+          ],
+          "hits": 8,
+          "work": 124285
+        },
+        "T": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 616362
+        },
+        "Z": {
+          "budgets": [
+            0,
+            8,
+            24
+          ],
+          "hits": 8,
+          "work": 136308
+        },
+        "complete": {
+          "budgets": [
+            0,
+            8,
+            24
+          ],
+          "hits": 8,
+          "work": 138996
+        },
+        "face": {
+          "budgets": [
+            0,
+            0,
+            8
+          ],
+          "hits": 0,
+          "work": 196886
+        },
+        "peel": {
+          "budgets": [
+            0,
+            8,
+            32
+          ],
+          "hits": 8,
+          "work": 123895
+        },
+        "sparse": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 654529
+        }
+      },
+      "greedy": {
+        "budgets": [
+          0,
+          8,
+          32
+        ],
+        "hits": 8,
+        "program": "S",
+        "work": 124285
+      },
+      "minimum": {
+        "budgets": [
+          0,
+          8,
+          32
+        ],
+        "hits": 8,
+        "program": "Z*S",
+        "work": 123827
+      },
+      "oracle": {
+        "budgets": [
+          0,
+          8,
+          32
+        ],
+        "hits": 8,
+        "work": 117243
+      },
+      "positive": 32,
+      "programs": 96,
+      "qualified": 0,
+      "reach": true,
+      "saturated": false,
+      "saving": 0.0005488518503571349,
+      "strongest": "peel"
+    },
+    "dev2": {
+      "benchmark": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "work": 214794
+      },
+      "cases": 40,
+      "families": {
+        "dev2-0": 8,
+        "dev2-1": 8,
+        "dev2-2": 8,
+        "dev2-3": 8
+      },
+      "fixed": {
+        "D": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 1631534
+        },
+        "L": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 1598225
+        },
+        "R": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 890668
+        },
+        "S": {
+          "budgets": [
+            0,
+            24,
+            32
+          ],
+          "hits": 24,
+          "work": 214794
+        },
+        "T": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 1258534
+        },
+        "Z": {
+          "budgets": [
+            0,
+            24,
+            24
+          ],
+          "hits": 24,
+          "work": 309296
+        },
+        "complete": {
+          "budgets": [
+            0,
+            24,
+            32
+          ],
+          "hits": 24,
+          "work": 242207
+        },
+        "face": {
+          "budgets": [
+            0,
+            0,
+            24
+          ],
+          "hits": 0,
+          "work": 408585
+        },
+        "peel": {
+          "budgets": [
+            0,
+            24,
+            25
+          ],
+          "hits": 24,
+          "work": 288095
+        },
+        "sparse": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 1511101
+        }
+      },
+      "greedy": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "program": "S",
+        "work": 214794
+      },
+      "minimum": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "program": "Z*D*S",
+        "work": 197479
+      },
+      "oracle": {
+        "budgets": [
+          0,
+          24,
+          32
+        ],
+        "hits": 24,
+        "work": 189937
+      },
+      "positive": 32,
+      "programs": 1446,
+      "qualified": 6,
+      "reach": true,
+      "saturated": false,
+      "saving": 0.0806121213814166,
+      "strongest": "S"
+    },
+    "dev3": {
+      "benchmark": {
+        "budgets": [
+          8,
+          32,
+          32
+        ],
+        "hits": 32,
+        "work": 319044
+      },
+      "cases": 40,
+      "families": {
+        "dev3-0": 8,
+        "dev3-1": 8,
+        "dev3-2": 8,
+        "dev3-3": 8
+      },
+      "fixed": {
+        "D": {
+          "budgets": [
+            0,
+            0,
+            8
+          ],
+          "hits": 0,
+          "work": 4217397
+        },
+        "L": {
+          "budgets": [
+            0,
+            0,
+            8
+          ],
+          "hits": 0,
+          "work": 4172738
+        },
+        "R": {
+          "budgets": [
+            0,
+            0,
+            8
+          ],
+          "hits": 0,
+          "work": 1830489
+        },
+        "S": {
+          "budgets": [
+            8,
+            32,
+            32
+          ],
+          "hits": 32,
+          "work": 319044
+        },
+        "T": {
+          "budgets": [
+            0,
+            0,
+            0
+          ],
+          "hits": 0,
+          "work": 2222328
+        },
+        "Z": {
+          "budgets": [
+            8,
+            32,
+            32
+          ],
+          "hits": 32,
+          "work": 389684
+        },
+        "complete": {
+          "budgets": [
+            8,
+            32,
+            32
+          ],
+          "hits": 32,
+          "work": 362622
+        },
+        "face": {
+          "budgets": [
+            0,
+            24,
+            32
+          ],
+          "hits": 24,
+          "work": 525082
+        },
+        "peel": {
+          "budgets": [
+            8,
+            32,
+            32
+          ],
+          "hits": 32,
+          "work": 355478
+        },
+        "sparse": {
+          "budgets": [
+            0,
+            8,
+            8
+          ],
+          "hits": 8,
+          "work": 4033090
+        }
+      },
+      "greedy": {
+        "budgets": [
+          8,
+          32,
+          32
+        ],
+        "hits": 32,
+        "program": "S",
+        "work": 319044
+      },
+      "minimum": {
+        "budgets": [
+          8,
+          32,
+          32
+        ],
+        "hits": 32,
+        "program": "Z*D*S",
+        "work": 310697
+      },
+      "oracle": {
+        "budgets": [
+          8,
+          32,
+          32
+        ],
+        "hits": 32,
+        "work": 295370
+      },
+      "positive": 32,
+      "programs": 21696,
+      "qualified": 0,
+      "reach": true,
+      "saturated": true,
+      "saving": 0.026162535575030454,
+      "strongest": "S"
+    }
+  },
+  "proceed": false,
+  "scores": "386b7a6ca632b47991efcdefe491d37d2a20cf0f97a0d75912f388beb9b3f50e",
+  "seed": {
+    "lock": "178993a6d2744dbb5eb203e3e5268c5cb633707ca74d725cede7d9846a6ddd63",
+    "public": "f234f5297097df37f67f96b90f920bef"
+  }
+}
